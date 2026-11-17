@@ -7,14 +7,17 @@
  *   Híbridos:         llaman a cbGrabar() para que el usuario hable; el servidor maneja
  *                     STT + LLM + TTS (TEMPORIZADOR, BUSCAR, TRADUCIR, RECORDATORIO,
  *                     CALCULAR, TRIVIA).
+ *   Relé:             RELE_ENCENDER / RELE_APAGAR llaman a cbRele(); lo reconoce el
+ *                     modelo de comandos local, sin servidor (docs/rele-por-voz.md).
  */
 
 #include "dispatcher.h"
 
 Dispatcher::Dispatcher(Oled* oled,
                        std::function<void(const char*)> cbEnviarTexto,
-                       std::function<void()> cbGrabar)
-    : _oled(oled), _cbEnviarTexto(cbEnviarTexto), _cbGrabar(cbGrabar)
+                       std::function<void()> cbGrabar,
+                       std::function<void(bool)> cbRele)
+    : _oled(oled), _cbEnviarTexto(cbEnviarTexto), _cbGrabar(cbGrabar), _cbRele(cbRele)
 {}
 
 void Dispatcher::_grabar(const char* label) {
@@ -80,6 +83,15 @@ void Dispatcher::despachar(Comando cmd, float confianza_wake) {
     case Comando::RECORDATORIO:  _grabar("RECORDATORIO");  break;
     case Comando::CALCULAR:      _grabar("CALCULAR");      break;
     case Comando::TRIVIA:        _grabar("TRIVIA");        break;
+
+    case Comando::RELE_ENCENDER:
+    case Comando::RELE_APAGAR: {
+        const bool encender = (cmd == Comando::RELE_ENCENDER);
+        Serial.printf("[CMD] RELE_%s\n", encender ? "ENCENDER" : "APAGAR");
+        _oled->mostrar("RELE", encender ? "Encendiendo..." : "Apagando...");
+        if (_cbRele) _cbRele(encender);
+        break;
+    }
 
     case Comando::DESCONOCIDO:
     default:
