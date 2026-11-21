@@ -29,3 +29,27 @@ def test_evaluar_con_historial(monkeypatch):
                                 {"role": "assistant", "content": "Tokio. Muy humano."}]
     r = prompt.resumir(filas)
     assert r["n"] == 24 and r["no_latino"] == 12
+
+
+def test_ciegas_y_puntuar(tmp_path):
+    import csv
+    import json
+    from src.benchmark import prompt
+
+    for nombre, resp in (("gemma", "Júpiter."), ("lfm3", "Saturno.")):
+        filas = [{"id": "f01", "rep": r, "pregunta": "¿Planeta más grande?", "respuesta": resp} for r in (0, 1)]
+        (tmp_path / f"{nombre}.json").write_text(json.dumps({"filas": filas}), encoding="utf-8")
+    salida = tmp_path / "ciegas.csv"
+    assert prompt.ciegas([tmp_path / "gemma.json", tmp_path / "lfm3.json"], salida) == 2   # solo la rep 0
+
+    with open(salida, encoding="utf-8-sig") as f:
+        filas = list(csv.DictReader(f))
+    assert "gemma" not in salida.read_text(encoding="utf-8-sig")                        # a ciegas
+    for r in filas:
+        r["correcta"] = "sí" if r["respuesta"] == "Júpiter." else "no"
+    with open(salida, "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=filas[0].keys())
+        w.writeheader()
+        w.writerows(filas)
+    tabla = prompt.puntuar(salida)
+    assert "| gemma | 1 (100%) | 1 |" in tabla and "| lfm3 | 0 (0%) | 1 |" in tabla
