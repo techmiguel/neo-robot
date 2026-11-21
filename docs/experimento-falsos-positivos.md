@@ -1,5 +1,7 @@
 # Experimento: falsos positivos por hora del wake word en la placa (Entrega 1.1)
 
+> **20/11:** la forma preferida es usar el log de la descarga completa (1.6, `docs/experimento-consumo.md`): decenas de horas de reposo en casa con el registrador, que `analizar_log_wake.py` lee directamente. Este protocolo sigue valiendo para medir una condición concreta por separado.
+
 ## Objetivo
 
 Medir cuántas veces por hora NEO se despierta sin que nadie diga «Hola NEO», con audio de fondo continuo, en el firmware completo (`esp32dev`) tal como queda en uso.

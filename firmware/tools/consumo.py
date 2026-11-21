@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-consumo.py — Consumo de NEO por estado, medido a 5 V con un INA219
+consumo.py — Consumo de NEO por estado y descarga de la batería, medidos con un INA219
 
 Lee el flujo del registrador (env consumo_logger, en un D1 Mini) que mezcla las
 muestras del INA219 y la salida serie de NEO con un único reloj:
@@ -12,11 +12,18 @@ Las líneas de NEO marcan el estado (las [TIMING] y [WW] que ya imprime el
 firmware), así que cada ventana de 10 ms se asigna a un estado y se integran
 corriente, potencia y energía por estado. Protocolo: docs/experimento-consumo.md.
 
+El INA219 va en el lado de la batería (TP4056 → INA219 → MT3608), así que la
+corriente es la que sale de las celdas, con las pérdidas del elevador incluidas.
+`--lado 5v` analiza los logs antiguos, medidos a la salida del elevador.
+
 Comandos (desde firmware/):
     python tools/consumo.py grabar --port COM9 --sesion reposo_silencio
     python tools/consumo.py offset logs/consumo/<fecha>_offset.log
     python tools/consumo.py analizar logs/consumo/*.log --offset-ma 0.3 \\
-        --capacidad-mah 2600 --salida ../docs/metrics/consumo_<fecha>
+        --capacidad-mah 7500 --salida ../docs/metrics/consumo_<fecha>
+    python tools/consumo.py grabar --port COM9 --sesion descarga --cada-s 1
+    python tools/consumo.py descarga logs/consumo/<fecha>_descarga.log --offset-ma 0.3 \\
+        --estimacion-h 30 --salida ../docs/metrics/autonomia_<fecha>
 
 "Pico" = máximo de muestras de 0,53 ms (el INA219 promedia cada conversión):
 los transitorios de microsegundos no se ven.
@@ -75,6 +82,14 @@ MARCAS = [
     (re.compile(r"\[NEO\] Frase [1-9]"), HABLANDO),           # aviso de error (la 0 es el saludo)
 ]
 UMBRAL_APAGADO_MA = 2.0     # por debajo, NEO no está alimentado
+R_SHUNT_OHM = 0.1           # el INA219 mide la tensión después del shunt: V_bat = V_bus + I·R
+LADOS = {"bateria": ("batería (TP4056 → INA219 → entrada del MT3608), con las pérdidas del elevador",
+                     "a la batería"),
+         "5v": ("salida del elevador (5 V) → pin 5V de NEO", "a 5 V")}
+# Cada arranque imprime una sola línea "rst:0x<motivo>"; 0xf es BROWN_OUT_RST en el S3.
+RE_REINICIO = re.compile(r"rst:0x")
+RE_BROWNOUT = re.compile(r"rst:0xf\b")
+RE_DESPERTAR = re.compile(r"\[TIMING\] wake_detectado|Botón — entro en conversaci")
 APAGADO_MIN_S = 0.3         # tiempo mínimo bajo el umbral para contar como apagado
 
 
@@ -266,13 +281,46 @@ def resumen_lista(vals):
 
 
 def autonomia(p_reposo_mw, e_int_j, t_int_s, capacidad_mah, v_bateria, eficiencia):
-    """Horas de batería con reposo y k interacciones/hora (energía a 5 V / eficiencia del elevador)."""
+    """Horas de batería con reposo y k interacciones/hora.
+
+    Medido a 5 V: energía de la batería × eficiencia del elevador / potencia a 5 V. Medido en la
+    batería se llama con eficiencia 1 y la tensión media medida: equivale a capacidad / corriente.
+    """
     e_bat_mwh = capacidad_mah * v_bateria * eficiencia
     out = {}
     for k in (0, 10, 30):
         p = p_reposo_mw + (k * (e_int_j * 1000 - p_reposo_mw * t_int_s) / 3600 if k else 0)
         out[f"{k}_interacciones_h"] = {"p_media_mw": round(p, 0), "horas": round(e_bat_mwh / p, 1)}
     return out
+
+
+class Agregador:
+    """Junta las líneas I de 10 ms en una cada `cada_s` segundos (descargas de muchas horas).
+
+    Corriente y tensión: media de las ventanas; máximo: el mayor. Mismo formato que el
+    registrador, así que `analizar` y `descarga` leen los dos logs igual.
+    """
+
+    def __init__(self, cada_s):
+        self.cada_s, self.t0, self.k = cada_s, None, []
+
+    def linea(self, us, n, i, imax, v):
+        """Añade una ventana; devuelve la línea agregada cuando se cierra el bloque, o None."""
+        out = None
+        if self.t0 is not None and us - self.t0 >= self.cada_s * 1e6:
+            out = self.cerrar()
+        if self.t0 is None:
+            self.t0 = us
+        self.k.append((n, i, imax, v))
+        return out
+
+    def cerrar(self):
+        if not self.k:
+            return None
+        x = np.array(self.k)
+        out = f"I,{self.t0},{int(x[:, 0].sum())},{round(x[:, 1].mean())},{int(x[:, 2].max())},{round(x[:, 3].mean())}\n"
+        self.t0, self.k = None, []
+        return out
 
 
 # ── Comandos ──────────────────────────────────────────────────────────────────
@@ -290,6 +338,7 @@ def cmd_grabar(args):
     print(f"  {'hora':<8}  {'estado que termina':<19}{'dura':>8}  {'I media':>9}  {'I máx':>8}  "
           f"{'V mín':>6}  {'energía':>8}   → siguiente")
     seg = Seguidor()
+    agr = Agregador(args.cada_s) if args.cada_s else None
     ult, acum, ventanas, errores = time.time(), [], 0, 0
 
     def mostrar(cerrados, fe):
@@ -306,11 +355,14 @@ def cmd_grabar(args):
             while True:
                 linea = s.readline().decode("utf-8", "replace")
                 if linea:
-                    f.write(linea if linea.endswith("\n") else linea + "\n")
+                    if not (agr and linea.startswith("I,")):
+                        f.write(linea if linea.endswith("\n") else linea + "\n")
                     p = linea.strip().split(",", 2)
                     try:
                         if p[0] == "I" and len(p) == 3:
                             campos = linea.strip().split(",")
+                            if agr and (junta := agr.linea(*(int(x) for x in campos[1:6]))):
+                                f.write(junta)
                             t, i, ix, v = (int(campos[1]) / 1e6, int(campos[3]) / 10,
                                            int(campos[4]) / 10, int(campos[5]) / 1000)
                             acum.append((i, ix, v))
@@ -334,6 +386,9 @@ def cmd_grabar(args):
                         print("\r  sin datos del registrador…   ", end="", flush=True)
                     ult, acum, ventanas = time.time(), [], 0
     except KeyboardInterrupt:
+        if agr and (junta := agr.cerrar()):
+            with open(ruta, "a", encoding="utf-8") as f:
+                f.write(junta)
         print(f"\nGuardado: {ruta}\n          {ruta_estados}")
     finally:
         s.close()
@@ -386,13 +441,18 @@ def cmd_analizar(args):
     total["arranque"] = {k: resumen_lista([x[c] for x in arr]) for k, c in
                          (("duracion_s", "tiempo_s"), ("pico_ma", "i_max_ma"), ("energia_j", "energia_j"))} if arr else None
     rep = total["agregados"].get("reposo")
+    # En la batería ya se mide lo que sale de las celdas: sin eficiencia supuesta, con su tensión medida.
+    en_bateria = args.lado == "bateria"
+    v_bat = rep["v_media_v"] if en_bateria and rep else args.v_bateria
+    eficiencia = 1.0 if en_bateria else args.eficiencia
     total["autonomia_estimada"] = autonomia(rep["p_media_mw"], total["interacciones"]["energia_j"]["media"],
                                             total["interacciones"]["duracion_s"]["media"], args.capacidad_mah,
-                                            args.v_bateria, args.eficiencia) \
+                                            v_bat, eficiencia) \
         if rep and inter and args.capacidad_mah else None
-    res = {"fecha": f"{datetime.now():%Y-%m-%d %H:%M}", "offset_ma": args.offset_ma,
-           "capacidad_mah": args.capacidad_mah, "v_bateria": args.v_bateria, "eficiencia_supuesta": args.eficiencia,
-           "punto_de_medida": "salida del elevador (5 V) → pin 5V de NEO",
+    res = {"fecha": f"{datetime.now():%Y-%m-%d %H:%M}", "offset_ma": args.offset_ma, "lado": args.lado,
+           "capacidad_mah": args.capacidad_mah, "v_bateria": round(v_bat, 3),
+           "eficiencia_supuesta": None if en_bateria else eficiencia,
+           "punto_de_medida": LADOS[args.lado][0],
            "instrumento": "INA219, shunt 0,1 Ω, 12 bit (532 µs), ~1 kHz, ventanas de 10 ms",
            "total": total, "sesiones": sesiones}
 
@@ -401,13 +461,14 @@ def cmd_analizar(args):
     (salida / "consumo.json").write_text(json.dumps(res, ensure_ascii=False, indent=2), encoding="utf-8")
     texto = informe(res)
     (salida / "informe.md").write_text(texto, encoding="utf-8")
-    traza = trazar(global_m, salida / "traza_interaccion.png")
+    traza = trazar(global_m, salida / "traza_interaccion.png", LADOS[args.lado][1])
     print(texto)
     print(f"\nEscrito en {salida}: consumo.json, informe.md" + (", traza_interaccion.png" if traza else ""))
 
 
 def informe(res):
     tot = res["total"]
+    donde = LADOS[res.get("lado", "5v")][1]
     L = [f"# Consumo de NEO por estado — {res['fecha']}", "",
          f"Punto de medida: {res['punto_de_medida']}. Instrumento: {res['instrumento']}. "
          f"Offset restado: {res['offset_ma']} mA. Pico = máximo de muestras de 0,53 ms.", "",
@@ -435,8 +496,8 @@ def informe(res):
         it = tot["interacciones"]
         L += ["", f"## Interacción completa (n = {it['duracion_s']['n']}, desde el saludo hasta volver al reposo)", "",
               "| Métrica | Media | Mediana | Mín | Máx |", "|---|---|---|---|---|"]
-        for k, nom in (("duracion_s", "Duración (s)"), ("energia_j", "Energía a 5 V (J)"),
-                       ("carga_mah", "Carga a 5 V (mAh)"), ("i_media_ma", "I media (mA)")):
+        for k, nom in (("duracion_s", "Duración (s)"), ("energia_j", f"Energía {donde} (J)"),
+                       ("carga_mah", f"Carga {donde} (mAh)"), ("i_media_ma", "I media (mA)")):
             r = it[k]
             L.append(f"| {nom} | {r['media']} | {r['p50']} | {r['min']} | {r['max']} |")
     if tot["arranque"]:
@@ -445,12 +506,15 @@ def informe(res):
               f"Duración {ar['duracion_s']['p50']} s (mediana), pico {ar['pico_ma']['max']} mA (máximo), "
               f"energía {ar['energia_j']['p50']} J (mediana)."]
     if tot["autonomia_estimada"]:
-        L += ["", f"## Autonomía estimada ({res['capacidad_mah']} mAh × {res['v_bateria']} V, "
-              f"eficiencia del elevador {res['eficiencia_supuesta']} supuesta)", "",
-              "| Uso | P media a 5 V (mW) | Horas |", "|---|---|---|"]
+        if res["eficiencia_supuesta"] is None:
+            L += ["", f"## Autonomía estimada ({res['capacidad_mah']} mAh, tensión media medida {res['v_bateria']} V)", ""]
+        else:
+            L += ["", f"## Autonomía estimada ({res['capacidad_mah']} mAh × {res['v_bateria']} V, "
+                  f"eficiencia del elevador {res['eficiencia_supuesta']} supuesta)", ""]
+        L += [f"| Uso | P media {donde} (mW) | Horas |", "|---|---|---|"]
         for k, r in tot["autonomia_estimada"].items():
             L.append(f"| reposo + {k.split('_')[0]} interacciones/h | {r['p_media_mw']:.0f} | **{r['horas']}** |")
-        L.append("\nEstimación: la eficiencia del elevador es supuesta; la valida la descarga completa (2.3).")
+        L.append("\nEstimación a partir de las sesiones cortas; la valida la descarga completa (2.3, `consumo.py descarga`).")
     return "\n".join(L) + "\n"
 
 
@@ -458,7 +522,7 @@ COLORES = {ARRANQUE: "#999999", REPOSO: "#cfe8cf", REPOSO_PROF: "#e6f4e6", CAPTU
            ENVIO: "#c29ffa", ESPERA: "#e0c3fc", HABLANDO: "#ff9f80", APAGADO: "#ffffff", DESCONOCIDO: "#ffffff"}
 
 
-def trazar(global_m, ruta):
+def trazar(global_m, ruta, donde="a la batería"):
     """Traza de la primera interacción completa, con el fondo coloreado por estado."""
     import matplotlib
     matplotlib.use("Agg")
@@ -483,11 +547,104 @@ def trazar(global_m, ruta):
             h, l = ax.get_legend_handles_labels()
             unico = dict(zip(l, h))
             ax.legend(unico.values(), unico.keys(), fontsize=7, loc="upper left", ncol=3)
-            ax.set_xlabel("s desde el wake word"); ax.set_ylabel("mA a 5 V")
+            ax.set_xlabel("s desde el wake word"); ax.set_ylabel(f"mA {donde}")
             ax.set_title("NEO: corriente durante una interacción completa")
             fig.tight_layout(); fig.savefig(ruta, dpi=130); plt.close(fig)
             return True
     return False
+
+
+def analizar_descarga(m, eventos, offset_ma=0.0, bloque_s=60):
+    """Descarga completa (2.3): duración hasta el corte, carga y energía entregadas, reinicios.
+
+    El corte es la última ventana con NEO alimentado: la protección del TP4056 desconecta las
+    celdas. La tensión de la batería se reconstruye sumando la caída en el shunt.
+    """
+    t, i = m["t"], m["i"] - offset_ma
+    vivo = np.flatnonzero(i >= UMBRAL_APAGADO_MA)
+    if not len(vivo):
+        return None
+    v_bat = m["v"] + i / 1000 * R_SHUNT_OHM
+    dt = duraciones(t)
+    ini, fin = vivo[0], vivo[-1] + 1
+    t0, t_fin = t[ini], t[fin - 1]
+    sel = slice(ini, fin)
+    i_s, v_s, d_s = np.clip(i[sel], 0, None), v_bat[sel], dt[sel]
+    carga_mah = float((i_s * d_s).sum() / 3600)
+    energia_wh = float((i_s * v_s * d_s).sum() / 3.6e6)
+    horas = lambda x: round(float((x - t0) / 3600), 3)
+    dentro = lambda patron: [te for te, txt in eventos if patron.search(txt) and t0 <= te <= t_fin]
+    reinicios, brownouts = dentro(RE_REINICIO), dentro(RE_BROWNOUT)
+    # Curva por bloques: media de la tensión de la batería y de la corriente
+    b = ((t[sel] - t0) // bloque_s).astype(int)
+    curva = []
+    for k in np.unique(b):
+        s = b == k
+        curva.append({"h": round(float(k * bloque_s / 3600), 4), "v_bat_v": round(float(v_s[s].mean()), 3),
+                      "v_bat_min_v": round(float(v_s[s].min()), 3), "i_ma": round(float(i_s[s].mean()), 1)})
+    return {"duracion_h": horas(t_fin + dt[fin - 1]),
+            "carga_mah": round(carga_mah, 1), "energia_wh": round(energia_wh, 3),
+            "i_media_ma": round(carga_mah * 3600 / max(float(d_s.sum()), 1e-9), 1),
+            "v_bat_inicio_v": curva[0]["v_bat_v"], "v_bat_fin_v": curva[-1]["v_bat_v"],
+            "v_bat_min_v": round(float(v_s.min()), 3),
+            "reinicios": len(reinicios), "reinicios_h": [horas(x) for x in reinicios],
+            "brownouts": len(brownouts), "brownouts_h": [horas(x) for x in brownouts],
+            "interacciones": len(dentro(RE_DESPERTAR)),
+            "corte_detectado": bool(fin < len(t)),
+            "curva": curva}
+
+
+def cmd_descarga(args):
+    m, eventos = leer(open(args.log, encoding="utf-8", errors="replace"))
+    r = analizar_descarga(m, eventos, args.offset_ma)
+    if not r:
+        sys.exit("El log no tiene muestras con NEO alimentado.")
+    r.update({"log": Path(args.log).name, "offset_ma": args.offset_ma, "estimacion_h": args.estimacion_h,
+              "capacidad_mah": args.capacidad_mah, "punto_de_medida": LADOS["bateria"][0]})
+    if args.estimacion_h:
+        r["error_estimacion_pct"] = round((args.estimacion_h - r["duracion_h"]) / r["duracion_h"] * 100, 1)
+    salida = Path(args.salida)
+    salida.mkdir(parents=True, exist_ok=True)
+    (salida / "descarga.json").write_text(json.dumps(r, ensure_ascii=False, indent=2), encoding="utf-8")
+    pct = f" ({r['carga_mah'] / args.capacidad_mah * 100:.0f} % de {args.capacidad_mah:.0f} mAh)" if args.capacidad_mah else ""
+    L = [f"# Autonomía real de NEO — descarga completa ({r['log']})", "",
+         f"Punto de medida: {r['punto_de_medida']}. Offset restado: {r['offset_ma']} mA. "
+         f"Tensión de la batería = tensión del bus + caída en el shunt de {R_SHUNT_OHM} Ω.", "",
+         "| Métrica | Valor |", "|---|---|",
+         f"| **Autonomía (hasta el corte)** | **{r['duracion_h']} h** |",
+         f"| Corte por la protección detectado | {'sí' if r['corte_detectado'] else 'no: el log termina con NEO encendido'} |",
+         f"| Carga entregada | {r['carga_mah']} mAh{pct} |",
+         f"| Energía entregada | {r['energia_wh']} Wh |",
+         f"| Corriente media | {r['i_media_ma']} mA |",
+         f"| Tensión de la batería: inicio → fin (mín.) | {r['v_bat_inicio_v']} → {r['v_bat_fin_v']} V ({r['v_bat_min_v']} V) |",
+         f"| Interacciones durante la prueba | {r['interacciones']} |",
+         f"| Reinicios (de ellos, brownout) | {r['reinicios']} ({r['brownouts']}) |"]
+    if r["brownouts"]:
+        L.append(f"| Primer brownout | {r['brownouts_h'][0]} h |")
+    if args.estimacion_h:
+        L.append(f"| Estimación de 1.4 frente a la real | {args.estimacion_h} h ({r['error_estimacion_pct']:+} %) |")
+    texto = "\n".join(L) + "\n"
+    (salida / "informe.md").write_text(texto, encoding="utf-8")
+    trazar_descarga(r, salida / "descarga.png")
+    print(texto)
+    print(f"Escrito en {salida}: descarga.json, informe.md, descarga.png")
+
+
+def trazar_descarga(r, ruta):
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    h = [x["h"] for x in r["curva"]]
+    fig, (a1, a2) = plt.subplots(2, 1, figsize=(10, 6), sharex=True)
+    a1.plot(h, [x["v_bat_v"] for x in r["curva"]], color="black", lw=1, label="media")
+    a1.plot(h, [x["v_bat_min_v"] for x in r["curva"]], color="#888", lw=0.5, label="mínimo")
+    for k, x in enumerate(r["brownouts_h"]):
+        a1.axvline(x, color="red", lw=0.8, ls="--", label="brownout" if k == 0 else None)
+    a1.set_ylabel("V de la batería"); a1.legend(fontsize=8); a1.grid(alpha=0.3)
+    a2.plot(h, [x["i_ma"] for x in r["curva"]], color="#1f5fbf", lw=1)
+    a2.set_ylabel("mA (media por bloque)"); a2.set_xlabel("horas"); a2.grid(alpha=0.3)
+    a1.set_title(f"NEO: descarga completa — {r['duracion_h']} h, {r['carga_mah']} mAh")
+    fig.tight_layout(); fig.savefig(ruta, dpi=130); plt.close(fig)
 
 
 def main():
@@ -496,18 +653,26 @@ def main():
     g = sub.add_parser("grabar", help="guardar el flujo del registrador")
     g.add_argument("--port", required=True)
     g.add_argument("--baud", type=int, default=921600)
-    g.add_argument("--sesion", required=True, help="arranque, reposo_silencio, reposo_ruido, conversacion, offset…")
+    g.add_argument("--sesion", required=True, help="arranque, reposo_silencio, reposo_ruido, conversacion, offset, descarga…")
+    g.add_argument("--cada-s", type=float, default=0, help="juntar las muestras en una línea cada N s (descargas largas)")
     o = sub.add_parser("offset", help="cero del INA219 en vacío (NEO desconectado)")
     o.add_argument("log")
     an = sub.add_parser("analizar", help="estados, energía, interacciones y autonomía")
     an.add_argument("logs", nargs="+")
     an.add_argument("--offset-ma", type=float, default=0.0)
-    an.add_argument("--capacidad-mah", type=float, default=None, help="capacidad medida de la 18650")
-    an.add_argument("--v-bateria", type=float, default=3.7, help="tensión nominal de la celda")
-    an.add_argument("--eficiencia", type=float, default=0.85, help="eficiencia del elevador (supuesta)")
+    an.add_argument("--capacidad-mah", type=float, default=None, help="capacidad del pack (3 celdas en paralelo)")
+    an.add_argument("--lado", choices=list(LADOS), default="bateria", help="dónde está el INA219")
+    an.add_argument("--v-bateria", type=float, default=3.7, help="tensión nominal de la celda (solo --lado 5v)")
+    an.add_argument("--eficiencia", type=float, default=0.85, help="eficiencia del elevador, supuesta (solo --lado 5v)")
     an.add_argument("--salida", default=str(RAIZ.parent / "docs" / "metrics" / f"consumo_{datetime.now():%Y%m%d}"))
+    d = sub.add_parser("descarga", help="autonomía real: descarga completa hasta el corte (2.3)")
+    d.add_argument("log")
+    d.add_argument("--offset-ma", type=float, default=0.0)
+    d.add_argument("--capacidad-mah", type=float, default=None, help="capacidad del pack, para el %% entregado")
+    d.add_argument("--estimacion-h", type=float, default=None, help="autonomía estimada por `analizar`, para comparar")
+    d.add_argument("--salida", default=str(RAIZ.parent / "docs" / "metrics" / f"autonomia_{datetime.now():%Y%m%d}"))
     args = p.parse_args()
-    {"grabar": cmd_grabar, "offset": cmd_offset, "analizar": cmd_analizar}[args.cmd](args)
+    {"grabar": cmd_grabar, "offset": cmd_offset, "analizar": cmd_analizar, "descarga": cmd_descarga}[args.cmd](args)
 
 
 if __name__ == "__main__":

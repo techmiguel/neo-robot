@@ -112,3 +112,32 @@ def test_reposo_profundo_y_avisos():
     assert c.estado_de("[NEO] Frase 1.2: 31000 muestras (1.95s)") == c.HABLANDO
     assert c.estado_de("[NEO] Frase 0.1: 8000 muestras (0.50s)") is None   # saludo: ya es SALUDO
     assert c.AGREGADO[c.REPOSO_PROF] == "reposo"
+
+
+def test_agregador_junta_ventanas_en_bloques():
+    agr = c.Agregador(1.0)
+    salidas = [agr.linea(k * 10_000, 10, 1000 + k % 2 * 200, 1500 + k, 4000) for k in range(250)]
+    lineas = [x for x in salidas if x] + [agr.cerrar()]
+    assert len(lineas) == 3                                      # 1 s + 1 s + 0,5 s
+    _, us, n, i, imax, v = lineas[0].strip().split(",")
+    assert (int(us), int(n), int(i), int(imax), int(v)) == (0, 1000, 1100, 1599, 4000)
+    m, _ = c.leer(lineas)
+    assert len(m["t"]) == 3 and m["i"][0] == 110.0
+
+
+def test_descarga_completa():
+    """2 h a 200 mA con la tensión bajando de 4,1 a 3,1 V, un brownout a 1,5 h y el corte."""
+    lineas = []
+    for k in range(7200 + 600):                                  # bloques de 1 s; 10 min tras el corte
+        vivo = k < 7200
+        ma, mv = (200, round(4100 - k / 7200 * 1000)) if vivo else (0, 0)
+        lineas.append(f"I,{k * 1_000_000},1000,{ma * 10},{ma * 10 + 100},{mv}")
+    lineas += ["N,5400000000,Brownout detector was triggered", "N,5400500000,rst:0xf (BROWNOUT_RST),boot:0x8",
+               "N,5401000000,ESP-ROM:esp32s3-20210327", "N,6000000000,[TIMING] wake_detectado 123"]
+    m, ev = c.leer(sorted(lineas, key=lambda x: int(x.split(",")[1])))
+    r = c.analizar_descarga(m, ev)
+    assert r["duracion_h"] == 2.0
+    assert abs(r["carga_mah"] - 400) < 0.5                       # 200 mA × 2 h
+    assert r["corte_detectado"] and r["reinicios"] == 1 and r["brownouts"] == 1
+    assert r["brownouts_h"] == [1.5] and r["interacciones"] == 1
+    assert abs(r["v_bat_inicio_v"] - (4.1 + 0.02)) < 0.02         # + caída en el shunt (200 mA × 0,1 Ω)
