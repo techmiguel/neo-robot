@@ -75,6 +75,11 @@ SERVER_TYPE = os.getenv("SERVER_TYPE", "local")
 def _streaming_activo() -> bool:
     return os.getenv("RESPUESTA_STREAMING", "1") != "0"
 
+
+def _tts_paralelo() -> int:
+    """Fragmentos que se sintetizan a la vez (TTS_PARALELO). 1 = uno tras otro, como siempre."""
+    return max(1, int(os.getenv("TTS_PARALELO", "1")))
+
 # — Corpus de audio ————————————————————————————————————————————————————————
 # Si está definido, cada consulta recibida se guarda como WAV + JSON con la
 # transcripción: así se arma el corpus de src.benchmark con el micrófono real.
@@ -183,8 +188,13 @@ async def _responder_en_streaming(ws, textos: AsyncIterator[str], timer, ka) -> 
     paralelo: mientras se sintetiza y envía el fragmento N, el LLM ya genera
     el N+1. El keepalive se detiene con el primer audio: a partir de ahí los
     chunks binarios mantienen viva la conexión.
+
+    El consumidor tiene dos partes: el lanzador empieza la síntesis de cada
+    fragmento (hasta TTS_PARALELO a la vez) y el emisor envía el audio en
+    orden, trozo a trozo según sale de synthesize_stream (con
+    TTS_EDGE_STREAMING=1, antes de que edge-tts termine el fragmento).
     """
-    from src.tts.synthesizer import synthesize
+    from src.tts.synthesizer import synthesize, synthesize_stream
 
     fragmentos: asyncio.Queue = asyncio.Queue()
     partes: list[str] = []
@@ -206,29 +216,55 @@ async def _responder_en_streaming(ws, textos: AsyncIterator[str], timer, ka) -> 
         finally:
             await fragmentos.put(None)
 
+    # Síntesis en curso, en orden: (texto, cola de trozos de PCM, marcas). La cola termina
+    # en None, o en la excepción de la síntesis, que el emisor relanza.
+    en_curso: asyncio.Queue = asyncio.Queue()
+    huecos = asyncio.Semaphore(_tts_paralelo())
+    tareas_tts: list[asyncio.Task] = []
+
+    async def _sintetizar(frag: str, cola: asyncio.Queue, marcas: dict):
+        try:
+            async for pcm in synthesize_stream(frag, marcas=marcas):
+                await cola.put(pcm)
+            await cola.put(None)
+        except Exception as e:
+            await cola.put(e)
+
+    async def _lanzador():
+        try:
+            while (frag := await fragmentos.get()) is not None:
+                await huecos.acquire()   # el emisor lo libera al terminar de enviar un fragmento
+                if not tareas_tts:
+                    timer.mark("tts_start")
+                cola, marcas = asyncio.Queue(), {}
+                tareas_tts.append(asyncio.create_task(_sintetizar(frag, cola, marcas)))
+                await en_curso.put((frag, cola, marcas))
+        finally:
+            await en_curso.put(None)
+
     productor = asyncio.create_task(_productor())
+    lanzador = asyncio.create_task(_lanzador())
     bytes_enviados = 0
     n_fragmentos = 0
     try:
-        while (frag := await fragmentos.get()) is not None:
-            marcas = {}
-            if n_fragmentos == 0:
-                timer.mark("tts_start")
-                pcm = await synthesize(frag, marcas=marcas)
-                if "primer_byte" in marcas:
-                    timer.timestamps["tts_primer_byte"] = marcas["primer_byte"]
-            else:
-                pcm = await synthesize(frag)
+        while (item := await en_curso.get()) is not None:
+            frag, cola, marcas = item
+            while (pcm := await cola.get()) is not None:
+                if isinstance(pcm, Exception):
+                    raise pcm
+                if bytes_enviados == 0:
+                    ka.cancel()
+                    if "primer_byte" in marcas:
+                        timer.timestamps["tts_primer_byte"] = marcas["primer_byte"]
+                    timer.mark("primer_audio")
+                    log.info(f"[stream] primer audio a los "
+                             f"{timer.duration('pipeline_start', 'primer_audio'):.2f}s "
+                             f"← \"{frag}\"")
+                for i in range(0, len(pcm), CHUNK):
+                    await ws.send(pcm[i:i + CHUNK])
+                bytes_enviados += len(pcm)
             n_fragmentos += 1
-            if bytes_enviados == 0:
-                ka.cancel()
-                timer.mark("primer_audio")
-                log.info(f"[stream] primer audio a los "
-                         f"{timer.duration('pipeline_start', 'primer_audio'):.2f}s "
-                         f"← \"{frag}\"")
-            for i in range(0, len(pcm), CHUNK):
-                await ws.send(pcm[i:i + CHUNK])
-            bytes_enviados += len(pcm)
+            huecos.release()
         timer.mark("tts_end")
         await productor   # propaga una excepción del LLM, si la hubo
         timer.mark("envio_start")
@@ -240,8 +276,9 @@ async def _responder_en_streaming(ws, textos: AsyncIterator[str], timer, ka) -> 
         log.error(f"[stream] error tras {n_fragmentos} fragmento(s): {e}")
         timer.set_metadata("error", str(e))
     finally:
-        if not productor.done():
-            productor.cancel()
+        for t in (productor, lanzador, *tareas_tts):
+            if not t.done():
+                t.cancel()
 
     if bytes_enviados == 0:
         # El ESP32 necesita algo de audio antes de fin_respuesta.
@@ -253,6 +290,8 @@ async def _responder_en_streaming(ws, textos: AsyncIterator[str], timer, ka) -> 
     await _enviar_json(ws, {"cmd": "fin_respuesta"})
     timer.set_metadata("streaming", por_fragmentos)
     timer.set_metadata("fragmentos_tts", n_fragmentos)
+    timer.set_metadata("tts_edge_streaming", os.getenv("TTS_EDGE_STREAMING", "0") == "1")
+    timer.set_metadata("tts_paralelo", _tts_paralelo())
     timer.set_metadata("longitud_respuesta_pcm", bytes_enviados)
     timer.set_metadata("duracion_respuesta_s", bytes_enviados / 2 / MIC_SAMPLE_RATE)
     return "".join(partes).strip()

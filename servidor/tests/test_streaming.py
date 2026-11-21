@@ -8,6 +8,7 @@ Uso:
     pytest tests/test_streaming.py -v
 """
 
+import asyncio
 import json
 import time
 
@@ -136,3 +137,41 @@ async def test_edge_tts_marca_el_primer_byte(monkeypatch):
     antes = time.time()
     assert await tts._sintetizar_mp3("hola", "voz", marcas) == b"\xff\xfb\x00\x00"
     assert antes <= marcas["primer_byte"] <= time.time()
+
+
+async def test_audio_de_un_fragmento_sale_antes_de_terminar_su_sintesis(dobles, monkeypatch):
+    """Con síntesis por trozos, cada trozo se envía en cuanto sale, no al final del fragmento."""
+    fin_sintesis = []
+
+    async def synthesize_stream(texto, voz=None, marcas=None):
+        for _ in range(3):
+            await asyncio.sleep(0.05)
+            yield b"\x01\x00" * 1600
+        fin_sintesis.append(time.monotonic())
+
+    monkeypatch.setattr(tts, "synthesize_stream", synthesize_stream)
+    ws = WsFalso()
+    await srv._modo_consulta(ws, "toque", {"moneda": "USD"})
+    assert ws.binarios()[0][0] < fin_sintesis[0]
+    assert ws.comandos()[-1] == "fin_respuesta"
+
+
+async def test_tts_paralelo_conserva_el_orden(dobles, monkeypatch):
+    """TTS_PARALELO=2: el fragmento 2 se sintetiza mientras se envía el 1, y el orden se respeta."""
+    async def handle(tipo, args):
+        return "Primera frase bastante larga. Segunda. Tercera frase."
+
+    inicios = {}
+
+    async def synthesize_stream(texto, voz=None, marcas=None):
+        inicios[texto] = time.monotonic()
+        await asyncio.sleep(0.3 if texto.startswith("Primera") else 0.05)   # la primera, la más lenta
+        yield texto.encode()
+
+    monkeypatch.setenv("TTS_PARALELO", "2")
+    monkeypatch.setattr(srv._router, "handle", handle)
+    monkeypatch.setattr(tts, "synthesize_stream", synthesize_stream)
+    ws = WsFalso()
+    await srv._modo_consulta(ws, "toque", {"moneda": "USD"})
+    assert [d for _, d in ws.binarios()] == [b"Primera frase bastante larga.", b"Segunda.", b"Tercera frase."]
+    assert inicios["Segunda."] - inicios["Primera frase bastante larga."] < 0.2   # no esperó a la primera
