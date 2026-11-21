@@ -3,22 +3,54 @@
 Principio general: cada módulo se prueba en aislamiento antes de integrarse con módulos posteriores.
 No se avanza al módulo N+1 sin tener el N verificado en hardware o entorno real.
 
-El plan se organiza en dos entregas con fecha. Las fases originales completadas se conservan en el
-[Histórico](#histórico-de-fases-completadas); lo que no entra en ninguna entrega queda en el
+El plan se organiza en dos etapas. Las fases originales completadas se conservan en el
+[Histórico](#histórico-de-fases-completadas); lo que no entra en ninguna etapa queda en el
 [Backlog](#backlog-fuera-de-las-entregas).
 
 ---
 
 ## Calendario
 
-| Entrega | Fecha | Alcance | Estado |
-|---|---|---|---|
-| Entrega 1 | viernes 23/10/2026 | Wake word con métricas, conversación con latencia medida, batería 18650, consumo por estado, documentación y vídeo | EN CURSO (cierre parcial 24/10, ver abajo) |
-| Entrega 2 | viernes 30/10/2026 | Modo sin conexión, relé ESP-12F por voz, autonomía real; opcionales: segundo micrófono, reconocimiento facial | PENDIENTE |
+Las fechas originales (23/10 y 30/10) pasaron. El 20/11 se replanificó para cerrar el proyecto:
+la **Etapa 1** termina lo que ya está casi hecho y deja NEO encapsulado y actualizable por WiFi;
+todo lo que requiere desarrollo nuevo pasa a la **Etapa 2**.
+
+| Etapa | Alcance | Estado |
+|---|---|---|
+| Etapa 1 — cierre | 1.1 wake word, 1.2 conversación, 1.3 batería, 1.4 consumo, 1.6 autonomía real, 1.7 OTA, 1.8 aceleración (Fases 1 y 3) y, al final, 1.5 documentación y vídeo | EN CURSO (ver [plan de cierre](#plan-de-cierre-de-la-etapa-1-2011)) |
+| Etapa 2 | 2.1 modo sin conexión, 2.2 relé ESP-12F por voz; opcionales: 2.4 segundo micrófono, 2.5 reconocimiento facial | PENDIENTE |
 
 ---
 
-## Entrega 1 — viernes 23/10/2026
+## Plan de cierre de la Etapa 1 (20/11)
+
+Lo que se podía hacer sin la placa ya está hecho (20/11): OTA con rollback en el firmware,
+herramientas de consumo y descarga con el INA219 en el lado de la batería, streaming de
+edge-tts y síntesis en paralelo detrás de variables de entorno, y la calificación a ciegas
+de modelos. Lo que queda necesita la placa, el PC de referencia o a una persona. Orden
+(los comandos exactos, paso a paso, están en [`docs/cierre-etapa1.md`](docs/cierre-etapa1.md)):
+
+| # | Paso | Cierra | Dónde | Tiempo de reloj | Guía |
+|---|---|---|---|---|---|
+| 1 | Flashear por USB el firmware con OTA y comprobar una subida por WiFi | 1.7 | placa + PC | 20 min | [`docs/ota.md`](docs/ota.md) |
+| 2 | Montar el INA219 en el lado de la batería, reflashear el D1 Mini y medir el offset | 1.4 | placa | 30 min | [`docs/experimento-consumo.md`](docs/experimento-consumo.md) |
+| 3 | Sesiones de consumo: arranque, 10 min de reposo en silencio, 10 min con ruido, 15 interacciones | 1.4 | placa + persona | ~45 min | ídem |
+| 4 | Cargar el pack y lanzar la descarga completa (`--cada-s 1`) hasta el corte | 1.6 | placa sola | 30 h o más | ídem, sección «Descarga completa» |
+| 5 | Falsos positivos por hora con el mismo log de la descarga (nadie le habla a NEO durante la prueba) | 1.1 | PC | 5 min | [`docs/experimento-consumo.md`](docs/experimento-consumo.md), paso 5 de la descarga |
+| 6 | Sesión del flujo completo: 31 frases con «Hola NEO» delante, y la latencia del wake word con ESP-NN (20 intentos) | 1.2, 1.1 | placa + persona | ~40 min | [`docs/experimento-flujo-completo.md`](docs/experimento-flujo-completo.md), [`docs/experimento-latencia-wake.md`](docs/experimento-latencia-wake.md) |
+| 7 | Aceleración, Fase 1 (LFM3 frente a gemma4:e2b y qwen2.5:3b) y Fase 3 (TTS) | 1.8 | PC | ~1 día | [`PLAN.md`](docs/metrics/aceleracion_20261030/PLAN.md) |
+| 8 | Fusionar la rama de aceleración en `main`; limpiar PRs y ramas viejas | — | PC | 30 min | — |
+| 9 | Encapsular NEO (USB accesible), README con los números finales y vídeo | 1.5 | todo | ~1 día | — |
+
+El paso 5 no cuesta horas aparte: el registrador guarda el log de NEO durante la descarga y
+`analizar_log_wake.py fp` lee ese formato desde el 20/11, así que las más de 30 h de reposo
+en casa (TV, charla, noche) dan los falsos positivos por hora con un intervalo mucho más
+estrecho que las 2 h del protocolo original. Mientras la placa descarga, el paso 7 avanza en
+el PC; el 6 necesita la placa y va después.
+
+---
+
+## Etapa 1 — cierre
 
 ### 1.1 Wake word en el dispositivo con métricas publicadas
 **Descripción:** wake word "Hola NEO" ejecutándose en el ESP32-S3, reentrenado con dos hablantes.  
@@ -57,7 +89,7 @@ Hecho (2026-10-24):
 - **Umbral mínimo de ruido en el VAD** (RMS 15): ya no se dispara con cualquier ruido en una sala silenciosa.
 
 Pendiente (requiere la placa y una persona):
-- **Falsos positivos por hora en la placa:** ≥ 2 h de fondo realista (TV, charla, ruido de casa). El protocolo y el análisis están listos en `docs/experimento-falsos-positivos.md` (`analizar_log_wake.py fp`). Con 0 FP en 2 h, la cota del 95 % es 1,8 FP/h; para bajar de 1 FP/h hacen falta 3,7 h.
+- **Falsos positivos por hora en la placa:** ≥ 2 h de fondo realista (TV, charla, ruido de casa). El protocolo y el análisis están listos en `docs/experimento-falsos-positivos.md` (`analizar_log_wake.py fp`). Desde el 20/11 se miden con el log de la descarga completa (1.6), que da decenas de horas. Con 0 FP en 2 h, la cota del 95 % es 1,8 FP/h; para bajar de 1 FP/h hacen falta 3,7 h.
 - Repetir `latencia_wake.py` con ESP-NN (20 intentos) para cerrar la latencia medida con n suficiente.
 - Opcional: matriz de confusión en la placa (`analizar_log_wake.py matriz`), ~20 intentos por hablante y distancia.
 
@@ -162,7 +194,11 @@ Corregido (2026-10-21): `percentile()` de `servidor/scripts/neo_metrics_tool.py`
 - Esquema del montaje (carga, protección y regulación a 3V3) documentado.
 
 **Nota:** la PSRAM octal exige un pico de corriente en el arranque (ver Notas de desarrollo); el regulador debe soportarlo sin hundir la línea de 3V3.  
-**Estado: EN CURSO.** El 24/10 NEO arrancó y completó 12 turnos de conversación solo con una 18650 y un elevador MT3608 en su pin 5V, sin USB. Pero el MT3608 no sostiene los 5 V por encima de ~350 mA: la línea cae a 3,8–4,2 V al arrancar el altavoz o en ráfagas WiFi y el ESP32-S3 se reinicia por brownout (`rst:0xf`, dos veces en una sesión de 3,5 min). Con picos medidos de ~0,8 A hablando, la fuente debe dar ≥ 1 A a 5 V: por ejemplo 2 celdas en serie con un reductor (MP1584 / LM2596). Pendiente: esa fuente, el nivel de carga por ADC en la OLED y el esquema.
+**Estado: COMPLETO (20/11).**
+- Montaje final: **3 celdas 18650 en paralelo (1S3P) → TP4056 con protección → MT3608 → pin 5V de NEO.** Funciona sin brownouts en uso normal. Con una sola celda (24/10) el MT3608 no sostenía los 5 V por encima de ~350 mA y el ESP32-S3 se reiniciaba (`rst:0xf`); tres celdas en paralelo dividen por tres la resistencia interna y la tensión de entrada del elevador ya no se hunde en los picos de ~0,8 A.
+- Esquema del montaje en [`docs/hardware.md`](docs/hardware.md) y en [`docs/experimento-consumo.md`](docs/experimento-consumo.md). La protección del TP4056 va en el negativo: la masa común es OUT−.
+- **Nivel de carga en la OLED: descartado y documentado como limitación.** La tensión de una celda de litio es casi plana entre el 20 % y el 80 %, cambia con la carga y con la temperatura; un divisor resistivo daría un porcentaje poco fiable. NEO no conoce su nivel de batería y la protección del TP4056 corta al final.
+- Riesgo a vigilar: al final de la descarga el MT3608 pide más corriente para dar los mismos 5 V; la descarga completa (1.6) dirá si vuelven los brownouts y a qué tensión.
 
 ### 1.4 Consumo medido por estado
 **Descripción:** consumo medido en cada estado: reposo, escucha activa y conversación.  
@@ -188,7 +224,7 @@ Preliminar: una sesión de 5,5 min con batería, 3 conversaciones y 12 turnos de
 - El reposo ya consume 0,6 W: el ESP32-S3 con WiFi activo no duerme (se ven los beacons del WiFi cada ~100 ms en la traza). Es lo que más pesa en la autonomía.
 - El amplificador de clase D mete ruido en los cables de I2C y del log mientras suena; el registrador fecha las líneas por su salto de línea y el análisis usa marcas redundantes para no perder estados.
 
-Pendiente para cerrar 1.4: las sesiones completas del protocolo (offset, 5 arranques, 10 min de reposo en silencio y con ruido, 15 interacciones) con la fuente corregida, y la autonomía estimada con la capacidad medida de la batería.
+Pendiente para cerrar 1.4: las sesiones completas del protocolo (offset, 5 arranques, 10 min de reposo en silencio y con ruido, 15 interacciones) con el montaje final y **el INA219 en el lado de la batería** (decidido el 20/11): así mide lo que sale de las celdas, con las pérdidas del elevador, y la autonomía estimada deja de depender de una eficiencia supuesta. El registrador usa desde el 20/11 el rango de ±3,2 A (en la batería los picos pasan de 1,3 A) y `consumo.py analizar` trabaja por defecto con `--lado bateria`. La tabla preliminar (a 5 V) queda como histórico.
 
 ### 1.5 Documentación y vídeo
 **Descripción:** README en inglés, arquitectura, decisiones de diseño, personalidad del prompt, estado actual y limitaciones, y un vídeo corto.  
@@ -198,9 +234,38 @@ Pendiente para cerrar 1.4: las sesiones completas del protocolo (offset, 5 arran
 - Estado actual y limitaciones, coherentes con este roadmap.
 - Vídeo corto de una conversación completa con wake word y batería.
 
-**Estado: EN CURSO** (25/10: README en inglés y en español con guía de instalación desde cero, cableado en `docs/hardware.md`, resultados del 24 y 25/10, personalidad, modos de fallo, CI y guía de contribución; falta el vídeo).
+**Estado: EN CURSO, se cierra al final de la Etapa 1** (25/10: README en inglés y en español con guía de instalación desde cero, cableado en `docs/hardware.md`, resultados del 24 y 25/10, personalidad, modos de fallo, CI y guía de contribución; 20/11: batería, OTA y limitaciones actualizadas; faltan los números finales de 1.1–1.8 y el vídeo, con NEO encapsulado).
 
-### Cierre de la Entrega 1 (24/10)
+### 1.6 Autonomía real (antes 2.3)
+**Descripción:** autonomía real medida con una descarga completa del pack de 3 celdas.  
+**Dependencias:** 1.3 y 1.4 (mismo montaje del INA219).  
+**Criterio de aceptación:** descarga completa desde carga llena hasta el corte de la protección, con el perfil de uso documentado y registro de tensión frente a tiempo; comparación con la estimación de 1.4.  
+**Herramientas (20/11):** `consumo.py grabar --cada-s 1` (una línea por segundo, para no generar cientos de MB en decenas de horas) y `consumo.py descarga`, que da horas hasta el corte, mAh y Wh entregados, tensión de la batería (sumando la caída en el shunt), reinicios y brownouts con su momento, interacciones y el error de la estimación, con la curva en `descarga.png`. Protocolo en `docs/experimento-consumo.md`.  
+**Perfil de uso:** reposo con ruido de casa, que es el uso real casi todo el día; las conversaciones que haya se cuentan solas en el log.  
+**Estado: PREPARADO** (falta la descarga, ≥ 30 h de reloj).
+
+### 1.7 Actualización por WiFi (OTA)
+**Descripción:** actualizar el firmware sin abrir la caja, para dejar NEO encapsulado.  
+**Criterio de aceptación:** una subida por WiFi con NEO alimentado por batería; un firmware que no llega a conectar vuelve solo al anterior (rollback); guía de uso.  
+**Implementación (20/11), basada en la del smartRele:** ArduinoOTA con contraseña (`NEO_OTA_PASS` en `config_local.h`; sin ella, OTA desactivada), mDNS `neo.local`, env `esp32dev_ota` (`upload_protocol = espota`). Diferencias con el smartRele:
+- La red de NEO es bajo demanda: OTA escucha mientras hay WiFi (10 min tras arrancar o tras «Hola NEO») y se cierra al apagar la radio.
+- Rollback: `verifyRollbackLater()` deja el firmware nuevo pendiente hasta que conecta al WiFi; si se reinicia antes, el bootloader vuelve al anterior.
+- Durante la subida la OLED muestra el porcentaje; un error reinicia NEO en el firmware intacto.
+- Sin subida desde el navegador: no hace falta para un solo dispositivo.
+
+Firmware: 2,45 MB de los 3,25 MB de cada ranura. Guía en [`docs/ota.md`](docs/ota.md).  
+**Estado: IMPLEMENTADO, compila** (falta probar una subida real en la placa).
+
+### 1.8 Aceleración de la respuesta (Fases 1 y 3 del plan)
+**Descripción:** bajar el tiempo hasta que NEO empieza a hablar con el mismo hardware. Del [plan](docs/metrics/aceleracion_20261030/PLAN.md) se ejecutan solo la **Fase 1** (modelo: LFM3 frente a gemma4:e2b y qwen2.5:3b) y la **Fase 3** (TTS); las Fases 2, 4, 5 y 6 pasan al Backlog (decisión del 20/11). La Fase 0 (instrumentación y líneas base) se cerró el 31/10: ruido de medición Δ_AA = 0,24 s, umbral de ganancia 0,49 s.  
+**Implementado (20/11):**
+- 3.1 `TTS_EDGE_STREAMING=1`: el audio de edge-tts se envía a medida que llega (redecodifica el MP3 acumulado y retiene 100 ms). Test: la decodificación por trozos coincide con la completa (≤ 1 LSB) con trozos irregulares de un MP3 real.
+- 3.2 `TTS_PARALELO=2`: el fragmento siguiente se sintetiza mientras se envía el actual, en orden.
+- 1.3 `prompt.py --ciegas` / `--puntuar`: CSV barajado sin el modelo para calificar las respuestas a ciegas.
+
+**Estado: PREPARADO** (faltan las mediciones en el PC de referencia y la validación con la placa).
+
+### Cierre parcial de la Entrega 1 (24/10, histórico)
 
 | Punto | Estado | Medido | Falta |
 |---|---|---|---|
@@ -212,7 +277,7 @@ Pendiente para cerrar 1.4: las sesiones completas del protocolo (offset, 5 arran
 
 ---
 
-## Entrega 2 — viernes 30/10/2026
+## Etapa 2
 
 ### 2.1 Modo sin conexión
 **Descripción:** comandos de voz reconocidos en el propio dispositivo, sin servidor.  
@@ -235,10 +300,7 @@ Pendiente para cerrar 1.4: las sesiones completas del protocolo (offset, 5 arran
 **Estado: PENDIENTE**
 
 ### 2.3 Autonomía real
-**Descripción:** autonomía real medida con una descarga completa de la batería.  
-**Dependencias:** 1.3 y 1.4.  
-**Criterio de aceptación:** descarga completa desde carga llena hasta corte, con el perfil de uso durante la prueba documentado y registro de tensión frente a tiempo; comparación con la estimación obtenida a partir de 1.4.  
-**Estado: PENDIENTE**
+Movida a la Etapa 1 como [1.6](#16-autonomía-real-antes-23) (20/11): el montaje es el mismo que el de 1.4.
 
 ### 2.4 (Opcional) Segundo micrófono con ESP-SR
 **Descripción:** segundo micrófono con el procesado de audio (AFE) de ESP-SR, comparando la tasa de acierto con uno y con dos micrófonos.  
@@ -252,7 +314,7 @@ Pendiente para cerrar 1.4: las sesiones completas del protocolo (offset, 5 arran
 
 ---
 
-## Riesgos y evaluación de plazos (corte 2026-10-21)
+## Riesgos y evaluación de plazos (corte 2026-10-21, histórico)
 
 - Entrega 1 está a dos días. El modelo con dos hablantes ya está en `main`, pero faltan sus métricas en la placa (FP/h requiere horas de reloj), la línea base de latencia, la batería (componentes llegan el 22/10), el consumo y la documentación. Es un plazo muy ajustado.
 - El consumo por estado (1.4) puede medirse ya con alimentación USB y un medidor en línea, sin esperar a la batería.
@@ -266,6 +328,9 @@ Pendiente para cerrar 1.4: las sesiones completas del protocolo (offset, 5 arran
 - **Temporizador** (antigua Fase 5): handler local en ESP32. PENDIENTE.
 - **Fallback a nube** (antigua Fase 6): health check del servidor local con detección de caída en <5 s; clientes Whisper API + Google Cloud TTS con la misma interfaz que los pipelines locales; fallback automático (apagar servidor → el sistema continúa vía nube). PENDIENTE.
 - **Robustez y pulido** (antigua Fase 7), en lo no absorbido por las entregas: manejo de errores con feedback visual en OLED, estados claros (escuchando / procesando / hablando / error), gestión de memoria de buffers de audio, watchdog timer, logs estructurados en servidor.
+- **Aceleración, Fases 2, 4, 5 y 6** del [plan](docs/metrics/aceleracion_20261030/PLAN.md) (caché de prefijo, STT voraz, runtime de Ollama, firmware): fuera de la Etapa 1 por decisión del 20/11.
+- **Nivel de batería:** solo con un medidor de carga (fuel gauge, p. ej. MAX17048), no con un divisor resistivo.
+- **Logs por red** para el NEO encapsulado (hoy solo por el puerto serie).
 - **Expansión domótica con Arduino Nano** (antigua Fase 8): I2C o UART como expansor de GPIOs. Construir solo ante una necesidad concreta; el relé ESP-12F de la Entrega 2 cubre la primera.
 
 ---
@@ -319,7 +384,7 @@ PlatformIO configurado, ESP32 compilando y flasheando, entorno Python con venv/u
 
 ---
 
-## Estado del código (corte 2026-10-21)
+## Estado del código (corte 2026-10-21, histórico; el estado actual está en el plan de cierre)
 
 - `main` contiene el firmware completo con el wake word reentrenado (dos hablantes, umbral 0,7618), WebSocket, streaming de audio y conversación manos libres. La rama `test/wake-word-minimo` ya está fusionada en `main`.
 - El problema del task watchdog durante la extracción MFCC no está resuelto, sino evitado: `esp_task_wdt_deinit()` en `firmware/src/main.cpp` desactiva el watchdog de tareas. Debe figurar en las limitaciones.

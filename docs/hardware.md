@@ -72,7 +72,12 @@ wake word; a 1.5 s press asks for the informal USD rate (El Toque).
 - **Flash is 8 MB** on the N8R8 module. The firmware uses `default_8MB.csv`
   (3.25 MB app); the prerecorded phrases take ~1.1 MB of it.
 - **Power:** speaking peaks at ~0.8 A at 5 V (see [power measurements](metrics/consumo_20261024_preliminar/)).
-  A single 18650 cell through an MT3608 boost converter sags to ~3.8 V and the
-  ESP32-S3 resets. Use a supply that holds ≥ 1 A at 5 V.
+  A single 18650 cell through an MT3608 boost converter sagged to ~3.8 V and the
+  ESP32-S3 reset (brownout). Three cells in parallel (1S3P) cut the internal resistance
+  to a third and the same MT3608 holds: battery → TP4056 with protection (B+/B−) →
+  OUT+/OUT− → MT3608 → 5V pin. Near the end of a discharge the boost draws more current
+  for the same 5 V, so brownouts may come back at low charge (the discharge test, 2.3,
+  measures where). The protection switch sits on the negative side: the common ground
+  is **OUT−**, never B−.
 - **Inference buffers live in internal SRAM, not PSRAM.** With WiFi active, random PSRAM
   access during MFCC extraction stalled the idle task and tripped the watchdog.

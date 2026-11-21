@@ -134,6 +134,7 @@ two voices; if it does not wake for yours, [train it on your voice](#train-the-w
 | INMP441 I2S microphone | I2S_NUM_0 |
 | PCM5100A + PAM8403 I2S DAC/amplifier module, 8 Ω speaker | I2S_NUM_1 |
 | SSD1306 128 × 64 I2C OLED | Animated eyes and connection status |
+| 3 × 18650 in parallel (1S3P) + TP4056 with protection + MT3608 boost to 5 V | Runs without USB; the TP4056 cuts off when the pack is empty |
 
 Wiring, pin tables and the mistakes to avoid are in **[docs/hardware.md](docs/hardware.md)**.
 A compact custom PCB (**NEO Lite**, 31 × 43 mm, USB-C, ready for JLCPCB assembly) is in
@@ -225,6 +226,7 @@ leave-one-speaker-out, negative speech) are in
 | `pio run -e …` | Purpose |
 |---|---|
 | `esp32dev` | Full firmware: wake word, WebSocket, audio, OLED |
+| `esp32dev_ota` | Same firmware, uploaded over WiFi to `neo.local` ([guide](docs/ota.md)) |
 | `hw_test` | Checks OLED, microphone, speaker and button |
 | `loopback_test` | Plays the microphone through the speaker |
 | `wake_word_test` | Wake word inference without the server |
@@ -270,6 +272,7 @@ The design notes and experiment reports are written in Spanish.
 | Software strategy: voice, prerecorded phrases, network on demand | [docs/estrategia-software.md](docs/estrategia-software.md) |
 | Streaming responses and where the latency goes | [docs/streaming-latencia.md](docs/streaming-latencia.md) |
 | Conversation memory | [docs/diseno-memoria.md](docs/diseno-memoria.md) |
+| Over-the-air updates and rollback | [docs/ota.md](docs/ota.md) |
 | Experiments: latency, wake word latency, false positives, full flow, power | [`docs/experimento-*.md`](docs/) |
 | Measured sessions | [docs/metrics/](docs/metrics/) |
 | Custom PCB, phase by phase | [hardware/neo-lite/README.md](hardware/neo-lite/README.md) |
@@ -308,8 +311,12 @@ Every message below is prerecorded in the firmware, so NEO can say it without a 
   before exposing the server. API keys live in `servidor/.env` (gitignored).
 - **Spanish only**: STT, prompts and voice.
 - **Short memory**: the last 5 exchanges per WebSocket session, in RAM.
-- **USB power**: speaking peaks at ~0.8 A at 5 V; a single boosted 18650 cell browns out.
-- **No OTA updates** yet; flash over USB.
+- **No battery gauge**: NEO does not know its charge level. Reading the cell voltage
+  through a divider is too imprecise on a Li-ion discharge curve to be worth a half-working
+  percentage; the TP4056 protection cuts the power when the pack is empty.
+- **OTA only while the network is up**: NEO turns WiFi off after 10 min at rest, so an update
+  must start within 10 min of power-up or of "Hola NEO". Keep the USB port reachable in the
+  enclosure as the last resort.
 - The local profile is slower and less accurate than the cloud one on a laptop CPU.
 
 ## Contributing

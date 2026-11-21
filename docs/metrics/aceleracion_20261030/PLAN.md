@@ -3,6 +3,13 @@
 ## Contexto
 
 > Plan aprobado el 30/10. Los resultados se anotan en [`REGISTRO.md`](REGISTRO.md).
+>
+> **Recorte del 20/11:** para cerrar la Etapa 1 solo se ejecutan la **Fase 1** (modelo) y la
+> **Fase 3** (TTS), y después la validación final (Fase 7) con lo que se mantenga. Las Fases 2,
+> 4, 5 y 6 pasan al Backlog del ROADMAP. Sin la Fase 2, M\* se elige en 1.4 y la Fase 3 se mide
+> sobre M\* sin caché de prefijo. Ya implementado (20/11), detrás de variables y con tests:
+> 3.1 `TTS_EDGE_STREAMING=1`, 3.2 `TTS_PARALELO=2` y la calificación a ciegas de 1.3
+> (`python -m src.benchmark.prompt --ciegas … --salida …` y `--puntuar`).
 
 Con el perfil local (i5 sin GPU, 16 GB), NEO tarda unos 11,5 s estimados desde que el usuario
 termina de hablar hasta que empieza a oír la respuesta. Desglose:
