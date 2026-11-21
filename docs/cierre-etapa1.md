@@ -2,9 +2,9 @@
 
 Guía práctica del [plan de cierre del ROADMAP](../ROADMAP.md#plan-de-cierre-de-la-etapa-1-2011), en orden y con los comandos exactos. Todo lo que no necesitaba la placa quedó hecho el 20/11 (OTA, herramientas de consumo y descarga, streaming de TTS, calificación a ciegas).
 
-Puertos de referencia en este PC: **NEO en COM8**, el **D1 Mini (ESP8266) en COM4**. Compruébalos en el Administrador de dispositivos si cambian. El monitor serie se congela dentro de la terminal de la app de Claude: ábrelo en una ventana de PowerShell aparte.
+Puertos de referencia en este PC: NEO tiene dos USB-C, el **CH343 en COM8** (log serie) y el **USB nativo en COM9** (para flashear: por el CH343 falla con la OLED conectada, ver `hardware.md`); el **D1 Mini (ESP8266) en COM4**. Compruébalos en el Administrador de dispositivos si cambian. El monitor serie se congela dentro de la terminal de la app de Claude: ábrelo en una ventana de PowerShell aparte.
 
-## Paso 1 — OTA (20 min)
+## Paso 1 — OTA (20 min) — hecho el 20/11
 
 1. Elige una clave y añádela a `firmware/src/config_local.h`:
    ```cpp
@@ -16,7 +16,7 @@ Puertos de referencia en este PC: **NEO en COM8**, el **D1 Mini (ESP8266) en COM
    ```
 3. Flashea por USB y abre el monitor (desde `firmware/`):
    ```powershell
-   pio run -e esp32dev -t upload --upload-port COM8
+   pio run -e esp32dev -t upload --upload-port COM9
    ```
    ```powershell
    pio device monitor -e esp32dev --port COM8

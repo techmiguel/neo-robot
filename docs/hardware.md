@@ -79,5 +79,13 @@ wake word; a 1.5 s press asks for the informal USD rate (El Toque).
   for the same 5 V, so brownouts may come back at low charge (the discharge test, 2.3,
   measures where). The protection switch sits on the negative side: the common ground
   is **OUT−**, never B−.
+- **GPIO46 is a strapping pin, and it is the OLED SDA.** The ESP32-S3 enters download
+  mode only with GPIO0 **and** GPIO46 low. The OLED module pulls SDA up to 3.3 V, so over
+  the CH343 port (UART0) both the auto-reset and the BOOT + RST buttons boot from flash
+  instead (`Wrong boot mode detected (0x4)`; the ROM prints `boot:0x4` = GPIO0 low,
+  GPIO46 high). Flash through the **native USB** connector (USB-Serial-JTAG, VID 303A),
+  which enters download mode internally, or unplug the OLED SDA while flashing over the
+  CH343. Day to day, update over WiFi ([ota.md](ota.md)). The log still comes out of the
+  CH343 port only.
 - **Inference buffers live in internal SRAM, not PSRAM.** With WiFi active, random PSRAM
   access during MFCC extraction stalled the idle task and tripped the watchdog.

@@ -48,17 +48,26 @@ void loop() {
    ```cpp
    #define NEO_OTA_PASS "tu-clave"
    ```
-2. Flashear por USB como siempre:
+2. Flashear por el **USB nativo** de la placa (el conector USB-C que aparece como «Dispositivo serie USB», VID 303A; en este PC, COM9). Por ahí el chip entra solo en modo de descarga, sin botones ni desconectar nada:
    ```powershell
-   pio run -e esp32dev -t upload
+   pio run -e esp32dev -t upload --upload-port COM9
    ```
-3. En el monitor, al conectar el WiFi debe aparecer `[OTA] escuchando en neo.local:3232`. Si sale `[OTA] desactivada`, falta la clave del paso 1.
+   Por el conector del CH343 (COM8) el flasheo falla con `Wrong boot mode detected (0x4)` mientras la OLED esté conectada: su SDA (GPIO46) es un pin de arranque y el pull-up de la OLED impide el modo de descarga (ver [hardware.md](hardware.md)). Si hay que usar el CH343, desconectar el SDA de la OLED mientras se flashea.
+3. Pasar el cable al conector del **CH343** (COM8) y abrir el monitor en una ventana de PowerShell aparte (el firmware escribe el log en el UART0, no en el USB nativo):
+   ```powershell
+   pio device monitor -e esp32dev --port COM8
+   ```
+   Al conectar el WiFi deben aparecer `[WiFi] Conectado. IP: …` (anotar la IP) y `[OTA] escuchando en neo.local:3232`. Si sale `[OTA] desactivada`, falta la clave del paso 1.
 4. Guardar la misma clave en el PC como variable de entorno (PowerShell, una vez; abre una terminal nueva después):
    ```powershell
    setx NEO_OTA_PASS "tu-clave"
    ```
 
 ## Subir una versión nueva
+
+Antes de nada:
+- **El PC y NEO en la misma red.** NEO usa la Wi-Fi que tenga guardada; si el PC está en otra, no se ven.
+- **Sin VPN** (Proton VPN u otra): la subida necesita que NEO se conecte de vuelta al PC por la red local.
 
 1. Despertar a NEO («Hola NEO») o encenderlo: tienes 10 minutos.
 2. Desde `firmware/`:
@@ -71,6 +80,13 @@ void loop() {
    ```
 3. NEO muestra `OTA nn %`, reinicia y, al conectar, confirma el firmware nuevo.
 
+**Sin compilar** (subir el `firmware.bin` ya compilado de `esp32dev`, útil cuando la ventana de 10 min no da para compilar el env `esp32dev_ota`), desde una PowerShell abierta después de `setx`:
+```powershell
+& "$env:USERPROFILE\.platformio\penv\Scripts\python.exe" "$env:USERPROFILE\.platformio\packages\framework-arduinoespressif32\tools\espota.py" -i <IP> -p 3232 --auth=$env:NEO_OTA_PASS -f B:\embedded_ai_systems\neo\firmware\.pio\build\esp32dev\firmware.bin -r
+```
+
+**Primera prueba (20/11):** subida por WiFi correcta con este comando, OLED con el porcentaje y reinicio en el firmware nuevo.
+
 El env `esp32dev_ota` compila el mismo firmware que `esp32dev`. Como sus rutas de TFLite apuntan a `.pio/libdeps/esp32dev`, compila `esp32dev` al menos una vez antes (ya lo está si has flasheado por USB).
 
 ## Problemas comunes
@@ -79,7 +95,9 @@ El env `esp32dev_ota` compila el mismo firmware que `esp32dev`. Como sus rutas d
 |---|---|---|
 | `No response from device` | NEO tiene la red apagada (más de 10 min en reposo) | Decir «Hola NEO» y repetir |
 | `Authentication Failed` | La clave del PC no es la de `config_local.h` | Revisar `NEO_OTA_PASS` en los dos lados; `setx` solo afecta a terminales nuevas |
-| `Host neo.local not found` | El PC no resuelve mDNS | Usar `--upload-port <IP>` |
+| `Host neo.local not found` | Windows no resuelve mDNS (pasó el 20/11) | Usar `--upload-port <IP>`; la IP sale en el monitor (`[WiFi] Conectado. IP:`) |
+| Se queda en `Waiting for device...` | La VPN o el firewall bloquean la conexión de NEO hacia el PC | Quitar la VPN y permitir Python en redes privadas |
+| NEO no aparece en la red | El PC está en otra Wi-Fi que NEO | Conectar el PC a la red de NEO |
 | La subida se corta a mitad | WiFi débil o NEO se quedó sin batería | Repetir: la versión anterior sigue intacta |
 | Tras actualizar, NEO vuelve a la versión anterior | El firmware nuevo se reinició antes de conectar al WiFi | Revisar el firmware nuevo por USB (monitor serie) |
 | El firewall de Windows pregunta por Python | espota recibe la respuesta de NEO por la red | Permitir en redes privadas |

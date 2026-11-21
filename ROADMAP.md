@@ -32,7 +32,7 @@ de modelos. Lo que queda necesita la placa, el PC de referencia o a una persona.
 
 | # | Paso | Cierra | Dónde | Tiempo de reloj | Guía |
 |---|---|---|---|---|---|
-| 1 | Flashear por USB el firmware con OTA y comprobar una subida por WiFi | 1.7 | placa + PC | 20 min | [`docs/ota.md`](docs/ota.md) |
+| 1 | ~~Flashear por USB el firmware con OTA y comprobar una subida por WiFi~~ hecho el 20/11 | 1.7 | placa + PC | 20 min | [`docs/ota.md`](docs/ota.md) |
 | 2 | Montar el INA219 en el lado de la batería, reflashear el D1 Mini y medir el offset | 1.4 | placa | 30 min | [`docs/experimento-consumo.md`](docs/experimento-consumo.md) |
 | 3 | Sesiones de consumo: arranque, 10 min de reposo en silencio, 10 min con ruido, 15 interacciones | 1.4 | placa + persona | ~45 min | ídem |
 | 4 | Cargar el pack y lanzar la descarga completa (`--cada-s 1`) hasta el corte | 1.6 | placa sola | 30 h o más | ídem, sección «Descarga completa» |
@@ -254,7 +254,7 @@ Pendiente para cerrar 1.4: las sesiones completas del protocolo (offset, 5 arran
 - Sin subida desde el navegador: no hace falta para un solo dispositivo.
 
 Firmware: 2,45 MB de los 3,25 MB de cada ranura. Guía en [`docs/ota.md`](docs/ota.md).  
-**Estado: IMPLEMENTADO, compila** (falta probar una subida real en la placa).
+**Estado: COMPLETO (20/11).** Subida por WiFi probada en la placa: OLED con el porcentaje y reinicio en el firmware nuevo. Aprendido en la prueba (en `docs/ota.md` y `docs/hardware.md`): el flasheo por el CH343 falla con la OLED conectada porque su SDA es GPIO46, un pin de arranque; por el USB nativo funciona sin tocar nada. Windows no resolvió `neo.local` (se usa la IP del log) y la subida exige quitar la VPN y estar en la misma red que NEO.
 
 ### 1.8 Aceleración de la respuesta (Fases 1 y 3 del plan)
 **Descripción:** bajar el tiempo hasta que NEO empieza a hablar con el mismo hardware. Del [plan](docs/metrics/aceleracion_20261030/PLAN.md) se ejecutan solo la **Fase 1** (modelo: LFM3 frente a gemma4:e2b y qwen2.5:3b) y la **Fase 3** (TTS); las Fases 2, 4, 5 y 6 pasan al Backlog (decisión del 20/11). La Fase 0 (instrumentación y líneas base) se cerró el 31/10: ruido de medición Δ_AA = 0,24 s, umbral de ganancia 0,49 s.  
