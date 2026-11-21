@@ -21,6 +21,7 @@
 #include "display/face.h"
 #include "network/wifi_manager.h"
 #include "network/ws_client.h"
+#include "network/ota.h"
 #include "audio/microphone.h"
 #include "audio/speaker.h"
 #include "audio/frases.h"
@@ -42,6 +43,12 @@
 #endif
 #ifndef NEO_SERVIDOR_HOST_NUBE
 #define NEO_SERVIDOR_HOST_NUBE ""           // p. ej. "usuario-neo-servidor.hf.space"; vacío = sin nube
+#endif
+#ifndef NEO_OTA_PASS
+#define NEO_OTA_PASS ""                     // vacío = OTA desactivada
+#endif
+#ifndef NEO_OTA_HOST
+#define NEO_OTA_HOST "neo"                  // mDNS: neo.local
 #endif
 static const char*    SERVIDOR_HOST   = NEO_SERVIDOR_HOST;
 static const uint16_t SERVIDOR_PORT   = 8765;
@@ -90,6 +97,7 @@ static Trigger*     trigger    = nullptr;
 static Dispatcher*  dispatcher = nullptr;
 static Inference*   inference  = nullptr;
 static bool         wifiOk     = false;
+static Ota          ota;
 
 // ── Wake word — buffer y estado ───────────────────────────────────────────────
 static int16_t* s_wake_buf   = nullptr;
@@ -538,8 +546,18 @@ static bool _wifiConectar() {
     return WiFi.status() == WL_CONNECTED;
 }
 
+// WiFi conectado: OTA escucha y, si este firmware llegó por OTA, queda confirmado
+// (ya se puede volver a actualizar por red, así que el rollback deja de hacer falta).
+static void _otaConWifi() {
+    static bool confirmado = false;
+    ota.begin(NEO_OTA_HOST, NEO_OTA_PASS);   // no hace nada si ya escucha
+    if (!confirmado) { Ota::marcarValida(); confirmado = true; }
+    ota.tick();
+}
+
 // Apaga WS y radio: WIFI_OFF detiene el módem (disconnect solo suelta el AP).
 static void _redApagar() {
+    ota.end();
     ws->desconectar();
     WiFi.disconnect(true);
     WiFi.mode(WIFI_OFF);
@@ -578,6 +596,7 @@ static void _esperarReintento(uint32_t ms, Frase motivo) {
     const uint32_t t0 = millis();
     while (millis() - t0 < ms && !s_red_reintentar && _redNecesaria()) {
         _fallarPedidos(motivo);
+        if (WiFi.status() == WL_CONNECTED) _otaConWifi();   // sin servidor, OTA sigue disponible
         vTaskDelay(pdMS_TO_TICKS(50));
     }
 }
@@ -625,6 +644,8 @@ static void tareaWs(void* /* pvParam */) {
             fallos_ws = 0;
             continue;   // volver al inicio para conectar WS con WiFi ya activo
         }
+
+        _otaConWifi();
 
         // ── 2. Verificar/reconectar WebSocket ────────────────────────────────
         if (!ws->conectado()) {
@@ -926,6 +947,20 @@ void setup() {
 void loop() {
 #ifndef NEO_TEST_WAKE_OFFLINE
     if (!wifiOk) { wifi->tick(); return; }
+
+    // Subida OTA en curso (la escribe tareaWs en Core 0): solo mostrar el progreso.
+    // Al terminar, ArduinoOTA reinicia NEO; si falla, Ota también reinicia.
+    if (ota.enCurso()) {
+        static uint32_t t_oled = 0;
+        if (millis() - t_oled > 500) {
+            t_oled = millis();
+            char linea[8];   // texto de tamaño 2: caben ~10 caracteres por línea
+            snprintf(linea, sizeof(linea), "%u %%", (unsigned)ota.progreso());
+            oled->mostrar("OTA", linea);
+        }
+        vTaskDelay(pdMS_TO_TICKS(20));
+        return;
+    }
 
     // ws->tick() y reconexión los maneja tareaWs en Core 0.
     trigger->tick();

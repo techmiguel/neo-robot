@@ -10,3 +10,9 @@
 
 // Respaldo en la nube (Hugging Face Spaces, ver servidor/README.md). Vacío = sin nube.
 #define NEO_SERVIDOR_HOST_NUBE ""
+
+// Actualización por WiFi (OTA). Vacío = desactivada. Usa la misma clave en la
+// variable de entorno NEO_OTA_PASS del PC para subir: pio run -e esp32dev_ota -t upload
+#define NEO_OTA_PASS ""
+// Nombre en la red: el PC lo encuentra como <NEO_OTA_HOST>.local
+#define NEO_OTA_HOST "neo"
