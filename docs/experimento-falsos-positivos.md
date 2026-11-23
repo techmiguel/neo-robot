@@ -1,6 +1,6 @@
 # Experimento: falsos positivos por hora del wake word en la placa (Entrega 1.1)
 
-> **20/11:** la forma preferida es usar el log de la descarga completa (1.6, `docs/experimento-consumo.md`): decenas de horas de reposo en casa con el registrador, que `analizar_log_wake.py` lee directamente. Este protocolo sigue valiendo para medir una condición concreta por separado.
+> **23/11:** se mide con este protocolo, con NEO por USB (COM8). La idea del 20/11 de sacarlos del log de la descarga no es posible: con NEO soldado en la placa perforada, su log no llega al registrador. `analizar_log_wake.py` sigue leyendo también el formato del registrador, por si vuelve a haber cable.
 
 ## Objetivo
 

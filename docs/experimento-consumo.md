@@ -18,6 +18,17 @@ Medir la corriente media y pico de NEO en cada estado (reposo, escucha activa y 
 - Dejar el USB de NEO conectado. NEO se alimentaría por ahí, no por el INA219, y la medida saldría casi a cero.
 - Tomar la masa común del − de las celdas. En el módulo TP4056 con protección, el interruptor del DW01 va en el negativo: entre B− (celdas) y OUT− (carga). Si el GND del D1 Mini (que también es el GND del PC por su USB) va a B−, la protección queda puenteada para NEO y la descarga no termina en el corte. **La masa común es OUT−.**
 
+## Sin el log de NEO (desde el 23/11)
+
+NEO está soldado en una placa perforada y su TX (GPIO43) ya no se puede llevar al D5 del D1 Mini; tampoco hay un cable USB solo de datos para leer el log por el CH343 sin alimentar NEO. Sin esas líneas el registrador no sabe en qué estado está NEO, así que:
+
+- **Tabla por estado (1.4):** se queda la del 24/10 (`metrics/consumo_20261024_preliminar/`), medida a 5 V con el log, en una sesión de 5,5 min.
+- **Consumo desde la batería:** sesiones enteras de un solo tipo, analizadas con `consumo.py sesiones`. El reposo es la media de las sesiones en las que NEO solo escucha; cada interacción cuesta lo que la sesión de conversación consume por encima de ese reposo, dividido entre las interacciones contadas a mano. Las sesiones de reposo deben empezar con NEO ya en reposo profundo (≥ 10 min sin actividad, WiFi apagado).
+- **Descarga (1.6):** igual que abajo, pero el informe no puede contar reinicios ni brownouts (salen de las líneas `rst:` del log); se ven en la curva de corriente.
+- **Falsos positivos (1.1):** no salen del log de la descarga; se miden aparte, con NEO por USB (`experimento-falsos-positivos.md`).
+
+Las secciones siguientes describen el montaje completo, con el cable TX → D5.
+
 ## Montaje
 
 ```

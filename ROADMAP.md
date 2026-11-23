@@ -33,20 +33,21 @@ de modelos. Lo que queda necesita la placa, el PC de referencia o a una persona.
 | # | Paso | Cierra | Dónde | Tiempo de reloj | Guía |
 |---|---|---|---|---|---|
 | 1 | ~~Flashear por USB el firmware con OTA y comprobar una subida por WiFi~~ hecho el 20/11 | 1.7 | placa + PC | 20 min | [`docs/ota.md`](docs/ota.md) |
-| 2 | Montar el INA219 en el lado de la batería, reflashear el D1 Mini y medir el offset | 1.4 | placa | 30 min | [`docs/experimento-consumo.md`](docs/experimento-consumo.md) |
-| 3 | Sesiones de consumo: arranque, 10 min de reposo en silencio, 10 min con ruido, 15 interacciones | 1.4 | placa + persona | ~45 min | ídem |
+| 2 | ~~Montar el INA219 en el lado de la batería, reflashear el D1 Mini y medir el offset~~ hecho el 23/11 (offset −0,27 mA) | 1.4 | placa | 30 min | [`docs/experimento-consumo.md`](docs/experimento-consumo.md) |
+| 3 | Sesiones de consumo desde la batería, sin log: 10 min de reposo en silencio, 10 min con ruido, 10 interacciones contadas | 1.4 | placa + persona | ~40 min | ídem |
 | 4 | Cargar el pack y lanzar la descarga completa (`--cada-s 1`) hasta el corte | 1.6 | placa sola | 30 h o más | ídem, sección «Descarga completa» |
-| 5 | Falsos positivos por hora con el mismo log de la descarga (nadie le habla a NEO durante la prueba) | 1.1 | PC | 5 min | [`docs/experimento-consumo.md`](docs/experimento-consumo.md), paso 5 de la descarga |
+| 5 | Falsos positivos por hora con NEO por USB (≥ 2 h de fondo) | 1.1 | placa sola | ≥ 2 h | [`docs/experimento-falsos-positivos.md`](docs/experimento-falsos-positivos.md) |
 | 6 | Sesión del flujo completo: 31 frases con «Hola NEO» delante, y la latencia del wake word con ESP-NN (20 intentos) | 1.2, 1.1 | placa + persona | ~40 min | [`docs/experimento-flujo-completo.md`](docs/experimento-flujo-completo.md), [`docs/experimento-latencia-wake.md`](docs/experimento-latencia-wake.md) |
 | 7 | Aceleración, Fase 1 (LFM3 frente a gemma4:e2b y qwen2.5:3b) y Fase 3 (TTS) | 1.8 | PC | ~1 día | [`PLAN.md`](docs/metrics/aceleracion_20261030/PLAN.md) |
 | 8 | Fusionar la rama de aceleración en `main`; limpiar PRs y ramas viejas | — | PC | 30 min | — |
 | 9 | Encapsular NEO (USB accesible), README con los números finales y vídeo | 1.5 | todo | ~1 día | — |
 
-El paso 5 no cuesta horas aparte: el registrador guarda el log de NEO durante la descarga y
-`analizar_log_wake.py fp` lee ese formato desde el 20/11, así que las más de 30 h de reposo
-en casa (TV, charla, noche) dan los falsos positivos por hora con un intervalo mucho más
-estrecho que las 2 h del protocolo original. Mientras la placa descarga, el paso 7 avanza en
-el PC; el 6 necesita la placa y va después.
+**Cambio del 23/11: sin el log de NEO en el registrador.** NEO está soldado en una placa
+perforada y su TX (GPIO43) no llega al D1 Mini, así que el registrador mide corriente y tensión
+pero no el estado de NEO. La tabla por estado de 1.4 queda la del 24/10 (a 5 V, con log); desde la
+batería se miden sesiones enteras (`consumo.py sesiones`); la descarga no cuenta reinicios; y los
+falsos positivos (paso 5) se miden aparte con NEO por USB. Los pasos 5 y 6 no necesitan la
+batería: el 6 puede hacerse en el PC mientras la placa descarga, y el 5 antes o después.
 
 ---
 
@@ -89,7 +90,7 @@ Hecho (2026-10-24):
 - **Umbral mínimo de ruido en el VAD** (RMS 15): ya no se dispara con cualquier ruido en una sala silenciosa.
 
 Pendiente (requiere la placa y una persona):
-- **Falsos positivos por hora en la placa:** ≥ 2 h de fondo realista (TV, charla, ruido de casa). El protocolo y el análisis están listos en `docs/experimento-falsos-positivos.md` (`analizar_log_wake.py fp`). Desde el 20/11 se miden con el log de la descarga completa (1.6), que da decenas de horas. Con 0 FP en 2 h, la cota del 95 % es 1,8 FP/h; para bajar de 1 FP/h hacen falta 3,7 h.
+- **Falsos positivos por hora en la placa:** ≥ 2 h de fondo realista (TV, charla, ruido de casa). El protocolo y el análisis están listos en `docs/experimento-falsos-positivos.md` (`analizar_log_wake.py fp`). Se miden con NEO por USB (23/11: el log de la descarga no está disponible, ver el plan de cierre). Con 0 FP en 2 h, la cota del 95 % es 1,8 FP/h; para bajar de 1 FP/h hacen falta 3,7 h.
 - Repetir `latencia_wake.py` con ESP-NN (20 intentos) para cerrar la latencia medida con n suficiente.
 - Opcional: matriz de confusión en la placa (`analizar_log_wake.py matriz`), ~20 intentos por hablante y distancia.
 
@@ -226,6 +227,8 @@ Preliminar: una sesión de 5,5 min con batería, 3 conversaciones y 12 turnos de
 
 Pendiente para cerrar 1.4: las sesiones completas del protocolo (offset, 5 arranques, 10 min de reposo en silencio y con ruido, 15 interacciones) con el montaje final y **el INA219 en el lado de la batería** (decidido el 20/11): así mide lo que sale de las celdas, con las pérdidas del elevador, y la autonomía estimada deja de depender de una eficiencia supuesta. El registrador usa desde el 20/11 el rango de ±3,2 A (en la batería los picos pasan de 1,3 A) y `consumo.py analizar` trabaja por defecto con `--lado bateria`. La tabla preliminar (a 5 V) queda como histórico.
 
+**23/11:** montaje en la batería hecho, offset −0,27 mA, NEO en reposo ~178 mA a 3,63 V desde la batería. Sin el log de NEO (ver el plan de cierre), **la tabla por estado se queda la del 24/10** y desde la batería se miden sesiones enteras: reposo en silencio, reposo con ruido y conversación con las interacciones contadas a mano (`consumo.py sesiones`).
+
 ### 1.5 Documentación y vídeo
 **Descripción:** README en inglés, arquitectura, decisiones de diseño, personalidad del prompt, estado actual y limitaciones, y un vídeo corto.  
 **Criterio de aceptación:**
@@ -241,7 +244,7 @@ Pendiente para cerrar 1.4: las sesiones completas del protocolo (offset, 5 arran
 **Dependencias:** 1.3 y 1.4 (mismo montaje del INA219).  
 **Criterio de aceptación:** descarga completa desde carga llena hasta el corte de la protección, con el perfil de uso documentado y registro de tensión frente a tiempo; comparación con la estimación de 1.4.  
 **Herramientas (20/11):** `consumo.py grabar --cada-s 1` (una línea por segundo, para no generar cientos de MB en decenas de horas) y `consumo.py descarga`, que da horas hasta el corte, mAh y Wh entregados, tensión de la batería (sumando la caída en el shunt), reinicios y brownouts con su momento, interacciones y el error de la estimación, con la curva en `descarga.png`. Protocolo en `docs/experimento-consumo.md`.  
-**Perfil de uso:** reposo con ruido de casa, que es el uso real casi todo el día; las conversaciones que haya se cuentan solas en el log.  
+**Perfil de uso:** reposo con ruido de casa, que es el uso real casi todo el día; nadie le habla a NEO durante la prueba (sin log, las interacciones no se podrían contar).  
 **Estado: PREPARADO** (falta la descarga, ≥ 30 h de reloj).
 
 ### 1.7 Actualización por WiFi (OTA)
