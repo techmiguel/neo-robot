@@ -141,3 +141,25 @@ def test_descarga_completa():
     assert r["corte_detectado"] and r["reinicios"] == 1 and r["brownouts"] == 1
     assert r["brownouts_h"] == [1.5] and r["interacciones"] == 1
     assert abs(r["v_bat_inicio_v"] - (4.1 + 0.02)) < 0.02         # + caída en el shunt (200 mA × 0,1 Ω)
+
+
+def test_sesiones_sin_log():
+    """Reposo 100 mA a 4 V; conversación de 100 s con 2 interacciones: 50 s a 300 mA y 50 s a 100 mA."""
+    def sesion(tramos):
+        lineas, t = [], 0.0
+        for dur, ma in tramos:
+            for _ in range(round(dur / 0.01)):
+                lineas.append(f"I,{round(t * 1e6)},10,{ma * 10},{ma * 10 + 20},4000")
+                t = round(t + 0.01, 6)
+        return c.resumen_sesion(c.leer(lineas)[0])
+
+    reposo = sesion([(60, 100)])
+    conv = sesion([(25, 300), (25, 100), (25, 300), (25, 100)])
+    res = c.analizar_sesiones([reposo], [conv], interacciones=2, capacidad_mah=1000)
+    assert abs(res["reposo"]["i_media_ma"] - 100) < 0.5
+    assert abs(res["conversacion"]["i_media_ma"] - 200) < 0.5
+    # Extra por interacción: (200 − 100) mA × 100 s / 2 = 5000 mA·s → 1,389 mAh; × 4 V = 20 J
+    assert abs(res["conversacion"]["extra_por_interaccion_mah"] - 1.389) < 0.01
+    assert abs(res["conversacion"]["extra_por_interaccion_j"] - 20) < 0.2
+    assert res["autonomia_estimada"]["0_interacciones_h"]["horas"] == 10.0    # 1000 mAh / 100 mA
+    assert res["autonomia_estimada"]["10_interacciones_h"]["horas"] < 10.0

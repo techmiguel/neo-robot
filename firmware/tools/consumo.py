@@ -554,6 +554,90 @@ def trazar(global_m, ruta, donde="a la batería"):
     return False
 
 
+def resumen_sesion(m, offset_ma=0.0):
+    """Estadísticas de toda la sesión con NEO alimentado, sin estados (sesiones sin log de NEO)."""
+    m = dict(m, i=m["i"] - offset_ma, imax=m["imax"] - offset_ma)
+    vivo = m["i"] >= UMBRAL_APAGADO_MA
+    return estadisticas(m, vivo, duraciones(m["t"])) if vivo.any() else None
+
+
+def analizar_sesiones(reposo, conversacion, interacciones, capacidad_mah=None):
+    """Reposo (sesiones enteras en reposo) y coste extra por interacción de una sesión con N.
+
+    Sin el log de NEO no se separan los estados: el reposo es la media de sesiones en las que
+    NEO solo escucha, y cada interacción cuesta lo que la sesión de conversación consume por
+    encima de ese reposo, repartido entre las N interacciones contadas a mano.
+    """
+    def juntar(lista):
+        seg = sum(r["tiempo_s"] for r in lista)
+        pond = lambda k: sum(r[k] * r["tiempo_s"] for r in lista) / seg
+        return {"tiempo_s": round(seg, 1), "i_media_ma": round(pond("i_media_ma"), 1),
+                "p_media_mw": round(pond("p_media_mw"), 0), "v_media_v": round(pond("v_media_v"), 3),
+                "i_max_ma": max(r["i_max_ma"] for r in lista), "v_min_v": min(r["v_min_v"] for r in lista)}
+
+    res = {"reposo": juntar(reposo) if reposo else None, "conversacion": None, "autonomia_estimada": None}
+    rep = res["reposo"]
+    if conversacion and rep and interacciones:
+        c = juntar(conversacion)
+        extra_j = (c["p_media_mw"] - rep["p_media_mw"]) * c["tiempo_s"] / 1000 / interacciones
+        extra_mah = (c["i_media_ma"] - rep["i_media_ma"]) * c["tiempo_s"] / 3600 / interacciones
+        res["conversacion"] = dict(c, interacciones=interacciones, extra_por_interaccion_j=round(extra_j, 2),
+                                   extra_por_interaccion_mah=round(extra_mah, 3))
+        if capacidad_mah:
+            # t_int = 0: el coste por interacción ya es solo lo que pasa del reposo
+            res["autonomia_estimada"] = autonomia(rep["p_media_mw"], extra_j, 0, capacidad_mah, rep["v_media_v"], 1.0)
+    elif rep and capacidad_mah:
+        res["autonomia_estimada"] = autonomia(rep["p_media_mw"], 0, 0, capacidad_mah, rep["v_media_v"], 1.0)
+        res["autonomia_estimada"] = {"0_interacciones_h": res["autonomia_estimada"]["0_interacciones_h"]}
+    return res
+
+
+def cmd_sesiones(args):
+    def leer_todas(rutas):
+        out = []
+        for ruta in rutas or []:
+            r = resumen_sesion(leer(open(ruta, encoding="utf-8", errors="replace"))[0], args.offset_ma)
+            if r:
+                out.append(dict(r, log=Path(ruta).name))
+            else:
+                print(f"Aviso: {ruta} no tiene muestras con NEO alimentado; se omite.")
+        return out
+    reposo, conv = leer_todas(args.reposo), leer_todas(args.conversacion)
+    res = analizar_sesiones(reposo, conv, args.interacciones, args.capacidad_mah)
+    res.update({"fecha": f"{datetime.now():%Y-%m-%d %H:%M}", "offset_ma": args.offset_ma,
+                "punto_de_medida": LADOS["bateria"][0], "capacidad_mah": args.capacidad_mah,
+                "sesiones": {"reposo": reposo, "conversacion": conv}})
+    L = [f"# Consumo de NEO desde la batería, por sesiones — {res['fecha']}", "",
+         f"Punto de medida: {res['punto_de_medida']}. Offset restado: {args.offset_ma} mA. "
+         "Sin el log de NEO: cada sesión se mide entera (ver docs/experimento-consumo.md).", "",
+         "| Sesión | Tiempo (s) | I media (mA) | I p95 (mA) | I máx (mA) | P media (mW) | V media | V mín |",
+         "|---|---|---|---|---|---|---|---|"]
+    for tipo in ("reposo", "conversacion"):
+        for r in res["sesiones"][tipo]:
+            L.append(f"| {r['log']} | {r['tiempo_s']} | **{r['i_media_ma']}** | {r['i_p95_ma']} | {r['i_max_ma']} | "
+                     f"{r['p_media_mw']:.0f} | {r['v_media_v']} | {r['v_min_v']} |")
+    if res["reposo"]:
+        r = res["reposo"]
+        L += ["", f"**Reposo:** {r['i_media_ma']} mA, {r['p_media_mw']:.0f} mW a {r['v_media_v']} V "
+                  f"({r['tiempo_s']} s en total)."]
+    if res["conversacion"]:
+        c = res["conversacion"]
+        L.append(f"**Conversación:** {c['i_media_ma']} mA de media en {c['tiempo_s']} s con {c['interacciones']} "
+                 f"interacciones; cada una cuesta {c['extra_por_interaccion_j']} J "
+                 f"({c['extra_por_interaccion_mah']} mAh) por encima del reposo.")
+    if res["autonomia_estimada"]:
+        L += ["", f"## Autonomía estimada ({args.capacidad_mah} mAh)", "", "| Uso | P media (mW) | Horas |", "|---|---|---|"]
+        for k, r in res["autonomia_estimada"].items():
+            L.append(f"| reposo + {k.split('_')[0]} interacciones/h | {r['p_media_mw']:.0f} | **{r['horas']}** |")
+    texto = "\n".join(L) + "\n"
+    salida = Path(args.salida)
+    salida.mkdir(parents=True, exist_ok=True)
+    (salida / "sesiones.json").write_text(json.dumps(res, ensure_ascii=False, indent=2), encoding="utf-8")
+    (salida / "informe_sesiones.md").write_text(texto, encoding="utf-8")
+    print(texto)
+    print(f"Escrito en {salida}: sesiones.json, informe_sesiones.md")
+
+
 def analizar_descarga(m, eventos, offset_ma=0.0, bloque_s=60):
     """Descarga completa (2.3): duración hasta el corte, carga y energía entregadas, reinicios.
 
@@ -671,8 +755,16 @@ def main():
     d.add_argument("--capacidad-mah", type=float, default=None, help="capacidad del pack, para el %% entregado")
     d.add_argument("--estimacion-h", type=float, default=None, help="autonomía estimada por `analizar`, para comparar")
     d.add_argument("--salida", default=str(RAIZ.parent / "docs" / "metrics" / f"autonomia_{datetime.now():%Y%m%d}"))
+    se = sub.add_parser("sesiones", help="consumo por sesiones enteras, sin el log de NEO")
+    se.add_argument("--reposo", nargs="+", help="sesiones en las que NEO solo escucha")
+    se.add_argument("--conversacion", nargs="+", help="sesiones con N interacciones contadas a mano")
+    se.add_argument("--interacciones", type=int, help="interacciones completas en las sesiones de conversación")
+    se.add_argument("--offset-ma", type=float, default=0.0)
+    se.add_argument("--capacidad-mah", type=float, default=None, help="capacidad del pack (3 celdas en paralelo)")
+    se.add_argument("--salida", default=str(RAIZ.parent / "docs" / "metrics" / f"consumo_{datetime.now():%Y%m%d}"))
     args = p.parse_args()
-    {"grabar": cmd_grabar, "offset": cmd_offset, "analizar": cmd_analizar, "descarga": cmd_descarga}[args.cmd](args)
+    {"grabar": cmd_grabar, "offset": cmd_offset, "analizar": cmd_analizar, "descarga": cmd_descarga,
+     "sesiones": cmd_sesiones}[args.cmd](args)
 
 
 if __name__ == "__main__":
