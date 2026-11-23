@@ -247,7 +247,7 @@ Pendiente para cerrar 1.4: las sesiones completas del protocolo (offset, 5 arran
 ### 1.7 Actualización por WiFi (OTA)
 **Descripción:** actualizar el firmware sin abrir la caja, para dejar NEO encapsulado.  
 **Criterio de aceptación:** una subida por WiFi con NEO alimentado por batería; un firmware que no llega a conectar vuelve solo al anterior (rollback); guía de uso.  
-**Implementación (20/11), basada en la del smartRele:** ArduinoOTA con contraseña (`NEO_OTA_PASS` en `config_local.h`; sin ella, OTA desactivada), mDNS `neo.local`, env `esp32dev_ota` (`upload_protocol = espota`). Diferencias con el smartRele:
+**Implementación (20/11), basada en la del smartRele:** ArduinoOTA con contraseña (`NEO_OTA_PASS` en `config_local.h`; sin ella, OTA desactivada), subida por IP (sin mDNS, ver abajo), env `esp32dev_ota` (`upload_protocol = espota`). Diferencias con el smartRele:
 - La red de NEO es bajo demanda: OTA escucha mientras hay WiFi (10 min tras arrancar o tras «Hola NEO») y se cierra al apagar la radio.
 - Rollback: `verifyRollbackLater()` deja el firmware nuevo pendiente hasta que conecta al WiFi; si se reinicia antes, el bootloader vuelve al anterior.
 - Durante la subida la OLED muestra el porcentaje; un error reinicia NEO en el firmware intacto.
@@ -255,6 +255,8 @@ Pendiente para cerrar 1.4: las sesiones completas del protocolo (offset, 5 arran
 
 Firmware: 2,45 MB de los 3,25 MB de cada ranura. Guía en [`docs/ota.md`](docs/ota.md).  
 **Estado: COMPLETO (20/11).** Subida por WiFi probada en la placa: OLED con el porcentaje y reinicio en el firmware nuevo. Aprendido en la prueba (en `docs/ota.md` y `docs/hardware.md`): el flasheo por el CH343 falla con la OLED conectada porque su SDA es GPIO46, un pin de arranque; por el USB nativo funciona sin tocar nada. Windows no resolvió `neo.local` (se usa la IP del log) y la subida exige quitar la VPN y estar en la misma red que NEO.
+
+**Corrección del 23/11: OTA sin mDNS.** Con mDNS activo, a NEO le quedaban 7–13 KB de DRAM interna (antes de OTA, ~23 KB): el WebSocket dejaba de responder a los ping del servidor, cortaba el envío del audio (`Corte durante envío de audio`) y no reconectaba, y NEO decía «Mi servidor no responde». Con `ArduinoOTA.setMdnsEnabled(false)` la consulta completa vuelve a funcionar (audio de 86 KB recibido, STT, LLM y TTS). Desde entonces se sube siempre por IP.
 
 ### 1.8 Aceleración de la respuesta (Fases 1 y 3 del plan)
 **Descripción:** bajar el tiempo hasta que NEO empieza a hablar con el mismo hardware. Del [plan](docs/metrics/aceleracion_20261030/PLAN.md) se ejecutan solo la **Fase 1** (modelo: LFM3 frente a gemma4:e2b y qwen2.5:3b) y la **Fase 3** (TTS); las Fases 2, 4, 5 y 6 pasan al Backlog (decisión del 20/11). La Fase 0 (instrumentación y líneas base) se cerró el 31/10: ruido de medición Δ_AA = 0,24 s, umbral de ganancia 0,49 s.  

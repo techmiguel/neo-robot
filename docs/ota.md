@@ -32,7 +32,8 @@ Durante la subida, la OLED muestra `OTA` y el porcentaje, y NEO no atiende el wa
 void setup() {
     WiFi.begin("red", "clave");
     while (WiFi.status() != WL_CONNECTED) delay(200);
-    ArduinoOTA.setHostname("neo");          // el PC lo encuentra como neo.local (mDNS)
+    ArduinoOTA.setHostname("neo");
+    ArduinoOTA.setMdnsEnabled(false);       // mDNS gasta DRAM interna que NEO no tiene: se sube por IP
     ArduinoOTA.setPassword("una-clave");    // sin clave, cualquiera en la red podría reflashearlo
     ArduinoOTA.begin();                     // escucha en el puerto UDP 3232
 }
@@ -57,7 +58,7 @@ void loop() {
    ```powershell
    pio device monitor -e esp32dev --port COM8
    ```
-   Al conectar el WiFi deben aparecer `[WiFi] Conectado. IP: …` (anotar la IP) y `[OTA] escuchando en neo.local:3232`. Si sale `[OTA] desactivada`, falta la clave del paso 1.
+   Al conectar el WiFi deben aparecer `[WiFi] Conectado. IP: …` (anotar la IP) y `[OTA] escuchando en <IP>:3232  heap DRAM: …`. Si sale `[OTA] desactivada`, falta la clave del paso 1.
 4. Guardar la misma clave en el PC como variable de entorno (PowerShell, una vez; abre una terminal nueva después):
    ```powershell
    setx NEO_OTA_PASS "tu-clave"
@@ -70,13 +71,9 @@ Antes de nada:
 - **Sin VPN** (Proton VPN u otra): la subida necesita que NEO se conecte de vuelta al PC por la red local.
 
 1. Despertar a NEO («Hola NEO») o encenderlo: tienes 10 minutos.
-2. Desde `firmware/`:
+2. Desde `firmware/`, siempre con la IP de NEO (no hay mDNS, así que `neo.local` no existe; la IP sale en el monitor o en tu router):
    ```powershell
-   pio run -e esp32dev_ota -t upload
-   ```
-   Si el PC no resuelve `neo.local` (Windows sin Bonjour, o algunos routers), usa la IP que muestra el monitor o tu router:
-   ```powershell
-   pio run -e esp32dev_ota -t upload --upload-port 192.168.1.50
+   pio run -e esp32dev_ota -t upload --upload-port 192.168.87.142
    ```
 3. NEO muestra `OTA nn %`, reinicia y, al conectar, confirma el firmware nuevo.
 
@@ -95,7 +92,8 @@ El env `esp32dev_ota` compila el mismo firmware que `esp32dev`. Como sus rutas d
 |---|---|---|
 | `No response from device` | NEO tiene la red apagada (más de 10 min en reposo) | Decir «Hola NEO» y repetir |
 | `Authentication Failed` | La clave del PC no es la de `config_local.h` | Revisar `NEO_OTA_PASS` en los dos lados; `setx` solo afecta a terminales nuevas |
-| `Host neo.local not found` | Windows no resuelve mDNS (pasó el 20/11) | Usar `--upload-port <IP>`; la IP sale en el monitor (`[WiFi] Conectado. IP:`) |
+| `Host neo.local not found` | Sin mDNS desde el 23/11, el nombre no existe | Usar `--upload-port <IP>`; la IP sale en el monitor (`[WiFi] Conectado. IP:`) |
+| `No response from the ESP` con NEO despierto | La VPN activa, o NEO atascado enviando audio | Quitar la VPN; si sigue, flashear por el USB nativo |
 | Se queda en `Waiting for device...` | La VPN o el firewall bloquean la conexión de NEO hacia el PC | Quitar la VPN y permitir Python en redes privadas |
 | NEO no aparece en la red | El PC está en otra Wi-Fi que NEO | Conectar el PC a la red de NEO |
 | La subida se corta a mitad | WiFi débil o NEO se quedó sin batería | Repetir: la versión anterior sigue intacta |

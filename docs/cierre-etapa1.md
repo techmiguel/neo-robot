@@ -21,12 +21,12 @@ Puertos de referencia en este PC: NEO tiene dos USB-C, el **CH343 en COM8** (log
    ```powershell
    pio device monitor -e esp32dev --port COM8
    ```
-   Debe salir `[OTA] escuchando en neo.local:3232` cuando conecte el WiFi. Anota la IP que muestra.
+   Debe salir `[OTA] escuchando en <IP>:3232` cuando conecte el WiFi. Anota la IP que muestra.
 4. Sin tocar nada, sube el mismo firmware por WiFi (en los 10 min siguientes al arranque):
    ```powershell
    pio run -e esp32dev_ota -t upload
    ```
-   La primera vez compila el env entero (~10 min). Si no encuentra `neo.local`, añade `--upload-port <IP>`. La OLED muestra `OTA nn %`, NEO reinicia y en el monitor sale `[OTA] firmware nuevo confirmado en app1`.
+   La primera vez compila el env entero (~10 min). Añade siempre `--upload-port <IP>` (sin mDNS no hay `neo.local`). La OLED muestra `OTA nn %`, NEO reinicia y en el monitor sale `[OTA] firmware nuevo confirmado en app1`.
 5. Repite el paso 4 con NEO alimentado solo por batería. Con eso se cierra 1.7.
 
 Detalle y problemas comunes en [`ota.md`](ota.md).

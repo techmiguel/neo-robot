@@ -14,5 +14,5 @@
 // Actualización por WiFi (OTA). Vacío = desactivada. Usa la misma clave en la
 // variable de entorno NEO_OTA_PASS del PC para subir: pio run -e esp32dev_ota -t upload
 #define NEO_OTA_PASS ""
-// Nombre en la red: el PC lo encuentra como <NEO_OTA_HOST>.local
+// Nombre de NEO para ArduinoOTA (sin mDNS: no se anuncia en la red; se sube por IP)
 #define NEO_OTA_HOST "neo"

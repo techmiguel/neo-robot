@@ -4,6 +4,8 @@
 
 #include "ota.h"
 #include <ArduinoOTA.h>
+#include <WiFi.h>
+#include <esp_heap_caps.h>
 #include <esp_ota_ops.h>
 
 // El core llama a esta función al arrancar. Con true, la app recién subida por OTA queda
@@ -22,6 +24,9 @@ void Ota::begin(const char* hostname, const char* password) {
         // Los setters de ArduinoOTA solo valen antes del primer begin().
         ArduinoOTA.setHostname(hostname);
         ArduinoOTA.setPassword(password);
+        // Sin mDNS: su tarea y sus búferes viven en la DRAM interna, que NEO tiene al límite
+        // (con mDNS quedaban ~9 KB y el WebSocket dejaba de enviar). Se sube por IP.
+        ArduinoOTA.setMdnsEnabled(false);
         ArduinoOTA.onStart([this]() {
             _progreso = 0;
             _enCurso  = true;
@@ -42,7 +47,8 @@ void Ota::begin(const char* hostname, const char* password) {
     }
     ArduinoOTA.begin();
     _activo = true;
-    Serial.printf("[OTA] escuchando en %s.local:3232\n", hostname);
+    Serial.printf("[OTA] escuchando en %s:3232  heap DRAM: %u\n", WiFi.localIP().toString().c_str(),
+                  heap_caps_get_free_size(MALLOC_CAP_INTERNAL));
 }
 
 void Ota::end() {

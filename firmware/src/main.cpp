@@ -48,7 +48,7 @@
 #define NEO_OTA_PASS ""                     // vacío = OTA desactivada
 #endif
 #ifndef NEO_OTA_HOST
-#define NEO_OTA_HOST "neo"                  // mDNS: neo.local
+#define NEO_OTA_HOST "neo"                  // nombre para ArduinoOTA (sin mDNS)
 #endif
 static const char*    SERVIDOR_HOST   = NEO_SERVIDOR_HOST;
 static const uint16_t SERVIDOR_PORT   = 8765;

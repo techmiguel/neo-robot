@@ -226,7 +226,7 @@ leave-one-speaker-out, negative speech) are in
 | `pio run -e …` | Purpose |
 |---|---|
 | `esp32dev` | Full firmware: wake word, WebSocket, audio, OLED |
-| `esp32dev_ota` | Same firmware, uploaded over WiFi to `neo.local` ([guide](docs/ota.md)) |
+| `esp32dev_ota` | Same firmware, uploaded over WiFi to NEO's IP ([guide](docs/ota.md)) |
 | `hw_test` | Checks OLED, microphone, speaker and button |
 | `loopback_test` | Plays the microphone through the speaker |
 | `wake_word_test` | Wake word inference without the server |
