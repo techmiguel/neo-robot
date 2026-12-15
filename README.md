@@ -7,7 +7,7 @@
 ![Language](https://img.shields.io/badge/speaks-Spanish-yellow)
 
 **NEO** is a DIY smart speaker built around an **ESP32-S3**. You say **"Hola NEO"**: a
-15 KB **TinyML** model (TensorFlow Lite Micro, int8) recognizes the **wake word on the
+16 KB **TinyML** model (TensorFlow Lite Micro, int8) recognizes the **wake word on the
 chip, offline**. Then you ask anything, hands-free. A Python server on your PC transcribes
 the question with **Whisper**, answers it with a **local LLM (Ollama: Gemma, Qwen)** or the
 cloud (Groq), and talks back through the speaker with **streaming text-to-speech**.

@@ -4,7 +4,7 @@
 [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
 
 **NEO** es un altavoz inteligente de código abierto que puedes montar tú mismo con un
-**ESP32-S3**. Le dices **«Hola NEO»** y un modelo **TinyML** de 15 KB (TensorFlow Lite
+**ESP32-S3**. Le dices **«Hola NEO»** y un modelo **TinyML** de 16 KB (TensorFlow Lite
 Micro, int8) reconoce la **palabra de activación en el propio chip, sin internet**. Luego le
 preguntas lo que quieras, con las manos libres: un servidor Python en tu PC transcribe con
 **Whisper**, responde con un **LLM local (Ollama: Gemma, Qwen)** o en la nube (Groq) y NEO
