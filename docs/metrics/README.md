@@ -35,7 +35,7 @@ Las métricas permiten:
 **Contexto del modelo:**
 - Tipo: CNN (TensorFlow Lite Micro)
 - Cuantización: int8
-- Tamaño: 15 KB
+- Tamaño: 16 KB (16.024 B, `firmware/src/models/modelo_wake_word.h`)
 - Arena RAM: 150 KB
 - Buffer: SRAM interna (no PSRAM)
 - Núcleo: Core 1 @ 240 MHz
