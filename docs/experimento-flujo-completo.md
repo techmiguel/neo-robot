@@ -26,7 +26,7 @@ El grupo **«Primera pregunta tras Hola NEO»** solo incluye los turnos que sigu
 2. Servidor: el panel con los dos perfiles.
    ```bash
    cd servidor
-   python -m src.benchmark.panel --ollama-model qwen2.5:3b --whisper-model "C:/Users/Miguel Angel/.cache/neo/whisper-small"
+   python -m src.benchmark.panel --ollama-model qwen2.5:3b --whisper-model "~/.cache/neo/whisper-small"
    ```
 3. Monitor serie de NEO, en otra terminal. `platformio.ini` ya activa los filtros `time` y `log2file`, así que el log queda en `firmware/platformio-device-monitor-*.log` con la hora del PC, y el panel lo encuentra solo.
    ```bash
