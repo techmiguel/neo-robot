@@ -17,7 +17,7 @@ Todas las cifras están **medidas en la placa real**, con los datos en el reposi
 
 - **Palabra de activación offline en un microcontrolador:** CNN sobre MFCC, int8, con los
   kernels SIMD de ESP-NN. 0,32–0,40 s por inferencia y ~1,1 s desde que terminas de decir
-  «Hola NEO» hasta que responde. Exactitud en test: 95,7 %. Incluye todo el entrenamiento.
+  «Hola NEO» hasta que confirma la palabra. Exactitud en test: 95,7 % con dos voces. Incluye todo el entrenamiento.
 - **Local primero:** la placa habla con tu PC en la red local y, si no está, con una copia
   en la nube. El servidor puede ir **todo en local** (faster-whisper + Ollama) o con los
   planes gratuitos de Groq y edge-tts.

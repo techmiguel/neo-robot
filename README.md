@@ -39,7 +39,7 @@ flowchart TB
 
 - **Offline wake word on a microcontroller.** A CNN on MFCC features, quantized to int8
   and accelerated with Espressif's ESP-NN SIMD kernels: **0.32–0.40 s per inference**,
-  **~1.1 s** from the end of "Hola NEO" to NEO answering. Test accuracy 95.7 %; the full
+  **~1.1 s** from the end of "Hola NEO" to the wake word being confirmed. Test accuracy 95.7 % on two speakers; the full
   training pipeline is included.
 - **Local-first.** The board talks to your PC on the LAN; if it is not there, it falls
   back to a cloud deployment. The server can run **fully local** (faster-whisper + Ollama)
