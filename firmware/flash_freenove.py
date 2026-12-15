@@ -18,8 +18,8 @@ import os
 PORT = "COM8"
 BAUD = 115200
 BUILD_DIR = os.path.join(os.path.dirname(__file__), ".pio", "build", "loopback_test")
-ESPTOOL = r"C:\Users\Miguel Angel\.platformio\packages\tool-esptoolpy\esptool.py"
-SDK_DIR = r"C:\Users\Miguel Angel\.platformio\packages\framework-arduinoespressif32\tools\partitions"
+ESPTOOL = os.path.join(os.path.expanduser("~"), ".platformio", "packages", "tool-esptoolpy", "esptool.py")
+SDK_DIR = os.path.join(os.path.expanduser("~"), ".platformio", "packages", "framework-arduinoespressif32", "tools", "partitions")
 
 FLASH_ARGS = [
     "0x0", os.path.join(BUILD_DIR, "bootloader.bin"),
