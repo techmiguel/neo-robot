@@ -1,9 +1,3 @@
-# Instrucciones de contexto para asistentes IA — no pertenecen al repositorio
-CLAUDE.md
-.claude/
-.cursor/
-.cursorrules
-
 # Artefactos de entorno local
 .vscode/
 *.code-workspace
@@ -45,3 +39,6 @@ verification/
 /logs/
 hardware/**/~*.lck
 hardware/**/*.kicad_prl
+
+# Freerouting, descargado aparte (route_pcb.py)
+hardware/neo-lite/tools/freerouting.jar

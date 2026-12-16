@@ -13,7 +13,7 @@ Etapa A, sobre el PCB colocado por build_pcb.py (solo con el pre-ruteo bloqueado
      esa copia: franjas de 0,30 mm en el contorno (Freerouting no aplica la separación cobre-borde
      de KiCad), la cara superior bajo el cuerpo del módulo (GND superior entero bajo el ESP32-S3)
      y la cara superior junto a la lengüeta de U1 (cobre de +3V3 para disipar).
-  2. Rutea con Freerouting en modo consola (FREEROUTING_JAR o la ruta por defecto), GND incluida:
+  2. Rutea con Freerouting en modo consola (FREEROUTING_JAR, o freerouting.jar junto a este script), GND incluida:
      así cada pad de GND tiene conexión por pista y los planos solo la refuerzan. Las pistas
      bloqueadas del pre-ruteo van al DSN como fijas. --router.job_timeout corta el trabajo: la
      versión 2.1 no respeta -mp mientras queda algo sin rutear.
@@ -36,8 +36,7 @@ import pcbnew
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PCB = os.path.join(HERE, "..", "kicad", "NEO_Lite.kicad_pcb")
-JAR = os.environ.get("FREEROUTING_JAR",
-                     "/tmp/claude-0/-home-user-neo-robot/dd8d7098-3a22-5f9b-8848-8bacebb77396/scratchpad/fr/freerouting.jar")
+JAR = os.environ.get("FREEROUTING_JAR", os.path.join(HERE, "freerouting.jar"))
 STITCH_PITCH = 2.5        # mm, rejilla de vías de cosido
 VIA_D, VIA_DRILL = 0.6, 0.3
 # Rectángulos (x1, y1, x2, y2 en mm) de la cara superior:
