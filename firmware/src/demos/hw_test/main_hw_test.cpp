@@ -134,7 +134,8 @@ void setup() {
     delay(500);
     Serial.println("\n[HW] ===== TEST DE HARDWARE =====");
     Serial.println("[HW] Placa: Freenove ESP32-S3 WROOM CAM");
-    Serial.println("[HW] Pines: MIC(1,3,14) SPK(21,47,41) OLED(46,42) BTN(0)");
+    Serial.printf("[HW] Pines: MIC(%d,%d,%d) SPK(%d,%d,%d) OLED(%d,%d) BTN(0)\n",
+                  MIC_WS, MIC_SCK, MIC_SD, SPK_BCLK, SPK_LRCK, SPK_DIN, OLED_SDA, OLED_SCL);
 
     static Oled oled_inst;
     oled = &oled_inst;

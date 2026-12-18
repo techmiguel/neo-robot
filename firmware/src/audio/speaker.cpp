@@ -42,6 +42,12 @@ bool Speaker::begin() {
         return false;
     }
 
+#ifdef NEO_LITE
+    // Se enciende tras configurar el I2S para que no arranque con el reloj parado
+    pinMode(SPK_SD_MODE, OUTPUT);
+    digitalWrite(SPK_SD_MODE, HIGH);
+#endif
+
     Serial.println("[SPK] Inicializado correctamente");
     return true;
 }
