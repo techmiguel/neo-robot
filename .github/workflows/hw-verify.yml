@@ -1,0 +1,60 @@
+# Hardware verification CI, written by `kicadverify init --ci github`.
+# Every push runs the deterministic requirements and publishes the traceability report (job
+# summary), a JUnit file and the raw evidence. The `fab` gate fails the job unless every
+# requirement that must hold before fabrication is VERIFIED (or explicitly waived/excluded); on push
+# and pull_request that failure is reported but does not fail the job, only on workflow_dispatch.
+#
+# kicad-cli runs in the official KiCad image through a small wrapper; kicad-verify itself runs on
+# the runner's Python. HOME=/home/kicad inside the image keeps its global library tables (without
+# them ERC/DRC report every symbol and footprint as missing from its library).
+# kicad-verify is pinned to the version that wrote this file: a new version can change verdicts
+# and invalidate sign-offs (see its CHANGELOG), so bump it on purpose.
+name: hw-verify
+on:
+  push:
+    paths: ["hardware/neo-lite/**", ".github/workflows/hw-verify.yml"]
+  pull_request:
+    paths: ["hardware/neo-lite/**", ".github/workflows/hw-verify.yml"]
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      KICAD_IMAGE: kicad/kicad:10.0
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: kicad-cli wrapper
+        run: |
+          docker pull --quiet "$KICAD_IMAGE"
+          mkdir -p "$RUNNER_TEMP/bin"
+          cat > "$RUNNER_TEMP/bin/kicad-cli" <<'SH'
+          #!/bin/sh
+          exec docker run --rm -i -u 0:0 -e HOME=/home/kicad -v "$GITHUB_WORKSPACE:$GITHUB_WORKSPACE" \
+            -v /tmp:/tmp -w "$PWD" "$KICAD_IMAGE" kicad-cli "$@"
+          SH
+          chmod +x "$RUNNER_TEMP/bin/kicad-cli"
+          echo "KICAD_CLI=$RUNNER_TEMP/bin/kicad-cli" >> "$GITHUB_ENV"
+      - name: Install kicad-verify
+        run: |
+          pip install --quiet "git+https://github.com/techmiguel/kicad-verify@v0.6.0"
+          kicadverify setup
+      # Push and PR only report (summary + artifact) while the gate is BLOCKED by known findings
+      # (hardware/neo-lite/docs/fase6b-puerta-fab.md); run the workflow by hand to enforce it.
+      - name: Verify (fab gate)
+        continue-on-error: ${{ github.event_name != 'workflow_dispatch' }}
+        run: >-
+          kicadverify verify hardware/neo-lite/kicad --gate fab
+          --junit hw-verify-junit.xml --markdown "$GITHUB_STEP_SUMMARY"
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hw-verify-reports
+          path: |
+            hw-verify-junit.xml
+            hardware/neo-lite/kicad/verification/pcb/reports/verify_report.json
+            hardware/neo-lite/kicad/verification/pcb/reports/verification_report.md
+            hardware/neo-lite/kicad/verification/pcb/reports/evidence/

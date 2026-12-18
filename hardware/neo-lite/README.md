@@ -21,6 +21,9 @@ funciona el firmware, así que el modelo de wake word no cambia.
 | 6 | Revisión del PCB antes de fabricar: enchufado en caliente, USB-C, par USB, desacoplo, disipación de U1 | Entregada (revisión C): `docs/fase6-revision.md`; `tools/review_pcb.py` sin fallos |
 | 7 | Firmware: entorno de la placa (USB CDC, pines de la OLED, SD_MODE) | Entregada sin probar en placa: entornos `neo_lite` y `neo_lite_hw_test`, diferencias de pines en `docs/hardware.md` |
 
+Fase 6b, puerta `fab` de kicad-verify y coste con precios del 18-12-2026: `docs/fase6b-puerta-fab.md`.
+La puerta sigue bloqueada por 8 requisitos (ninguno es un error de conexión); el pedido cuesta 81,94 USD por 5 placas.
+
 ## Herramientas
 
 `tools/gen_schematic.py` genera el esquemático (`kicad/NEO_Lite.kicad_sch`) y

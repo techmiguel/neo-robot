@@ -31,6 +31,9 @@ import math
 import os
 import sys
 
+FPDIR = (os.environ.get("KICAD10_FOOTPRINT_DIR") or os.environ.get("KICAD9_FOOTPRINT_DIR")
+        or "/usr/share/kicad/footprints")  # Windows: C:/Program Files/KiCad/10.0/share/kicad/footprints
+
 import pcbnew
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -131,7 +134,7 @@ def main(*args):
     j1 = b.FindFootprintByReference("J1")
     # frente del cuerpo según el dibujo de fabricación de la huella de la biblioteca (en la placa, F.Fab
     # contiene además el contorno de serigrafía que silk_cleanup.py mueve ahí); J1 va sin girar
-    lib = pcbnew.FootprintLoad("/usr/share/kicad/footprints/Connector_USB.pretty", j1.GetFPID().GetLibItemName().wx_str())
+    lib = pcbnew.FootprintLoad(os.path.join(FPDIR, "Connector_USB.pretty"), j1.GetFPID().GetLibItemName().wx_str())
     fab = [g for g in lib.GraphicalItems() if g.GetLayer() == pcbnew.F_Fab and isinstance(g, pcbnew.PCB_SHAPE)]
     front = T(j1.GetPosition().y) + max(T(max(g.GetStart().y, g.GetEnd().y)) for g in fab)
     prot = front - T(edge.GetBottom())

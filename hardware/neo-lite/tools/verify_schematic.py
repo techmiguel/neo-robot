@@ -26,7 +26,8 @@ from sexpdata import Symbol
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..")
 SCH = os.path.join(ROOT, "kicad", "NEO_Lite.kicad_sch")
-FPDIR = "/usr/share/kicad/footprints"
+FPDIR = (os.environ.get("KICAD10_FOOTPRINT_DIR") or os.environ.get("KICAD9_FOOTPRINT_DIR")
+        or "/usr/share/kicad/footprints")  # Windows: C:/Program Files/KiCad/10.0/share/kicad/footprints
 sys.path.insert(0, HERE)
 from bom_fase1 import BOM  # noqa: E402
 
