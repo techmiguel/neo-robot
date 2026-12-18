@@ -62,6 +62,23 @@ Connect the speaker between **L+ and L−** (or R+ and R−). The PAM8403 output
 The onboard **BOOT** button (GPIO 0): a short press records a question without the
 wake word; a 1.5 s press asks for the informal USD rate (El Toque).
 
+## NEO Lite pin differences
+
+The `neo_lite` firmware environment (and `neo_lite_hw_test` for bring-up) builds the same
+firmware for the NEO Lite board. Only these differ from the breadboard; the microphone, I2S
+output pins and the BOOT button are the same. Not yet tested on a fabricated board.
+
+| Function | Breadboard (`esp32dev`) | NEO Lite (`neo_lite`) |
+|---|---|---|
+| Module | ESP32-S3-WROOM-1-N8R8 | ESP32-S3-WROOM-1-N16R8 (same 8 MB partition table) |
+| Serial console and flashing | UART0 through the CH343 bridge | Native USB CDC (GPIO 19/20), no bridge |
+| OLED SDA | GPIO 46 | GPIO 2 (SCL stays on GPIO 42) |
+| Audio output | PCM5100A + PAM8403, SCK to GND | MAX98357A on the same BCK/LCK/DIN; SD_MODE on GPIO 40, driven high after I2S starts |
+| Amplifier gain | PAM8403, fixed | 6 dB set by R7 (0 Ω to VDD); fit R8 instead of R7 for 12 dB |
+
+With native USB the serial port only appears once the firmware is running; if a sketch
+crashes before that, hold BOOT while plugging in to enter download mode.
+
 ## Things that will bite you
 
 - **Two I2S buses, never one.** The microphone uses I2S_NUM_0 and the DAC I2S_NUM_1.

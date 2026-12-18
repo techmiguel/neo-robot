@@ -43,7 +43,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        env: [esp32dev, hw_test, wake_word_test]
+        env: [esp32dev, hw_test, wake_word_test, neo_lite, neo_lite_hw_test]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

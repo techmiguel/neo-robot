@@ -11,6 +11,10 @@
 static const int SPK_BCLK = 21;
 static const int SPK_LRCK = 47;
 static const int SPK_DIN  = 41;
+#ifdef NEO_LITE
+// MAX98357A: SD_MODE alto = encendido (canal izquierdo); bajo = apagado
+static const int SPK_SD_MODE = 40;
+#endif
 
 class Speaker {
 public:

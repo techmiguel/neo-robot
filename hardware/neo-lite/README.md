@@ -19,7 +19,7 @@ funciona el firmware, así que el modelo de wake word no cambia.
 | 4 | Ruteo y DRC | Entregada: `docs/fase4-ruteo.md`; DRC sin errores ni conexiones pendientes, paridad con el esquemático |
 | 5 | Fabricación (Gerber, BOM, CPL) | Entregada: `docs/fase5-fabricacion.md`; paquete en `production/` |
 | 6 | Revisión del PCB antes de fabricar: enchufado en caliente, USB-C, par USB, desacoplo, disipación de U1 | Entregada (revisión C): `docs/fase6-revision.md`; `tools/review_pcb.py` sin fallos |
-| 7 | Firmware: entorno de la placa (USB CDC, pines de la OLED, SD_MODE) | Pendiente |
+| 7 | Firmware: entorno de la placa (USB CDC, pines de la OLED, SD_MODE) | Entregada sin probar en placa: entornos `neo_lite` y `neo_lite_hw_test`, diferencias de pines en `docs/hardware.md` |
 
 ## Herramientas
 

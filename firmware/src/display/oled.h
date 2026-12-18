@@ -1,7 +1,7 @@
 #pragma once
 /*
  * oled.h — Wrapper para pantalla OLED SSD1306 vía I2C
- * SDA→46, SCL→42, dirección I2C 0x3C
+ * SDA→46 (NEO Lite: GPIO2), SCL→42, dirección I2C 0x3C
  * Módulo 1.1 (Fase 1)
  *
  * Librería: Adafruit SSD1306 + Adafruit GFX
@@ -14,7 +14,11 @@
 #include <Adafruit_GFX.h>
 #include <Adafruit_SSD1306.h>
 
+#ifdef NEO_LITE
+static const int OLED_SDA     = 2;    // NEO Lite: J2 lleva SDA a GPIO2 (GPIO46 es pin de arranque)
+#else
 static const int OLED_SDA     = 46;
+#endif
 static const int OLED_SCL     = 42;
 static const int OLED_WIDTH   = 128;
 static const int OLED_HEIGHT  = 64;
