@@ -1,5 +1,7 @@
 # Experimento: falsos positivos por hora del wake word en la placa (Entrega 1.1)
 
+> **23/11:** se mide con este protocolo, con NEO por USB (COM8). La idea del 20/11 de sacarlos del log de la descarga no es posible: con NEO soldado en la placa perforada, su log no llega al registrador. `analizar_log_wake.py` sigue leyendo también el formato del registrador, por si vuelve a haber cable.
+
 ## Objetivo
 
 Medir cuántas veces por hora NEO se despierta sin que nadie diga «Hola NEO», con audio de fondo continuo, en el firmware completo (`esp32dev`) tal como queda en uso.

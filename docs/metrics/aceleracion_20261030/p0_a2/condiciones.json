@@ -1,0 +1,48 @@
+{
+ "fecha": "2026-10-31T18:28:16",
+ "so": "Windows-10-10.0.19045-SP0",
+ "python": "3.10.0",
+ "cpu": {
+  "nombre": "Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz",
+  "nucleos_logicos": 8,
+  "nucleos_fisicos": 4
+ },
+ "ram_total_gb": 15.9,
+ "ram_libre_gb": 3.4,
+ "ollama": {
+  "host": "http://localhost:11434",
+  "version": "0.40.13",
+  "cargados": [
+   {
+    "modelo": "gemma4:e2b",
+    "gb": 1.01,
+    "gb_vram": 0.0
+   }
+  ]
+ },
+ "commit": "d4f097c",
+ "cambios_sin_commit": true,
+ "variables": {
+  "LLM_PROVIDER": "ollama",
+  "OLLAMA_HOST": "http://localhost:11434",
+  "OLLAMA_KEEP_ALIVE": "-1m",
+  "OLLAMA_MAX_LOADED_MODELS": "1",
+  "OLLAMA_MODEL": "qwen2.5-coder:3b",
+  "OLLAMA_MODELS": "B:\\ollama\\models",
+  "OLLAMA_NUM_PARALLEL": "1",
+  "OLLAMA_THINK": "false",
+  "PIPER_MODEL": "C:/Users/Miguel Angel/.cache/neo/piper/es_ES-sharvard-medium.onnx",
+  "STT_PROVIDER": "local",
+  "TTS_PROVIDER": "edge",
+  "WHISPER_MODEL_SIZE": "C:/Users/Miguel Angel/.cache/neo/whisper-base"
+ },
+ "prueba": "p0_a2",
+ "variantes": [
+  "b0=local,OLLAMA_MODEL=gemma4:e2b"
+ ],
+ "corpus": "B:\\embedded_ai_systems\\neo\\servidor\\logs\\panel\\20261031_125135\\corpus.csv",
+ "repeticiones": 3,
+ "calentamiento": 2,
+ "whisper": "small",
+ "limite": null
+}

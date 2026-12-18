@@ -8,6 +8,7 @@
  *   I,<us>,<n>,<i_media_0.1mA>,<i_max_0.1mA>,<v_mV>   cada 10 ms (n = muestras)
  *   N,<us>,<línea de NEO>                              cada línea que imprime NEO
  *
+ * INA219 en el lado de la batería: Vin+ ← OUT+ del TP4056, Vin− → IN+ del MT3608.
  * Conexiones: INA219 SDA→D2 (GPIO4), SCL→D1 (GPIO5), VCC→3V3, GND→GND común.
  *             TX de NEO (GPIO43) → D5 del D1 Mini (GPIO14). GND común.
  *
@@ -34,9 +35,11 @@ static const uint32_t BAUD_PC    = 921600;   // el USB del D1 Mini ya no compart
 
 static SoftwareSerial neo;
 
-// Configuración (registro 0x00): bus 16 V, PGA ÷4 (±160 mV = ±1,6 A con 0,1 Ω),
+// Configuración (registro 0x00): bus 16 V, PGA ÷8 (±320 mV = ±3,2 A con 0,1 Ω),
 // ADC de bus y shunt a 12 bit sin promediar (532 µs cada uno), modo continuo shunt+bus.
-static const uint16_t INA_CONFIG = 0x119F;
+// ÷8 porque en el lado de la batería (3–4,2 V) los picos de NEO pasan de 1,3 A; el LSB
+// del registro de shunt sigue siendo 10 µV con cualquier PGA, así que no se pierde resolución.
+static const uint16_t INA_CONFIG = 0x199F;
 static const uint64_t PERIODO_US = 1000;    // una lectura por ms
 static const uint64_t VENTANA_US = 10000;   // una línea I cada 10 ms
 
