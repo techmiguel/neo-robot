@@ -1,0 +1,82 @@
+# Project requirements. Inherits kicad-verify's base requirements (`kicadverify requirements`).
+# Every requirement needs a source (where it comes from) and a way to verify it:
+#   method: auto  + check: {...}   deterministic assertion (pin_net, value, footprint, field,
+#                                  net_exists, board_size, layer_count, track_width)
+#   method: model                  independent reviewer, evidence re-checked by code
+#   method: human                  sign-off bound to the design hash (`kicadverify signoff`)
+# gate: dev | fab | release | none   first gate at which it must be VERIFIED
+params:
+  fab:
+    profile: jlcpcb-1-2-layer-standard
+    # found by `kicadverify init` outside the project folder: check them
+    dir: ../production
+  # interconnects:                   # connectors that mate with another board (BRD-LINK-001)
+  #   - {name: sensor board, connector: J3, mate: {board: ../sensor/sensor.kicad_pro, connector: P1},
+  #      mapping: straight}          # straight, reverse, or a pin table {1: 2, 2: 1}
+  # isolation:                       # boards with mains or other hazardous voltages
+  #   barriers:
+  #     - {name: mains to SELV, a: {netclass: MAINS}, required_mm: 6.4,
+  #        source: {kind: regulatory, ref: "standard, table, insulation class, working voltage, PD, material group"}}
+  # net_currents: {"+5V": 2.0, "~/MOTOR.*": 3.5}   # A, for PCB-WIDTH-001 (IPC-2221); or a fixed min_power_width_mm
+  # net_voltages: {"/VIN": 12}
+  # mounting_holes: {drill_mm: 3.2, tol_mm: 0.1, expected: [[10, 10], [90, 10]]}
+  # interface: {step_user_origin: "100x149mm"}
+requirements:
+  # Los GPIO de U2 coinciden con los del entorno de firmware neo_lite (firmware/src)
+  - id: PRJ-FW-MIC-WS-001
+    text: "U2 pin 39 lleva /MIC_WS, el GPIO que usa el firmware"
+    source: {kind: design_intent, ref: "firmware/src: MIC_WS = 1 (audio/microphone.h)"}
+    check: {type: pin_net, ref: U2, pin: 39, net: "/MIC_WS"}
+    gate: fab
+  - id: PRJ-FW-MIC-SCK-001
+    text: "U2 pin 15 lleva /MIC_SCK, el GPIO que usa el firmware"
+    source: {kind: design_intent, ref: "firmware/src: MIC_SCK = 3 (audio/microphone.h)"}
+    check: {type: pin_net, ref: U2, pin: 15, net: "/MIC_SCK"}
+    gate: fab
+  - id: PRJ-FW-MIC-SD-001
+    text: "U2 pin 22 lleva /MIC_SD, el GPIO que usa el firmware"
+    source: {kind: design_intent, ref: "firmware/src: MIC_SD = 14 (audio/microphone.h)"}
+    check: {type: pin_net, ref: U2, pin: 22, net: "/MIC_SD"}
+    gate: fab
+  - id: PRJ-FW-SPK-BCLK-001
+    text: "U2 pin 23 lleva /SPK_BCLK, el GPIO que usa el firmware"
+    source: {kind: design_intent, ref: "firmware/src: SPK_BCLK = 21 (audio/speaker.h)"}
+    check: {type: pin_net, ref: U2, pin: 23, net: "/SPK_BCLK"}
+    gate: fab
+  - id: PRJ-FW-SPK-LRCK-001
+    text: "U2 pin 24 lleva /SPK_LRCK, el GPIO que usa el firmware"
+    source: {kind: design_intent, ref: "firmware/src: SPK_LRCK = 47 (audio/speaker.h)"}
+    check: {type: pin_net, ref: U2, pin: 24, net: "/SPK_LRCK"}
+    gate: fab
+  - id: PRJ-FW-SPK-DIN-001
+    text: "U2 pin 34 lleva /SPK_DIN, el GPIO que usa el firmware"
+    source: {kind: design_intent, ref: "firmware/src: SPK_DIN = 41 (audio/speaker.h)"}
+    check: {type: pin_net, ref: U2, pin: 34, net: "/SPK_DIN"}
+    gate: fab
+  - id: PRJ-FW-AMP-SD-001
+    text: "U2 pin 33 lleva /AMP_SD, el GPIO que usa el firmware"
+    source: {kind: design_intent, ref: "firmware/src: SPK_SD_MODE = 40 con NEO_LITE (audio/speaker.h)"}
+    check: {type: pin_net, ref: U2, pin: 33, net: "/AMP_SD"}
+    gate: fab
+  - id: PRJ-FW-OLED-SDA-001
+    text: "U2 pin 38 lleva /I2C_SDA, el GPIO que usa el firmware"
+    source: {kind: design_intent, ref: "firmware/src: OLED_SDA = 2 con NEO_LITE (display/oled.h)"}
+    check: {type: pin_net, ref: U2, pin: 38, net: "/I2C_SDA"}
+    gate: fab
+  - id: PRJ-FW-OLED-SCL-001
+    text: "U2 pin 35 lleva /I2C_SCL, el GPIO que usa el firmware"
+    source: {kind: design_intent, ref: "firmware/src: OLED_SCL = 42 (display/oled.h)"}
+    check: {type: pin_net, ref: U2, pin: 35, net: "/I2C_SCL"}
+    gate: fab
+  # - id: PRJ-PWR-001
+  #   text: "The MCU is supplied from +3V3"
+  #   source: {kind: datasheet, ref: "MCU datasheet, pin 1 VDD", file: datasheets/mcu.pdf}
+  #   check: {type: pin_net, ref: U1, pin: 1, net: "+3V3"}
+  # - id: PRJ-RELAY-001
+  #   method: model
+  #   text: "Relay contacts rated for 10 A at 250 VAC"
+  #   source: {kind: customer, ref: "Product spec v2, section 3"}
+  # - {id: PCB-MODEL-001, gate: none}      # override a base requirement
+disable: []
+  # - {id: ISO-SEP-001, reason: "No hazardous voltage: 5 V USB only", by: "Name", date: "2026-10-06"}
+  # - {id: PCB-HOLE-001, reason: "No enclosure: the board is mounted on standoffs chosen later", by: "Name", date: "2026-10-06"}

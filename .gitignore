@@ -41,7 +41,7 @@ firmware/platformio-device-monitor-*.log
 # Salidas de herramientas que se regeneran
 *.egg-info/
 .pytest_cache/
-verification/
+/verification/
 /logs/
 hardware/**/~*.lck
 hardware/**/*.kicad_prl

@@ -29,7 +29,8 @@ from preroute import preroute  # noqa: E402
 KDIR = os.path.join(HERE, "..", "kicad")
 SCH = os.path.join(KDIR, "NEO_Lite.kicad_sch")
 PCB = os.path.join(KDIR, "NEO_Lite.kicad_pcb")
-FPDIR = "/usr/share/kicad/footprints"
+FPDIR = (os.environ.get("KICAD10_FOOTPRINT_DIR") or os.environ.get("KICAD9_FOOTPRINT_DIR")
+        or "/usr/share/kicad/footprints")  # Windows: C:/Program Files/KiCad/10.0/share/kicad/footprints
 
 # Contorno: 31 × 43 mm, esquinas redondeadas de 1 mm
 X0, Y0, W, H, RC = 100.0, 100.0, 31.0, 43.0, 1.0

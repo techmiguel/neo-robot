@@ -23,7 +23,8 @@ from sexpdata import Symbol
 HERE = os.path.dirname(os.path.abspath(__file__))
 KDIR = os.path.join(HERE, "..", "kicad")
 PROJECT = "NEO_Lite"
-SYMDIR = "/usr/share/kicad/symbols"
+SYMDIR = (os.environ.get("KICAD10_SYMBOL_DIR") or os.environ.get("KICAD9_SYMBOL_DIR")
+        or "/usr/share/kicad/symbols")  # Windows: C:/Program Files/KiCad/10.0/share/kicad/symbols
 
 # ------------------------------------------------------------------ bibliotecas de símbolos
 _n = lambda x: x.value() if isinstance(x, Symbol) else x  # noqa: E731

@@ -1,0 +1,9 @@
+# Pines críticos copiados del DATASHEET (no del esquemático). Prefijo ~ = expresión regular.
+# U2: ESP32-S3-WROOM-1 datasheet v1.x, tabla «Pin Definitions» (pines 1–41; 41 = EPAD).
+U2: {1: GND, 2: "+3V3", 3: "/EN", 13: "/ESP_DN", 14: "/ESP_DP", 27: "/BOOT", 40: GND, 41: GND}
+# U4: MAX98357A datasheet (TQFN-16), «Pin Description»: VDD 7/8, GND 3/11/15 y EP.
+U4: {3: GND, 7: "+5V", 8: "+5V", 11: GND, 15: GND, 17: GND}
+# J1: USB Type-C 2.0 receptáculo de 16 pines (HRO TYPE-C-31-M-12): VBUS A4/A9/B4/B9, GND A1/A12/B1/B12,
+# CC1 A5, CC2 B5, D+ A6/B6, D− A7/B7.
+J1: {A1: GND, A12: GND, B1: GND, B12: GND, A4: VBUS, A9: VBUS, B4: VBUS, B9: VBUS,
+     A5: "/CC1", B5: "/CC2", A6: "/USB_DP", B6: "/USB_DP", A7: "/USB_DN", B7: "/USB_DN"}

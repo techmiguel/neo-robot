@@ -39,7 +39,8 @@ PCB = os.path.join(KDIR, "NEO_Lite.kicad_pcb")
 SCH = os.path.join(KDIR, "NEO_Lite.kicad_sch")
 OUT = os.path.join(ROOT, "production")
 DATA = os.path.join(ROOT, "docs", "data")
-STD = "/usr/share/kicad/footprints"
+STD = (os.environ.get("KICAD10_FOOTPRINT_DIR") or os.environ.get("KICAD9_FOOTPRINT_DIR")
+        or "/usr/share/kicad/footprints")  # Windows: C:/Program Files/KiCad/10.0/share/kicad/footprints
 LAYERS = ["F.Cu", "B.Cu", "F.Paste", "B.Paste", "F.Silkscreen", "B.Silkscreen", "F.Mask", "B.Mask", "Edge.Cuts"]
 
 # Desviaciones de compare_fp.py que son de numeración, no de geometría (revisado pad a pad, fase 5)
