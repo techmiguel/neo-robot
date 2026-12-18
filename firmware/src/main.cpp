@@ -774,6 +774,7 @@ void setup() {
     Serial.begin(115200);
     delay(500);
     Serial.println("\n\n=== NEO BOOT ===");
+    Serial.printf("[sys] NEO %s\n", NEO_VERSION);
     Serial.println("[NEO] FreeRTOS: tareaWs en Core 0, loop en Core 1");
 
     // La inferencia TFLite es un pico de CPU que estrella el IDLE del core y el
