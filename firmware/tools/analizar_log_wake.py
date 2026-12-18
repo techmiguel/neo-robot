@@ -55,6 +55,10 @@ CLASES = [c["nombre"] for c in json.loads(VOCAB.read_text(encoding="utf-8"))["cl
 WAKE = CLASES[0]
 WAKE_SILENCIO_MS = 700  # igual que firmware/src/main.cpp
 
+# Log del registrador de consumo (consumo_logger): "N,<µs del D1 Mini>,<línea de NEO>";
+# las muestras del INA219 ("I,…") y sus avisos se ignoran.
+RE_REGISTRADOR = re.compile(r"^N,(\d+),")
+RE_NO_NEO = re.compile(r"^(I|INFO|ERROR),")
 RE_TS = re.compile(r"^\s*\[?(\d{1,2}):(\d{2}):(\d{2})[.,](\d{3})\]?\s*>?\s?")
 RE_CAPTANDO = re.compile(r"\[WW\] Captando:")
 RE_LISTA = re.compile(r"\[WW\] Captura lista: (\d+) muestras \(([\d.]+)s\) \[(\w+)\]")
@@ -77,7 +81,14 @@ def leer_log(ruta):
 
     for linea in Path(ruta).read_text(encoding="utf-8", errors="replace").splitlines():
         t = None
-        m = RE_TS.match(linea)
+        if RE_NO_NEO.match(linea):
+            continue
+        if r := RE_REGISTRADOR.match(linea):
+            t = int(r.group(1)) / 1e6   # reloj único del registrador: sin medianoche que corregir
+            linea = linea[r.end():]
+            t_ini = t if t_ini is None else t_ini
+            t_fin = t
+        m = None if r else RE_TS.match(linea)
         if m:
             h, mi, s, ms = map(int, m.groups())
             t = h * 3600 + mi * 60 + s + ms / 1000

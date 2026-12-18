@@ -69,3 +69,20 @@ def test_matriz_y_latencia(tmp_path):
 def test_poisson_cero_eventos():
     lo, hi = a.poisson_ic95(0, 2.0)
     assert lo == 0 and abs(hi - 3.689 / 2) < 0.01   # límite superior exacto para k=0
+
+
+def test_log_del_registrador_de_consumo(tmp_path):
+    """El log de la descarga (consumo_logger: N,<µs>,<línea>) sirve también para los FP."""
+    a_registrador = lambda lineas: [f"N,{round(a_seg(l) * 1e6)},{l.split(' > ', 1)[1]}" for l in lineas]
+    lineas = (["INFO,consumo_logger listo", "I,0,10,1200,1300,3900"]
+              + a_registrador(ciclo(10, [0.1, 0.8, 0.1], 0) + ciclo(3600, [0.97, 0.02, 0.01], 1, activa=True)
+                              + ciclo(7190, [0.1, 0.1, 0.8], 0))
+              + ["I,7200000000,10,1200,1300,3700"])
+    infs, acts, seg, _ = a.leer_log(escribir(tmp_path, "descarga.log", lineas))
+    assert len(infs) == 3 and len(acts) == 1
+    assert abs(seg - (7192 - 10 - 28)) < 1                       # sin los 28 s de conversación
+
+
+def a_seg(linea):
+    h, m, s = linea.split(" > ", 1)[0].split(":")
+    return int(h) * 3600 + int(m) * 60 + float(s)
