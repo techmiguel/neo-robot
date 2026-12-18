@@ -62,16 +62,18 @@ jobs:
             echo "One image at 0x0. It also blanks NVS (0x9000), so NEO opens the NEO-Config portal again:"
             echo
             echo '```'
-            echo "python -m esptool --chip esp32s3 --port COM8 --baud 921600 write_flash 0x0 neo-$v-esp32dev-merged.bin"
+            echo "python -m esptool --chip esp32s3 --port COM9 --baud 921600 write_flash 0x0 neo-$v-esp32dev-merged.bin"
             echo '```'
             echo
             echo "Or the separate files, which keep the saved WiFi:"
             echo
             echo '```'
-            echo "python -m esptool --chip esp32s3 --port COM8 --baud 921600 write_flash 0x0 bootloader.bin 0x8000 partitions.bin 0xe000 boot_app0.bin 0x10000 neo-$v-esp32dev.bin"
+            echo "python -m esptool --chip esp32s3 --port COM9 --baud 921600 write_flash 0x0 bootloader.bin 0x8000 partitions.bin 0xe000 boot_app0.bin 0x10000 neo-$v-esp32dev.bin"
             echo '```'
             echo
-            echo "Replace COM8 with your port. At boot the serial log (115200) prints \`[sys] NEO $v\`."
+            echo "Use the native USB connector (USB-Serial-JTAG, VID 303A; COM9 here): through the CH343 the OLED SDA on GPIO46"
+            echo "blocks download mode (\`Wrong boot mode (0x4)\`, see docs/hardware.md). The serial log (115200) comes out"
+            echo "on the CH343 connector and prints \`[sys] NEO $v\` at boot."
             echo
             echo "The prebuilt binary looks for the server at \`192.168.1.100\` and has no cloud fallback."
             echo "To use your own server, build from source with \`src/config_local.h\` (README, Quick start)."
