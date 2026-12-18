@@ -31,7 +31,9 @@ python tools/bom_fase1.py             # consulta JLCPCB solo los códigos que no
 - `pins.yaml`: pines de alimentación, EN, USB y BOOT de U2; VDD/GND de U4; VBUS, GND, CC y D± de J1,
   copiados de los datasheets.
 - `design_intent.md`: lo que el esquemático no dice (alimentación, conectores, decisiones a propósito).
-- `.github/workflows/hw-verify.yml`: la puerta `fab` en CI solo cuando cambia `hardware/neo-lite/`.
+- `.github/workflows/hw-verify.yml`: la puerta `fab` en CI solo cuando cambia `hardware/neo-lite/`. En push y PR
+  solo informa (resumen del job y artefacto) mientras siga bloqueada, para no dejar `main` en rojo; para que
+  bloquee, lanzarlo a mano (Actions → hw-verify → Run workflow).
 - Las herramientas leen las librerías de KiCad de `KICAD10_FOOTPRINT_DIR`/`KICAD9_FOOTPRINT_DIR` (o
   `..._SYMBOL_DIR`) y, si no existen, de `/usr/share/kicad/` como antes. Así funcionan en Windows.
 

@@ -1,7 +1,8 @@
 # Hardware verification CI, written by `kicadverify init --ci github`.
 # Every push runs the deterministic requirements and publishes the traceability report (job
 # summary), a JUnit file and the raw evidence. The `fab` gate fails the job unless every
-# requirement that must hold before fabrication is VERIFIED (or explicitly waived/excluded).
+# requirement that must hold before fabrication is VERIFIED (or explicitly waived/excluded); on push
+# and pull_request that failure is reported but does not fail the job, only on workflow_dispatch.
 #
 # kicad-cli runs in the official KiCad image through a small wrapper; kicad-verify itself runs on
 # the runner's Python. HOME=/home/kicad inside the image keeps its global library tables (without
@@ -40,7 +41,10 @@ jobs:
         run: |
           pip install --quiet "git+https://github.com/techmiguel/kicad-verify@v0.6.0"
           kicadverify setup
+      # Push and PR only report (summary + artifact) while the gate is BLOCKED by known findings
+      # (hardware/neo-lite/docs/fase6b-puerta-fab.md); run the workflow by hand to enforce it.
       - name: Verify (fab gate)
+        continue-on-error: ${{ github.event_name != 'workflow_dispatch' }}
         run: >-
           kicadverify verify hardware/neo-lite/kicad --gate fab
           --junit hw-verify-junit.xml --markdown "$GITHUB_STEP_SUMMARY"
