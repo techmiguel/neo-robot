@@ -19,8 +19,10 @@ funciona el firmware, así que el modelo de wake word no cambia.
 | 4 | Ruteo y DRC | Entregada: `docs/fase4-ruteo.md`; DRC sin errores ni conexiones pendientes, paridad con el esquemático |
 | 5 | Fabricación (Gerber, BOM, CPL) | Entregada: `docs/fase5-fabricacion.md`; paquete en `production/` |
 | 6 | Revisión del PCB antes de fabricar: enchufado en caliente, USB-C, par USB, desacoplo, disipación de U1 | Entregada (revisión C): `docs/fase6-revision.md`; `tools/review_pcb.py` sin fallos |
-| 6b | Puerta `fab` de kicad-verify y coste con precios del día | Entregada: `docs/fase6b-puerta-fab.md`; puerta bloqueada por 8 requisitos (ninguno de conexión), 81,94 USD por 5 placas |
 | 7 | Firmware: entorno de la placa (USB CDC, pines de la OLED, SD_MODE) | Pendiente |
+
+Fase 6b, puerta `fab` de kicad-verify y coste con precios del 18-12-2026: `docs/fase6b-puerta-fab.md`.
+La puerta sigue bloqueada por 8 requisitos (ninguno es un error de conexión); el pedido cuesta 81,94 USD por 5 placas.
 
 ## Herramientas
 
