@@ -5,7 +5,6 @@ __pycache__/
 *.pyc
 *.wav
 respuesta.wav
-CLAUDE.md
 server.log
 server.err
 benchmark/grabaciones/

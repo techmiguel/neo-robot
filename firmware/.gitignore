@@ -1,7 +1,5 @@
 .pio
 .vscode/
-.claude/
-CLAUDE.md
 build_output.txt
 ffmpeg/
 models/train_*.log
