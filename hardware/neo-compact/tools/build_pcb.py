@@ -31,7 +31,7 @@ lb.SCH = os.path.join(KDIR, "NEO_Compact.kicad_sch")
 # Contorno: 30 × 51 mm, esquinas de 1 mm
 lb.X0, lb.Y0, lb.W, lb.H, lb.RC = 100.0, 100.0, 30.0, 51.0, 1.0
 
-# Módulo OLED de Migue: 27 × 27 mm, centrado arriba. Pendiente de medir en el módulo (fase 3, § 5):
+# Módulo OLED de Migue: 27 × 27 mm (pantalla de 26 × 15 mm), centrado arriba. Pendiente de medir en el módulo (fase 3, § 5):
 OLED = {"x": 101.5, "y": 100.5, "size": 27.0,
         "pin_row": 1.5,          # de su borde superior a la fila de pines (típico; sin medir)
         "gap": 1.5}              # altura máxima de las piezas bajo el módulo (separador 2,5 mm − su cara trasera)

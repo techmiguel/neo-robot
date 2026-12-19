@@ -88,6 +88,9 @@ paso (U1, U3) la pista se estrecha al llegar al pin; eso se resuelve en la fase 
 
 Para Migue, antes de la fase 4:
 
+Medido por Migue: placa del módulo de 27 × 27 mm y pantalla de 26 × 15 mm (la ventana de la caja).
+Faltan:
+
 1. Medir, en su módulo OLED, la distancia del borde superior a la fila de pines (se supone 1,5 mm).
 2. Medir la posición de sus taladros (H1 y H2 se colocaron en las esquinas superiores, a 2,5 mm de los bordes).
 3. Medir el hueco bajo el módulo una vez soldado (§ 3).
