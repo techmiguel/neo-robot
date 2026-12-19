@@ -263,7 +263,8 @@ def build():
     g.part("Connector_Generic:Conn_01x04", "J4", "OLED", 487.68, 137.16,
            {"1": "GND", "2": "+3V3", "3": "I2C_SCL", "4": "I2C_SDA"},
            fp="Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical", in_bom=False,
-           desc="Módulo OLED SSD1306 0,96\" I2C (0x3C) soldado por sus 4 pines: GND, VCC, SCL, SDA")
+           desc="Módulo OLED SSD1306 0,96\" I2C (0x3C) soldado por sus 4 pines: GND, VCC, SCL, SDA "
+                "(de izquierda a derecha con la pantalla de frente, comprobado en el módulo)")
     g.R("R17", "4.7k", 508.0, 124.46, "+3V3", "I2C_SDA", desc="Pull-up de SDA")
     g.R("R18", "4.7k", 518.16, 124.46, "+3V3", "I2C_SCL", desc="Pull-up de SCL")
     for i in range(2):

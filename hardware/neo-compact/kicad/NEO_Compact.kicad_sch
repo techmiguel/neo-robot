@@ -9564,7 +9564,7 @@
 		(property "Value" "OLED" (at 487.68 144.78 0) (effects (font (size 1.27 1.27)) (justify left)))
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical" (at 487.68 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "" (at 487.68 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Description" "Módulo OLED SSD1306 0,96\" I2C (0x3C) soldado por sus 4 pines: GND, VCC, SCL, SDA" (at 487.68 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Módulo OLED SSD1306 0,96\" I2C (0x3C) soldado por sus 4 pines: GND, VCC, SCL, SDA (de izquierda a derecha con la pantalla de frente, comprobado en el módulo)" (at 487.68 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "9a060819-9e2b-55dd-89e5-9d1950f59a64"))
 		(pin "2" (uuid "d34a46ce-8254-5bfc-8adb-8d74ac7a2712"))
 		(pin "3" (uuid "8b1f9d4b-bd69-5c0f-aacf-f8695b1b8415"))

@@ -144,9 +144,9 @@ así que da 3,3 V estables durante toda la descarga.
   SD_MODE por 470 k a 3V3 (mezcla L+R) y GAIN_SLOT a VDD (6 dB). Al no haber raíl de 5 V, la
   potencia será menor que en la protoboard: el cálculo queda para la fase 6 (riesgo 4).
 - **ICS-43434** con LR a GND (canal izquierdo, como el INMP441) y C15 de 100 nF junto a VDD.
-- **OLED**: J4 de 4 pines (GND, VCC, SCL, SDA), el orden más común en los módulos de 0,96".
-  **Hay que comprobarlo en el módulo** antes de la fase 3, porque algunos traen VCC y GND
-  intercambiados.
+- **OLED**: J4 de 4 pines (GND, VCC, SCL, SDA). Es el orden del módulo de 0,96" de Migue, de
+  izquierda a derecha con la pantalla de frente (comprobado en el módulo; algunos traen VCC y GND
+  intercambiados).
 - **I2C compartido**: OLED (0x3C), MAX17048 (0x36) y BQ25601 (0x6B), sin colisiones. Pull-ups
   R17/R18 de 4,7 kΩ.
 - **MAX17048**: CELL y VDD a BAT, CTG y QSTRT a GND (conexión que recomienda Maxim; el datasheet no se pudo descargar aquí y
@@ -174,12 +174,11 @@ así que da 3,3 V estables durante toda la descarga.
 
 ## 5. Pendiente para la fase 3 (colocación)
 
-1. Comprobar el orden de pines del módulo OLED de Migue (GND, VCC, SCL, SDA).
-2. Comparar las tres huellas locales con el dibujo de cada datasheet, y la del BQ25601 con la de LCSC.
+1. Comparar las tres huellas locales con el dibujo de cada datasheet, y la del BQ25601 con la de LCSC.
    Contrastar las conexiones del MAX17048 (CTG, QSTRT, pad expuesto) con su datasheet.
-3. Reglas de colocación: C5 junto al pin BAT, C7 junto a REGN, el lazo SW–L1–C3/C4 lo más corto
+2. Reglas de colocación: C5 junto al pin BAT, C7 junto a REGN, el lazo SW–L1–C3/C4 lo más corto
    posible, L2 y C10/C11 pegados al TPS63802, la antena del módulo fuera del borde y sin la OLED
    encima, el agujero del micrófono bajo U6 y las pistas de la batería (P−, BATN, BAT) anchas.
-4. Riesgos que siguen abiertos de la fase 1: sobrecorriente del DW01A con el FS8205A (falta el
+3. Riesgos que siguen abiertos de la fase 1: sobrecorriente del DW01A con el FS8205A (falta el
    datasheet del FS8205A), volumen del altavoz a la tensión de la batería y el cambio de micrófono
    frente al modelo de wake word.

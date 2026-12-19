@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "B:\\embedded_ai_systems\\_gh\\neo-robot\\hardware\\neo-compact\\kicad\\NEO_Compact.kicad_sch")
-		(date "2026-12-19T18:38:40")
+		(date "2026-12-19T18:42:19")
 		(tool "Eeschema 10.0.5")
 		(sheet
 			(number "1")
@@ -1670,7 +1670,7 @@
 			(ref "J4")
 			(value "OLED")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
-			(description "Módulo OLED SSD1306 0,96\" I2C (0x3C) soldado por sus 4 pines: GND, VCC, SCL, SDA")
+			(description "Módulo OLED SSD1306 0,96\" I2C (0x3C) soldado por sus 4 pines: GND, VCC, SCL, SDA (de izquierda a derecha con la pantalla de frente, comprobado en el módulo)")
 			(fields
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
@@ -1678,7 +1678,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Módulo OLED SSD1306 0,96\" I2C (0x3C) soldado por sus 4 pines: GND, VCC, SCL, SDA")
+					(name "Description") "Módulo OLED SSD1306 0,96\" I2C (0x3C) soldado por sus 4 pines: GND, VCC, SCL, SDA (de izquierda a derecha con la pantalla de frente, comprobado en el módulo)")
 			)
 			(libsource
 				(lib "Connector_Generic")
