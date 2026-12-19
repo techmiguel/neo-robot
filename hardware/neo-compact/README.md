@@ -9,8 +9,8 @@ y consola), la batería por dos pines (BAT+ y BAT−) y el altavoz. Parte del di
 
 | Fase | Contenido | Estado |
 |---|---|---|
-| 1 | Selección de componentes, BOM y coste | Entregada: `docs/fase1-componentes.md` (138,19 USD por 5 placas, precios del 19-12-2026) |
-| 2 | Esquemático y ERC | Pendiente |
+| 1 | Selección de componentes, BOM y coste | Entregada: `docs/fase1-componentes.md` (138,21 USD por 5 placas tras la fase 2, precios del 19-12-2026) |
+| 2 | Esquemático y ERC | Entregada: `docs/fase2-esquematico.md` (ERC 0/0, verificación de netlist OK) |
 | 3 | Colocación (lo más compacta posible) | Pendiente |
 | 4 | Ruteo y DRC | Pendiente |
 | 5 | Fabricación (Gerber, BOM, CPL) | Pendiente |
@@ -21,4 +21,5 @@ y consola), la batería por dos pines (BAT+ y BAT−) y el altavoz. Parte del di
 
 `tools/bom_fase1.py` genera `docs/data/bom_fase1.csv` y el coste del pedido con el buscador de piezas de
 NEO Lite (`../neo-lite/tools/jlc_search.py`) y su propia caché (`docs/data/jlc_cache.json`); solo requiere
-Python 3.
+Python 3. `tools/gen_schematic.py`, `tools/verify_schematic.py` y `tools/gen_footprints.py` generan y
+comprueban el esquemático con el motor de NEO Lite (KiCad 10 y `sexpdata`; ver la fase 2).

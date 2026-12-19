@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "filename": "NEO_Compact.kicad_pro",
+    "version": 3
+  },
+  "sheets": [],
+  "text_variables": {},
+  "erc": {
+    "rule_severities": {
+      "lib_symbol_issues": "ignore",
+      "lib_symbol_mismatch": "ignore",
+      "footprint_link_issues": "ignore"
+    }
+  }
+}

@@ -62,9 +62,12 @@ Diferencias con el montaje de la protoboard (TP4056 → MT3608 a 5 V → regulad
 | PCB 2 capas, 5 uds (estimación, ≤ 100 × 100 mm) | 4,00 |
 | Puesta en marcha y plantilla | 9,71 |
 | 14 piezas extendidas × 3,07 | 42,98 |
-| 1195 juntas × 0,0016 | 1,91 |
-| Piezas | 79,59 |
-| **Total sin envío ni impuestos** | **138,19 (27,64 por placa)** |
+| 1205 juntas × 0,0016 | 1,93 |
+| Piezas | 79,60 |
+| **Total sin envío ni impuestos** | **138,21 (27,64 por placa)** |
+
+Cifras actualizadas en la fase 2: valores del divisor de 3,3 V y R19 (pull-up de INT); ver
+`fase2-esquematico.md`, § 4.
 
 Las piezas más caras: ESP32-S3 (27,10 las 5), ICS-43434 (21,14), MAX17048 (9,51), MAX98357A (6,20),
 BQ25601 (5,38) y TPS63802 (4,77). Todas con stock de sobra (la más justa, el ICS-43434: 4893 uds.).

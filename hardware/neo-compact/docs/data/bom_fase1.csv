@@ -8,7 +8,7 @@ L1,1,1 µH 4 A (sat. 6 A),"4,3 × 4 mm",C325988,SLO0415S1R0MTT,Sunltech Tech,ext
 "C2,C3,C4,C5,C9,C12,C18",7,10 µF 25 V X5R,0805,C15850,CL21A106KAYNNNE,Samsung Electro-Mechanics,básica,6822310,0.022,0.81,OK,"PMID, SYS ×2, BAT; Entrada de U3; 3V3 del módulo; VDD de U5"
 C6,1,47 nF X7R,0402,C272875,CC0402KRX7R9BB473,YAGEO,extendida,459428,0.0032,0.02,OK,BTST
 C7,1,"4,7 µF X5R",0402,C23733,CL05A475MP5NRNC,Samsung Electro-Mechanics,básica,2506464,0.0063,0.04,OK,REGN
-"R3,R4,R5,R9,R10,R11,R16",7,10 kΩ 1 %,0402,C25744,0402WGF1002TCE,UNI-ROYAL(Uniroyal Elec),básica,35781932,0.0009,0.03,OK,"TS sin termistor: 10 k REGN-TS y 10 k TS-GND (datasheet); PSEL a GND: límite de entrada 2,4 A (alto = 500 mA); Fija 3,3 V; EN: RC de arranque; Pull-up de ALRT"
+"R3,R4,R5,R11,R10,R16,R19",7,10 kΩ 1 %,0402,C25744,0402WGF1002TCE,UNI-ROYAL(Uniroyal Elec),básica,35781932,0.0009,0.03,OK,"TS sin termistor: 10 k REGN-TS y 10 k TS-GND (datasheet); PSEL a GND: límite de entrada 2,4 A (alto = 500 mA); EN: RC de arranque; FB bajo de U3; pull-ups de ALRT (medidor) e INT (cargador)"
 D2,1,LED rojo,0603,C2286,KT-0603R,Hubei KENTO Elec,básica,9524694,0.0076,0.05,OK,STAT: cargando
 R6,1,"2,2 kΩ 1 %",0402,C25879,0402WGF2201TCE,UNI-ROYAL(Uniroyal Elec),básica,3082674,0.001,0.01,OK,Serie del LED de STAT
 U2,1,"DW01A, protección de celda Li-ion",SOT-23-6,C351410,DW01A,PUOLOP,extendida,43309,0.0517,0.26,OK,"Sobrecarga, sobredescarga, sobrecorriente"
@@ -19,6 +19,7 @@ R8,1,1 kΩ 1 %,0402,C11702,0402WGF1001TCE,UNI-ROYAL(Uniroyal Elec),básica,21329
 U3,1,"TPS63802 (TI), buck-boost 2 A",VSON-10 2 × 3,C2845237,TPS63802DLAR,Texas Instruments,extendida,21999,0.9541,4.77,OK,"3,3 V estables de 4,2 a 3,0 V; 2 A con VIN ≥ 2,3 V; IQ 11 µA"
 L2,1,"0,47 µH 3,7 A",1008,C54431896,CYA252012-0.47UH,SHOU HAN,extendida,2436,0.0692,0.35,OK,Inductor del buck-boost
 "C10,C11",2,"22 µF 6,3 V X5R",0603,C59461,CL10A226MQ8NRNC,Samsung Electro-Mechanics,básica,3379984,0.0219,0.26,OK,Salida de U3
+R9,1,56 kΩ 1 %,0402,C25796,0402WGF5602TCE,UNI-ROYAL(Uniroyal Elec),preferida,584747,0.001,0.01,OK,"FB alto: 0,5 V × (1 + 56/10) = 3,30 V (preferida, sin tarifa)"
 U4,1,ESP32-S3-WROOM-1-N16R8,"Módulo 25,5 × 18 mm",C2913202,ESP32-S3-WROOM-1-N16R8,Espressif Systems,extendida,20404,5.4199,27.1,OK,"Flash 16 MB, PSRAM 8 MB, antena fuera del borde"
 "SW1,SW2",2,"Pulsador 5,1 × 5,1 mm",SMD 4P,C318884,TS-1187A-B-A-B,XKB Connection,básica,680211,0.0196,0.24,OK,RESET y BOOT
 "R12,R13",2,22 Ω 1 %,0402,C25092,0402WGF220JTCE,UNI-ROYAL(Uniroyal Elec),básica,7136165,0.001,0.01,OK,Serie en D+/D-

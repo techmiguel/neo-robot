@@ -52,7 +52,7 @@ lite.BOM = [
     ("L2", "0,47 µH 3,7 A", "1008", "C54431896", 2, "Inductor del buck-boost"),
     ("C9", "10 µF 25 V X5R", "0805", "C15850", 2, "Entrada de U3"),
     ("C10,C11", "22 µF 6,3 V X5R", "0603", "C59461", 2, "Salida de U3"),
-    ("R9,R10", "Divisor de FB (valores en fase 2)", "0402", "C25744", 2, "Fija 3,3 V"),
+    ("R9", "56 kΩ 1 %", "0402", "C25796", 2, "FB alto: 0,5 V × (1 + 56/10) = 3,30 V (preferida, sin tarifa)"),
     # --- ESP32-S3 (de NEO Lite) ---
     ("U4", "ESP32-S3-WROOM-1-N16R8", "Módulo 25,5 × 18 mm", "C2913202", 41, "Flash 16 MB, PSRAM 8 MB, antena fuera del borde"),
     ("C12", "10 µF 25 V X5R", "0805", "C15850", 2, "3V3 del módulo"),
@@ -73,7 +73,7 @@ lite.BOM = [
     # --- Medidor de batería ---
     ("U7", "MAX17048G+T10, fuel gauge ModelGauge", "TDFN-8 2 × 2", "C2682616", 9, "Porcentaje de carga por I2C (0x36)"),
     ("C19", "1 µF X5R", "0402", "C52923", 2, "CELL / VDD de U7"),
-    ("R16", "10 kΩ 1 %", "0402", "C25744", 2, "Pull-up de ALRT"),
+    ("R10,R16,R19", "10 kΩ 1 %", "0402", "C25744", 2, "FB bajo de U3; pull-ups de ALRT (medidor) e INT (cargador)"),
     # --- I2C (OLED, cargador, medidor) ---
     ("R17,R18", "4,7 kΩ 1 %", "0402", "C25900", 2, "Pull-ups de SDA/SCL"),
 ]

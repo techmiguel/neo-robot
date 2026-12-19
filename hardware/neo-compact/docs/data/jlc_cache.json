@@ -4548,6 +4548,6730 @@
     "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404111057_Recom-Power-REC15-483-4S-H2-M-X2_C6758503.pdf",
     "leastPatchNumber": 0
    }
+  ],
+  "511kΩ 0402": [
+   {
+    "componentCode": "C64042",
+    "componentModelEn": "0402WGF5113TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "expand",
+    "stockCount": 157901,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 511kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0006
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2205312345_UNI-ROYAL-Uniroyal-Elec-0402WGF5113TCE_C64042.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C163461",
+    "componentModelEn": "RC0402FR-07511KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 65359,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 511kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0015
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0008
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0402FR-07511KL_C163461.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C208909",
+    "componentModelEn": "RMS04FT5113",
+    "componentBrandEn": "TA-I Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 50,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 511kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0024
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0018
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0015
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0013
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0011
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TA-I-Tech-RMS04FT5113_C208909.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C368436",
+    "componentModelEn": "WR04X5113FTL",
+    "componentBrandEn": "Walsin Tech Corp",
+    "componentLibraryType": "expand",
+    "stockCount": 9767,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 511kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0023
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0018
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0015
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.001
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Walsin-Tech-Corp-WR04X5113FTL_C368436.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C441727",
+    "componentModelEn": "ERJ2RKF5113X",
+    "componentBrandEn": "PANASONIC",
+    "componentLibraryType": "expand",
+    "stockCount": 16780,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100mW 50V 511kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0054
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0046
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0041
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0033
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0031
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": 199999,
+      "productPrice": 0.0029
+     },
+     {
+      "startNumber": 200000,
+      "endNumber": 399999,
+      "productPrice": 0.0029
+     },
+     {
+      "startNumber": 400000,
+      "endNumber": -1,
+      "productPrice": 0.0029
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404150942_PANASONIC-ERJ2RKF5113X_C441727.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C2085289",
+    "componentModelEn": "CRCW0402511KFKED",
+    "componentBrandEn": "Vishay Intertech",
+    "componentLibraryType": "expand",
+    "stockCount": 18,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 511kΩ 63mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0046
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0045
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0045
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 10199,
+      "productPrice": 0.004
+     },
+     {
+      "startNumber": 10200,
+      "endNumber": 10399,
+      "productPrice": 0.004
+     },
+     {
+      "startNumber": 10400,
+      "endNumber": -1,
+      "productPrice": 0.004
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Vishay-Intertech-CRCW0402511KFKED_C2085289.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C2100703",
+    "componentModelEn": "AF0402FR-07511KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 59885,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 511kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0068
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0057
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.005
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0047
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0043
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0042
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2202020900_YAGEO-AF0402FR-07511KL_C2100703.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C3015918",
+    "componentModelEn": "SCR0402F511K",
+    "componentBrandEn": "VO",
+    "componentLibraryType": "expand",
+    "stockCount": 16,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 511kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0003
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2206021245_VO-SCR0402F511K_C3015918.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C3037035",
+    "componentModelEn": "CR0402FF5113G",
+    "componentBrandEn": "LIZ Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 8092,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+125℃ 50V 511kΩ 62.5mW Thick Film Resistor ±1% ±200ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0047
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0038
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0032
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0029
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0024
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0023
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2207011200_LIZ-Elec-CR0402FF5113G_C3037035.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C4009163",
+    "componentModelEn": "CRCW0402511KFKEDC",
+    "componentBrandEn": "Vishay Intertech",
+    "componentLibraryType": "expand",
+    "stockCount": 9905,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 511kΩ 63mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0158
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0121
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.0101
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0088
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 49999,
+      "productPrice": 0.0078
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": -1,
+      "productPrice": 0.0072
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121741_Vishay-Intertech-CRCW0402511KFKEDC_C4009163.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C5126239",
+    "componentModelEn": "FRC0402F5113TS",
+    "componentBrandEn": "FOJAN",
+    "componentLibraryType": "expand",
+    "stockCount": 64563,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 511kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308241947_FOJAN-FRC0402F5113TS_C5126239.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C49655223",
+    "componentModelEn": "GR0402F511KTAG00",
+    "componentBrandEn": "GiantOhm",
+    "componentLibraryType": "expand",
+    "stockCount": 9370,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 511kΩ 62.5mW Thick Film Resistor ±1% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0004
+     }
+    ],
+    "dataManualUrl": null,
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C56314955",
+    "componentModelEn": "SC0402F5113F2ANRH",
+    "componentBrandEn": "Sunway",
+    "componentLibraryType": "expand",
+    "stockCount": 9601,
+    "componentSpecificationEn": "0402",
+    "describe": "0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0004
+     }
+    ],
+    "dataManualUrl": null,
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C56322529",
+    "componentModelEn": "RI0402L5113FT",
+    "componentBrandEn": "Guangdong Hottech",
+    "componentLibraryType": "expand",
+    "stockCount": 9688,
+    "componentSpecificationEn": "0402",
+    "describe": "0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0004
+     }
+    ],
+    "dataManualUrl": null,
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C144750",
+    "componentModelEn": "AC0402FR-07511KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 511kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0026
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.002
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0018
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0016
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0014
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0014
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-AC0402FR-07511KL_C144750.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C159017",
+    "componentModelEn": "RTT025113FTH",
+    "componentBrandEn": "RALEC",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 511kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0047
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0037
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.0032
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0028
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 49999,
+      "productPrice": 0.0026
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": -1,
+      "productPrice": 0.0024
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_RALEC-RTT025113FTH_C159017.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C317021",
+    "componentModelEn": "RK73H1ETTP5113F",
+    "componentBrandEn": "KOA Speer Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100mW 511kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0035
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0026
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0022
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.002
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0017
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0017
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_KOA-Speer-Elec-RK73H1ETTP5113F_C317021.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C321539",
+    "componentModelEn": "RC-02W5113FT",
+    "componentBrandEn": "FH (Guangdong Fenghua Advanced Tech)",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 511kΩ 62.5mW Thick Film Resistor ±1% ±200ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 10199,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 10200,
+      "endNumber": 10399,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 10400,
+      "endNumber": -1,
+      "productPrice": 0.0004
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-RC-02W5113FT_C321539.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C1858692",
+    "componentModelEn": "ERJ-U02F5113X",
+    "componentBrandEn": "PANASONIC",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100mW 511kΩ Thick Film Resistor ±1% ±200ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.0144
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.0144
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.0144
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.0056
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.0054
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0053
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201271500_PANASONIC-ERJ-U02F5113X_C1858692.pdf",
+    "leastPatchNumber": 10
+   },
+   {
+    "componentCode": "C2097139",
+    "componentModelEn": "AA0402FR-07511KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 511kΩ 62.5mW Thick Film Resistor ±1% ±150ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.0049
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.0049
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.0049
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.0019
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.0019
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0018
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309251211_YAGEO-AA0402FR-07511KL_C2097139.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C2116953",
+    "componentModelEn": "MCS04020C5113FE000",
+    "componentBrandEn": "Vishay Intertech",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100mW 50V 511kΩ Thin Film Resistor ±1% ±50ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.018
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.018
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.018
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.007
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.0067
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0066
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Vishay-Intertech-MCS04020C5113FE000_C2116953.pdf",
+    "leastPatchNumber": 10
+   },
+   {
+    "componentCode": "C2127688",
+    "componentModelEn": "ERJ-S02F5113X",
+    "componentBrandEn": "PANASONIC",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100V 100mW 511kΩ Thick Film Resistor ±1% ±200ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.059
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.059
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.059
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.0228
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.022
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0217
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2134354",
+    "componentModelEn": "ERJ-S02D5113X",
+    "componentBrandEn": "PANASONIC",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100mW 511kΩ Thick Film Resistor ±0.5% ±200ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.072
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.072
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.072
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.0279
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.0269
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0264
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2202030730_PANASONIC-ERJ-S02D5113X_C2134354.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2483284",
+    "componentModelEn": "RMCF0402FT511K",
+    "componentBrandEn": "SEI(Stackpole Elec)",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 511kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.0014
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.0014
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.0014
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_SEI-Stackpole-Elec-RMCF0402FT511K_C2483284.pdf",
+    "leastPatchNumber": 10
+   },
+   {
+    "componentCode": "C2576274",
+    "componentModelEn": "RK73H1ETTP5113D",
+    "componentBrandEn": "KOA Speer Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100mW 511kΩ Thick Film Resistor ±0.5% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.0184
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.0145
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.0124
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.0111
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.01
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0094
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_KOA-Speer-Elec-RK73H1ETTP5113D_C2576274.pdf",
+    "leastPatchNumber": 5
+   }
+  ],
+  "91kΩ 0402": [
+   {
+    "componentCode": "C1161",
+    "componentModelEn": "RC-02K913JT",
+    "componentBrandEn": "FH (Guangdong Fenghua Advanced Tech)",
+    "componentLibraryType": "expand",
+    "stockCount": 6594,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 62.5mW 91kΩ Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0013
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0006
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-RC-02K913JT_C1161.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C4147",
+    "componentModelEn": "0402WGF9102TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "expand",
+    "stockCount": 259542,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 62.5mW 91kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0006
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0402WGF9102TCE_C4147.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C25573",
+    "componentModelEn": "0402WGJ0913TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "expand",
+    "stockCount": 8815,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 62.5mW 91kΩ Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGJ0913TCE_C25573.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C100696",
+    "componentModelEn": "CR0402JF0913G",
+    "componentBrandEn": "LIZ Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 9905,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+125℃ 50V 62.5mW 91kΩ Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.004
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.003
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0025
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0023
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0017
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0017
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_LIZ-Elec-CR0402JF0913G_C100696.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C103186",
+    "componentModelEn": "RTT029102FTH",
+    "componentBrandEn": "RALEC",
+    "componentLibraryType": "expand",
+    "stockCount": 13,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 62.5mW 91kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0003
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_RALEC-RTT029102FTH_C103186.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C103188",
+    "componentModelEn": "RTT02913JTH",
+    "componentBrandEn": "RALEC",
+    "componentLibraryType": "expand",
+    "stockCount": 9735,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 62.5mW 91kΩ Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0014
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0006
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_RALEC-RTT02913JTH_C103188.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C131637",
+    "componentModelEn": "RK73B1ETTP913J",
+    "componentBrandEn": "KOA Speer Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 39981,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100mW 75V 91kΩ Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0046
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0036
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.003
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0027
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0024
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0023
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2403141437_KOA-Speer-Elec-RK73B1ETTP913J_C131637.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C144733",
+    "componentModelEn": "AC0402FR-0791KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 4410,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 62.5mW 91kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0045
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0034
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0029
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0026
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0022
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0022
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-AC0402FR-0791KL_C144733.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C163434",
+    "componentModelEn": "RC0402JR-0791KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 11133,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 62.5mW 91kΩ Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 10199,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 10200,
+      "endNumber": 10399,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 10400,
+      "endNumber": -1,
+      "productPrice": 0.0006
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0402JR-0791KL_C163434.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C170370",
+    "componentModelEn": "WR04X9102FTL",
+    "componentBrandEn": "Walsin Tech Corp",
+    "componentLibraryType": "expand",
+    "stockCount": 9169,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 62.5mW 91kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0025
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0019
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.0017
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0013
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 20099,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 20100,
+      "endNumber": -1,
+      "productPrice": 0.0012
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Walsin-Tech-Corp-WR04X9102FTL_C170370.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C172188",
+    "componentModelEn": "WR04X913JTL",
+    "componentBrandEn": "Walsin Tech Corp",
+    "componentLibraryType": "expand",
+    "stockCount": 8986,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 62.5mW 91kΩ Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0013
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0007
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Walsin-Tech-Corp-WR04X913JTL_C172188.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C174182",
+    "componentModelEn": "RCT0291KJLF",
+    "componentBrandEn": "HKR(Hong Kong Resistors)",
+    "componentLibraryType": "expand",
+    "stockCount": 59,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 62.5mW 91kΩ Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.002
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0015
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.001
+     }
+    ],
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/2304140030_HKR-Hong-Kong-Resistors-RCT0291KJLF_C174182.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C284722",
+    "componentModelEn": "ARG02FTC9102",
+    "componentBrandEn": "Viking Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 12306,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 62.5mW 91kΩ Thin Film Resistor ±1% ±25ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0069
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0055
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0047
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0041
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0037
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0035
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Viking-Tech-ARG02FTC9102_C284722.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C316880",
+    "componentModelEn": "RK73H1ETTP9102F",
+    "componentBrandEn": "KOA Speer Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 17,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100mW 75V 91kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0035
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0026
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0022
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.002
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0017
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0017
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_KOA-Speer-Elec-RK73H1ETTP9102F_C316880.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C327323",
+    "componentModelEn": "RC0402FR-0791KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 528266,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 62.5mW 91kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/1811011632_YAGEO-RC0402FR-0791KL_C327323.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C365061",
+    "componentModelEn": "HPCR0402F91K0K9",
+    "componentBrandEn": "RESI",
+    "componentLibraryType": "expand",
+    "stockCount": 14,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+125℃ 100mW 50V 91kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 10199,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 10200,
+      "endNumber": 10399,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 10400,
+      "endNumber": -1,
+      "productPrice": 0.0003
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_RESI-HPCR0402F91K0K9_C365061.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C413016",
+    "componentModelEn": "ERJ2GEJ913X",
+    "componentBrandEn": "PANASONIC",
+    "componentLibraryType": "expand",
+    "stockCount": 2878,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100mW 91kΩ Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0056
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0046
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.004
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0031
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 49999,
+      "productPrice": 0.0028
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": -1,
+      "productPrice": 0.0027
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/1912111437_PANASONIC-ERJ2GEJ913X_C413016.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C413106",
+    "componentModelEn": "ERJ2RKF9102X",
+    "componentBrandEn": "PANASONIC",
+    "componentLibraryType": "expand",
+    "stockCount": 7789,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100V 100mW 91kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0057
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0048
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0043
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.004
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0037
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0036
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/1912111437_PANASONIC-ERJ2RKF9102X_C413106.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C423264",
+    "componentModelEn": "0402WGD9102TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "expand",
+    "stockCount": 13,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 62.5mW 91kΩ Thick Film Resistor ±0.5% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0039
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0029
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0023
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0021
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0018
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0018
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2205312216_UNI-ROYAL-Uniroyal-Elec-0402WGD9102TCE_C423264.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C453777",
+    "componentModelEn": "RC-02K9102FT",
+    "componentBrandEn": "FH (Guangdong Fenghua Advanced Tech)",
+    "componentLibraryType": "expand",
+    "stockCount": 85215,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 62.5mW 91kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 10199,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 10200,
+      "endNumber": 10399,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 10400,
+      "endNumber": -1,
+      "productPrice": 0.0009
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-RC-02K9102FT_C453777.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C852952",
+    "componentModelEn": "RT0402BRD0791KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 14969,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 62.5mW 91kΩ Thin Film Resistor ±0.1% ±25ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0256
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0211
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0186
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.017
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0157
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.015
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2204130915_YAGEO-RT0402BRD0791KL_C852952.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C854457",
+    "componentModelEn": "RT0402FRE0791KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 7105,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 62.5mW 91kΩ Thin Film Resistor ±1% ±50ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0161
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0128
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.011
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0099
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 49999,
+      "productPrice": 0.009
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": -1,
+      "productPrice": 0.0085
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210190300_YAGEO-RT0402FRE0791KL_C854457.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C881046",
+    "componentModelEn": "CR0402F91K0Q10Z",
+    "componentBrandEn": "Ever Ohms Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 18,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 63mW 91kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": 99999,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": 199999,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 200000,
+      "endNumber": -1,
+      "productPrice": 0.0003
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Ever-Ohms-Tech-CR0402F91K0Q10Z_C881046.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C912039",
+    "componentModelEn": "RMS04JT913",
+    "componentBrandEn": "TA-I Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 25,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 62.5mW 91kΩ Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0018
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0014
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0008
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_TA-I-Tech-RMS04JT913_C912039.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C966719",
+    "componentModelEn": "CQ02WGF9102TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "expand",
+    "stockCount": 37091,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 62.5mW 91kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_UNI-ROYAL-Uniroyal-Elec-CQ02WGF9102TCE_C966719.pdf",
+    "leastPatchNumber": 20
+   }
+  ],
+  "C64042": [
+   {
+    "componentCode": "C64042",
+    "componentModelEn": "0402WGF5113TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "expand",
+    "stockCount": 157901,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 511kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0006
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2205312345_UNI-ROYAL-Uniroyal-Elec-0402WGF5113TCE_C64042.pdf",
+    "leastPatchNumber": 20
+   }
+  ],
+  "C4147": [
+   {
+    "componentCode": "C4147",
+    "componentModelEn": "0402WGF9102TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "expand",
+    "stockCount": 259542,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 62.5mW 91kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0006
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0402WGF9102TCE_C4147.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C19522940",
+    "componentModelEn": "PVC4147",
+    "componentBrandEn": "Cornell Dubilier Electronics",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "-",
+    "describe": "- Film Capacitors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.605
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 2.605
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 299,
+      "productPrice": 2.605
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 599,
+      "productPrice": 1.0404
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 899,
+      "productPrice": 1.0062
+     },
+     {
+      "startNumber": 900,
+      "endNumber": -1,
+      "productPrice": 0.9883
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312211258_Cornell-Dubilier-Electronics-PVC4147_C19522940.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C2948671",
+    "componentModelEn": "CY8C4147LQS-S473",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 26,
+    "componentSpecificationEn": "QFN-40(6x6)",
+    "describe": "-40℃~+105℃ 1.71V~5.5V 128KB 12bit 16KB 32 Bit 34 48MHz 7bit ARM Cortex-M0+ Built-in FLASH QFN-40(6x6) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 8.2984
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 7.1359
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 6.4277
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 5.8351
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 5.8351
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 5.8351
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404021215_Infineon-Cypress-Semicon-CY8C4147LQS-S473_C2948671.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C2959330",
+    "componentModelEn": "CY8C4147AZI-S475",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 2,
+    "componentSpecificationEn": "TQFP-64(10x10)",
+    "describe": "-40℃~+85℃ 1.71V~5.5V 128KB 16KB 32 Bit 48MHz 54 ARM Cortex-M0+ Built-in FLASH Power-on reset (POR)、Watchdog reset、Software reset、External pin reset (NRST)、Built-in general-purpose timer、Built-in temperature sensor、Touch function、True random number generator (TRNG) TQFP-64(10x10) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 2,
+      "productPrice": 53.3913
+     },
+     {
+      "startNumber": 3,
+      "endNumber": 4,
+      "productPrice": 53.3913
+     },
+     {
+      "startNumber": 5,
+      "endNumber": 29,
+      "productPrice": 53.3913
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 31,
+      "productPrice": 50.8369
+     },
+     {
+      "startNumber": 32,
+      "endNumber": 33,
+      "productPrice": 50.8369
+     },
+     {
+      "startNumber": 34,
+      "endNumber": -1,
+      "productPrice": 50.8369
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C6010084",
+    "componentModelEn": "CY8C4147LQS-S453",
+    "componentBrandEn": "Infineon Technologies",
+    "componentLibraryType": "expand",
+    "stockCount": 50,
+    "componentSpecificationEn": "QFN-40(6x6)",
+    "describe": "-40℃~+105℃ 1.71V~5.5V 10bit、12bit 128KB 16KB 24MHz 32 Bit 34 ARM Cortex-M0+ Built-in+External FLASH QFN-40(6x6) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 6.1054
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 5.967
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 5.8742
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 5.7797
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 5.7797
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 5.7797
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2404171415_Infineon-Technologies-CY8C4147LQS-S453_C6010084.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C6206422",
+    "componentModelEn": "CY8C4147LQE-S473",
+    "componentBrandEn": "Infineon Technologies",
+    "componentLibraryType": "expand",
+    "stockCount": 10,
+    "componentSpecificationEn": "QFN-40(6x6)",
+    "describe": "-40℃~+125℃ 1.71V~5.5V 10bit、12bit 128KB 16KB 24MHz 32 Bit 34 ARM Cortex-M0+ Built-in+External FLASH QFN-40(6x6) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 8.4449
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 8.23
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 8.0851
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 7.9418
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 7.9418
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 7.9418
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404190935_Infineon-Technologies-CY8C4147LQE-S473_C6206422.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C22951364",
+    "componentModelEn": "CY8C4147AZI-S465",
+    "componentBrandEn": "Infineon Technologies",
+    "componentLibraryType": "expand",
+    "stockCount": 474,
+    "componentSpecificationEn": "TQFP-64(14x14)",
+    "describe": "-40℃~+85℃ 1.71V~5.5V 128KB 16KB 32 Bit 48MHz 54 ARM Cortex-M0+ Built-in FLASH Power-on reset (POR)、Watchdog reset、Software reset、External pin reset (NRST)、Built-in general-purpose timer、Built-in temperature sensor、Touch function、True random number generator (TRNG) TQFP-64(14x14) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 4.1793
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 3.9823
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 3.8619
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 3.7609
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 3.7609
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 3.7609
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2407291543_Infineon-Technologies-CY8C4147AZI-S465_C22951364.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C475890",
+    "componentModelEn": "CY8C4147AZI-S455",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "TQFP-64(10x10)",
+    "describe": "-40℃~+85℃ 1.71V~5.5V 10bit、12bit 128KB 16KB 32 Bit 48MHz 54 ARM Cortex-M0+ Built-in FLASH TQFP-64(10x10) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.9651
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.9147
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.8821
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 1.8479
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.8479
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.8479
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2001031723_Infineon-Cypress-Semicon-CY8C4147AZI-S455_C475890.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C1019727",
+    "componentModelEn": "CY8C4147LQS-S473",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "QFN-40-EP(6x6)",
+    "describe": "ARM Cortex-M0 QFN-40-EP(6x6) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 8.2691
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 8.2691
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 8.2691
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 3.2009
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 3.0885
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 3.0332
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C1019728",
+    "componentModelEn": "CY8C4147AZE-S475",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "TQFP-64(14x14)",
+    "describe": "ARM Cortex-M0 TQFP-64(14x14) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 9.9688
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 9.9688
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 9.9688
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 3.8586
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 3.7235
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 3.6567
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C1235512",
+    "componentModelEn": "CY8C4147AZQ-S465",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "TQFP-64",
+    "describe": "ARM Cortex-M0 TQFP-64(10x10) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 9.1547
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 9.1547
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 9.1547
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 3.5428
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 3.419
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 3.3572
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C1235517",
+    "componentModelEn": "CY8C4147AZQ-S475",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "TQFP-64",
+    "describe": "ARM Cortex-M0 TQFP-64(10x10) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 9.3827
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 9.3827
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 9.3827
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 3.6323
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 3.5037
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 3.4418
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C1235520",
+    "componentModelEn": "CY8C4147AZQ-S455",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "TQFP-64",
+    "describe": "ARM Cortex-M0 TQFP-64(10x10) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 9.0033
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 9.0033
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 9.0033
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 3.4841
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 3.362
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 3.3018
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C1235526",
+    "componentModelEn": "CY8C4147AZI-S453",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "TQFP-48",
+    "describe": "ARM Cortex-M0 TQFP-48(7x7) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 7.4111
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 7.4111
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 7.4111
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 2.8687
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 2.7678
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 2.7189
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C1338549",
+    "componentModelEn": "CY8C4147AZI-S455",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "TQFP-64(10x10)",
+    "describe": "TQFP-64(10x10) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 5.6218
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 5.6218
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 5.6218
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 2.1768
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 2.1003
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 2.0628
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C1339271",
+    "componentModelEn": "CY8C4147AZI-S465",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "TQFP-64(10x10)",
+    "describe": "ARM Cortex-M0 TQFP-64(10x10) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 5.1985
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 5.1985
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 5.1985
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 2.0124
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.9424
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.9065
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C1341982",
+    "componentModelEn": "CY8C4147AZI-S443",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "TQFP-48(7x7)",
+    "describe": "TQFP-48(7x7) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 6.4603
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 6.4603
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 6.4603
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 2.5008
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 2.4129
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 2.3689
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C1342089",
+    "componentModelEn": "CY8C4147AXI-S443",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "TQFP-44(10x10)",
+    "describe": "TQFP-44(10x10) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 6.3919
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 6.3919
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 319,
+      "productPrice": 6.3919
+     },
+     {
+      "startNumber": 320,
+      "endNumber": 639,
+      "productPrice": 2.4747
+     },
+     {
+      "startNumber": 640,
+      "endNumber": 959,
+      "productPrice": 2.3868
+     },
+     {
+      "startNumber": 960,
+      "endNumber": -1,
+      "productPrice": 2.3445
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C1342295",
+    "componentModelEn": "CY8C4147AXI-S475",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "TQFP-64(14x14)",
+    "describe": "TQFP-64(14x14) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 8.7038
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 8.7038
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 8.7038
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 3.3685
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 3.2497
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 3.1911
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C1342330",
+    "componentModelEn": "CY8C4147AZQ-S445",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "TQFP-64(10x10)",
+    "describe": "TQFP-64(10x10) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 8.6647
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 8.6647
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 8.6647
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 3.3539
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 3.2367
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 3.1781
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C1342855",
+    "componentModelEn": "CY8C4147AZI-S445",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "TQFP-64(10x10)",
+    "describe": "ARM Cortex-M0 TQFP-64(10x10) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 7.8734
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 7.8734
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 7.8734
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 3.0478
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 2.9404
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 2.8883
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C1344234",
+    "componentModelEn": "CY8C4147AXI-S455",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "TQFP-64(14x14)",
+    "describe": "ARM Cortex-M0 TQFP-64(14x14) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 9.1922
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 9.1922
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 9.1922
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 3.5574
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 3.432
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 3.3718
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C1344340",
+    "componentModelEn": "CY8C4147AXI-S465",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "TQFP-64(14x14)",
+    "describe": "ARM Cortex-M0 TQFP-64(14x14) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 8.5149
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 8.5149
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 8.5149
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 3.2953
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 3.1797
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 3.1227
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C2944629",
+    "componentModelEn": "CY8C4147AZI-S465",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "TQFP-64(10x10)",
+    "describe": "1.71V~5.5V 128KB 48MHz 54 ARM Cortex-M0+ FLASH TQFP-64(10x10) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.3476
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.3476
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.3476
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.1345
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.1298
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.1275
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C2947618",
+    "componentModelEn": "CY8C4147AZE-S475",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "TQFP-64(10x10)",
+    "describe": "1.71V~5.5V 128KB 48MHz 54 7bit ARM Cortex-M0+ FLASH TQFP-64(10x10) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.6594
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.6594
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.6594
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.2557
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.2459
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.2426
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   }
+  ],
+  "560kΩ 0402": [
+   {
+    "componentCode": "C25566",
+    "componentModelEn": "0402WGJ0564TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "expand",
+    "stockCount": 7625,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 560kΩ 62.5mW Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311845_UNI-ROYAL-Uniroyal-Elec-0402WGJ0564TCE_C25566.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C100673",
+    "componentModelEn": "CR0402JF0564G",
+    "componentBrandEn": "LIZ Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 2,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+125℃ 50V 560kΩ 62.5mW Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0003
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_LIZ-Elec-CR0402JF0564G_C100673.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C103108",
+    "componentModelEn": "RTT02564JTH",
+    "componentBrandEn": "RALEC",
+    "componentLibraryType": "expand",
+    "stockCount": 950,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 560kΩ 62.5mW Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0038
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0029
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0024
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0022
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0019
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0019
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_RALEC-RTT02564JTH_C103108.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C131605",
+    "componentModelEn": "RK73B1ETTP564J",
+    "componentBrandEn": "KOA Speer Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 3958,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100mW 560kΩ 75V Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0036
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0029
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0025
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0023
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0021
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0021
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2403141437_KOA-Speer-Elec-RK73B1ETTP564J_C131605.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C132339",
+    "componentModelEn": "0402WGF5603TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "expand",
+    "stockCount": 641575,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 560kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0013
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0007
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2205312316_UNI-ROYAL-Uniroyal-Elec-0402WGF5603TCE_C132339.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C137859",
+    "componentModelEn": "RC0402JR-07560KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 9794,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 560kΩ 62.5mW Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0013
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0007
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0402JR-07560KL_C137859.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C137958",
+    "componentModelEn": "RC0402FR-07560KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 107352,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 560kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0006
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0402FR-07560KL_C137958.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C159012",
+    "componentModelEn": "RTT025603FTH",
+    "componentBrandEn": "RALEC",
+    "componentLibraryType": "expand",
+    "stockCount": 3,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 560kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0004
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_RALEC-RTT025603FTH_C159012.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C159997",
+    "componentModelEn": "RK73H1ETTP5603F",
+    "componentBrandEn": "KOA Speer Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 17,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100mW 560kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0061
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0049
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0042
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0034
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.003
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0028
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_KOA-Speer-Elec-RK73H1ETTP5603F_C159997.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C162815",
+    "componentModelEn": "RM04FTN5603",
+    "componentBrandEn": "TA-I Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 236,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 560kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0085
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0068
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0058
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0049
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0044
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0041
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TA-I-Tech-RM04FTN5603_C162815.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C170337",
+    "componentModelEn": "WR04X5603FTL",
+    "componentBrandEn": "Walsin Tech Corp",
+    "componentLibraryType": "expand",
+    "stockCount": 2,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 560kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 10199,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 10200,
+      "endNumber": 10399,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 10400,
+      "endNumber": -1,
+      "productPrice": 0.0004
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Walsin-Tech-Corp-WR04X5603FTL_C170337.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C170422",
+    "componentModelEn": "WR04X564JTL",
+    "componentBrandEn": "Walsin Tech Corp",
+    "componentLibraryType": "expand",
+    "stockCount": 9,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 560kΩ 62.5mW Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 10199,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 10200,
+      "endNumber": 10399,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 10400,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Walsin-Tech-Corp-WR04X564JTL_C170422.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C173742",
+    "componentModelEn": "RCT02560KFLF",
+    "componentBrandEn": "HKR(Hong Kong Resistors)",
+    "componentLibraryType": "expand",
+    "stockCount": 41,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 560kΩ 62.5mW Thick Film Resistor ±1% ±200ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0023
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0017
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0014
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0013
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0011
+     }
+    ],
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/2304140030_HKR-Hong-Kong-Resistors-RCT02560KFLF_C173742.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C177266",
+    "componentModelEn": "RCT02560KJLF",
+    "componentBrandEn": "HKR(Hong Kong Resistors)",
+    "componentLibraryType": "expand",
+    "stockCount": 3157,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 560kΩ 62.5mW Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0004
+     }
+    ],
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/2304140030_HKR-Hong-Kong-Resistors-RCT02560KJLF_C177266.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C226724",
+    "componentModelEn": "AC0402DR-07560KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 5278,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 560kΩ 62.5mW Thick Film Resistor ±0.5% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0045
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0035
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.003
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0027
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0024
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0024
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-AC0402DR-07560KL_C226724.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C227139",
+    "componentModelEn": "AC0402FR-07560KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 8184,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 560kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.002
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0016
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0013
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0011
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1811141243_YAGEO-AC0402FR-07560KL_C227139.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C227392",
+    "componentModelEn": "AC0402JR-07560KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 1824,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 560kΩ 62.5mW Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0004
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-AC0402JR-07560KL_C227392.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C324793",
+    "componentModelEn": "RC-02K5603FT",
+    "componentBrandEn": "FH (Guangdong Fenghua Advanced Tech)",
+    "componentLibraryType": "expand",
+    "stockCount": 23824,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 560kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 10199,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 10200,
+      "endNumber": 10399,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 10400,
+      "endNumber": -1,
+      "productPrice": 0.0004
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-RC-02K5603FT_C324793.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C325569",
+    "componentModelEn": "RMC0402560K1%N",
+    "componentBrandEn": "TyoHM",
+    "componentLibraryType": "expand",
+    "stockCount": 11,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 560kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0023
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0018
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0015
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0013
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0012
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_TyoHM-RMC0402560K1-N_C325569.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C352411",
+    "componentModelEn": "AECR0402F560KK9",
+    "componentBrandEn": "RESI",
+    "componentLibraryType": "expand",
+    "stockCount": 32,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 560kΩ 63mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0026
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.002
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0016
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.001
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_RESI-AECR0402F560KK9_C352411.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C365028",
+    "componentModelEn": "HPCR0402F560KK9",
+    "componentBrandEn": "RESI",
+    "componentLibraryType": "expand",
+    "stockCount": 9960,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+125℃ 100mW 50V 560kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0329
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0261
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0222
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0199
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0144
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0134
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_RESI-HPCR0402F560KK9_C365028.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C413027",
+    "componentModelEn": "ERJ2GEJ564X",
+    "componentBrandEn": "PANASONIC",
+    "componentLibraryType": "expand",
+    "stockCount": 6170,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100V 100mW 560kΩ Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0051
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.004
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0035
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0026
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0022
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0021
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/1912111437_PANASONIC-ERJ2GEJ564X_C413027.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C413121",
+    "componentModelEn": "ERJ2RKF5603X",
+    "componentBrandEn": "PANASONIC",
+    "componentLibraryType": "expand",
+    "stockCount": 31892,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100mW 560kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0052
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0043
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0038
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0035
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0032
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0032
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/1912111437_PANASONIC-ERJ2RKF5603X_C413121.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C416446",
+    "componentModelEn": "ERJ2RKD5603X",
+    "componentBrandEn": "PANASONIC",
+    "componentLibraryType": "expand",
+    "stockCount": 8,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100V 560kΩ 63mW Thick Film Resistor ±0.5% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0209
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0167
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.0143
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0129
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 49999,
+      "productPrice": 0.0117
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": -1,
+      "productPrice": 0.0111
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/1912111437_PANASONIC-ERJ2RKD5603X_C416446.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C427226",
+    "componentModelEn": "ERJPA2J564X",
+    "componentBrandEn": "PANASONIC",
+    "componentLibraryType": "expand",
+    "stockCount": 4386,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100V 200mW 560kΩ Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0344
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0268
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0225
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0199
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0178
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0165
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404111647_PANASONIC-ERJPA2J564X_C427226.pdf",
+    "leastPatchNumber": 5
+   }
+  ],
+  "100kΩ 0402": [
+   {
+    "componentCode": "C25530",
+    "componentModelEn": "0402WGJ0104TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "expand",
+    "stockCount": 9263019,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311845_UNI-ROYAL-Uniroyal-Elec-0402WGJ0104TCE_C25530.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C25741",
+    "componentModelEn": "0402WGF1003TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "base",
+    "stockCount": 11922296,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1003TCE_C25741.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C60491",
+    "componentModelEn": "RC0402FR-07100KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 12503513,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0015
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0007
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0402FR-07100KL_C60491.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C100197",
+    "componentModelEn": "CR0402FF1003G",
+    "componentBrandEn": "LIZ Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 9472,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+125℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±200ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0053
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0042
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0037
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0034
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0028
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0028
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_LIZ-Elec-CR0402FF1003G_C100197.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C100573",
+    "componentModelEn": "CR0402JF0104G",
+    "componentBrandEn": "LIZ Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 4,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+125℃ 100kΩ 50V 62.5mW Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0003
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_LIZ-Elec-CR0402JF0104G_C100573.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C102750",
+    "componentModelEn": "RTT021003FTH",
+    "componentBrandEn": "RALEC",
+    "componentLibraryType": "expand",
+    "stockCount": 176664,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_RALEC-RTT021003FTH_C102750.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C102760",
+    "componentModelEn": "RTT02104JTH",
+    "componentBrandEn": "RALEC",
+    "componentLibraryType": "expand",
+    "stockCount": 27474,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0015
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0007
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_RALEC-RTT02104JTH_C102760.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C106234",
+    "componentModelEn": "RC0402JR-07100KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 4774418,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0006
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0402JR-07100KL_C106234.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C131362",
+    "componentModelEn": "RK73H1ETTP1003F",
+    "componentBrandEn": "KOA Speer Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 19724,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0043
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0033
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0028
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0022
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0019
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0019
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121532_KOA-Speer-Elec-RK73H1ETTP1003F_C131362.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C131491",
+    "componentModelEn": "RK73B1ETTP104J",
+    "componentBrandEn": "KOA Speer Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 1846,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0066
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0052
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0044
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0039
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0035
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0033
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2403141437_KOA-Speer-Elec-RK73B1ETTP104J_C131491.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C136979",
+    "componentModelEn": "RT0402BRE07100KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 74930,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 50V 62.5mW Thin Film Resistor ±0.1% ±50ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.024
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0196
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.0171
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0157
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 49999,
+      "productPrice": 0.0144
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": -1,
+      "productPrice": 0.0137
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RT0402BRE07100KL_C136979.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C138080",
+    "componentModelEn": "RC0402DR-07100KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 19985,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±0.5% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0037
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0029
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0025
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0023
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0021
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0021
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0402DR-07100KL_C138080.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C140218",
+    "componentModelEn": "RC-02K104JT",
+    "componentBrandEn": "FH (Guangdong Fenghua Advanced Tech)",
+    "componentLibraryType": "expand",
+    "stockCount": 373684,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0023
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0017
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0014
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0013
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0011
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-RC-02K104JT_C140218.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C140219",
+    "componentModelEn": "RC-02K1003FT",
+    "componentBrandEn": "FH (Guangdong Fenghua Advanced Tech)",
+    "componentLibraryType": "expand",
+    "stockCount": 2447655,
+    "componentSpecificationEn": "0402",
+    "describe": "100kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0018
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0014
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0009
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-RC-02K1003FT_C140219.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C144044",
+    "componentModelEn": "AF0402JR-07100KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 7,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.003
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0023
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0019
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0017
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0015
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0015
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-AF0402JR-07100KL_C144044.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C144732",
+    "componentModelEn": "AC0402JR-07100KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 50475,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0016
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0013
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0008
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-AC0402JR-07100KL_C144732.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C144809",
+    "componentModelEn": "AC0402FR-07100KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 940708,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0027
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0021
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0018
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0016
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0014
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0014
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-AC0402FR-07100KL_C144809.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C163806",
+    "componentModelEn": "WR04X1003FTL",
+    "componentBrandEn": "Walsin Tech Corp",
+    "componentLibraryType": "expand",
+    "stockCount": 321844,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0013
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0007
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Walsin-Tech-Corp-WR04X1003FTL_C163806.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C176106",
+    "componentModelEn": "QR0402F100KQ10Z",
+    "componentBrandEn": "Ever Ohms Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 40249,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 50V 63mW Thick Film Resistor ±1% ±200ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0039
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0029
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0025
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0022
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0019
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0019
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Ever-Ohms-Tech-QR0402F100KQ10Z_C176106.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C176119",
+    "componentModelEn": "QR0402J100KQ10Z",
+    "componentBrandEn": "Ever Ohms Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 9903,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 50V 63mW Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.003
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0022
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0019
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0017
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0015
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0015
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Ever-Ohms-Tech-QR0402J100KQ10Z_C176119.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C203104",
+    "componentModelEn": "CR0402-JW-104GLF",
+    "componentBrandEn": "BOURNS",
+    "componentLibraryType": "expand",
+    "stockCount": 3316,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0056
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0043
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0036
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0032
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0028
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0026
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121800_BOURNS-CR0402-JW-104GLF_C203104.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C208776",
+    "componentModelEn": "RMS04FT1003",
+    "componentBrandEn": "TA-I Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 2199,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.002
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0015
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0013
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.001
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TA-I-Tech-RMS04FT1003_C208776.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C208960",
+    "componentModelEn": "RMS04JT104",
+    "componentBrandEn": "TA-I Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 9485,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0014
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0007
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TA-I-Tech-RMS04JT104_C208960.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C191569",
+    "componentModelEn": "ERA2AED104X",
+    "componentBrandEn": "PANASONIC",
+    "componentLibraryType": "expand",
+    "stockCount": 8211,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 50V 63mW Thin Film Resistor ±0.5% ±25ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0552
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.043
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.037
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0324
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0287
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0269
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_PANASONIC-ERA2AED104X_C191569.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C192169",
+    "componentModelEn": "ERJ2RKF1003X",
+    "componentBrandEn": "PANASONIC",
+    "componentLibraryType": "expand",
+    "stockCount": 768790,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100kΩ 100mW 50V Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0056
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0045
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0039
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0035
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0032
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.003
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_PANASONIC-ERJ2RKF1003X_C192169.pdf",
+    "leastPatchNumber": 20
+   }
+  ],
+  "56kΩ 0402": [
+   {
+    "componentCode": "C25567",
+    "componentModelEn": "0402WGJ0563TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "expand",
+    "stockCount": 80910,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311845_UNI-ROYAL-Uniroyal-Elec-0402WGJ0563TCE_C25567.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C25796",
+    "componentModelEn": "0402WGF5602TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "expand",
+    "stockCount": 584747,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": true,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0006
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF5602TCE_C25796.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C71703",
+    "componentModelEn": "RK73H1ETTP5602F",
+    "componentBrandEn": "KOA Speer Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 74924,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 56kΩ 63mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0043
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0033
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0028
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0024
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0021
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0021
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_KOA-Speer-Elec-RK73H1ETTP5602F_C71703.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C100479",
+    "componentModelEn": "CR0402FF5602G",
+    "componentBrandEn": "LIZ Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 8956,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+125℃ 50V 56kΩ 62.5mW Thick Film Resistor ±1% ±200ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0043
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0034
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0029
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0026
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.002
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.002
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_LIZ-Elec-CR0402FF5602G_C100479.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C100672",
+    "componentModelEn": "CR0402JF0563G",
+    "componentBrandEn": "LIZ Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 4,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+125℃ 50V 56kΩ 62.5mW Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0003
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_LIZ-Elec-CR0402JF0563G_C100672.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C103101",
+    "componentModelEn": "RTT025602FTH",
+    "componentBrandEn": "RALEC",
+    "componentLibraryType": "expand",
+    "stockCount": 9901,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0013
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0007
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_RALEC-RTT025602FTH_C103101.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C103107",
+    "componentModelEn": "RTT02563JTH",
+    "componentBrandEn": "RALEC",
+    "componentLibraryType": "expand",
+    "stockCount": 160,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_RALEC-RTT02563JTH_C103107.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C114756",
+    "componentModelEn": "RC0402FR-0756KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 1035935,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0402FR-0756KL_C114756.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C131604",
+    "componentModelEn": "RK73B1ETTP563J",
+    "componentBrandEn": "KOA Speer Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 6,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100mW 56kΩ 75V Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0153
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0124
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.0107
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0084
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 49999,
+      "productPrice": 0.0076
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": -1,
+      "productPrice": 0.0071
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2403141437_KOA-Speer-Elec-RK73B1ETTP563J_C131604.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C144746",
+    "componentModelEn": "AC0402FR-0756KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 22595,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0025
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.002
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0017
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0016
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0014
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0014
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-AC0402FR-0756KL_C144746.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C163438",
+    "componentModelEn": "RC0402JR-0756KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 27303,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0402JR-0756KL_C163438.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C163835",
+    "componentModelEn": "WR04X5602FTL",
+    "componentBrandEn": "Walsin Tech Corp",
+    "componentLibraryType": "expand",
+    "stockCount": 17610,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.002
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0015
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0013
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0009
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Walsin-Tech-Corp-WR04X5602FTL_C163835.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C173699",
+    "componentModelEn": "RCT0256KFLF",
+    "componentBrandEn": "HKR(Hong Kong Resistors)",
+    "componentLibraryType": "expand",
+    "stockCount": 49917,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thick Film Resistor ±1% ±200ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0004
+     }
+    ],
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/2304140030_HKR-Hong-Kong-Resistors-RCT0256KFLF_C173699.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C174267",
+    "componentModelEn": "RCT0256KJLF",
+    "componentBrandEn": "HKR(Hong Kong Resistors)",
+    "componentLibraryType": "expand",
+    "stockCount": 12,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0018
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0013
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0009
+     }
+    ],
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/2304140030_HKR-Hong-Kong-Resistors-RCT0256KJLF_C174267.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C208915",
+    "componentModelEn": "RMS04FT5602",
+    "componentBrandEn": "TA-I Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 10077,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.002
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0015
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0013
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.001
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TA-I-Tech-RMS04FT5602_C208915.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C209001",
+    "componentModelEn": "RMS04JT563",
+    "componentBrandEn": "TA-I Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 32,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0018
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0014
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0009
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TA-I-Tech-RMS04JT563_C209001.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C226725",
+    "componentModelEn": "AC0402DR-0756KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 8660,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thick Film Resistor ±0.5% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0058
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0045
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0038
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0034
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.003
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0028
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-AC0402DR-0756KL_C226725.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C227394",
+    "componentModelEn": "AC0402JR-0756KL",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 12,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0014
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0007
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1811151648_YAGEO-AC0402JR-0756KL_C227394.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C284618",
+    "componentModelEn": "ARG02FTC5602",
+    "componentBrandEn": "Viking Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 6882,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thin Film Resistor ±1% ±25ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0068
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0054
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0046
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0041
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0037
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0035
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Viking-Tech-ARG02FTC5602_C284618.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C294639",
+    "componentModelEn": "RC-02W563JT",
+    "componentBrandEn": "FH (Guangdong Fenghua Advanced Tech)",
+    "componentLibraryType": "expand",
+    "stockCount": 10010,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thick Film Resistor ±200ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0006
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-RC-02W563JT_C294639.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C310239",
+    "componentModelEn": "RC-02W5602FT",
+    "componentBrandEn": "FH (Guangdong Fenghua Advanced Tech)",
+    "componentLibraryType": "expand",
+    "stockCount": 20939,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thick Film Resistor ±1% ±200ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0006
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-RC-02W5602FT_C310239.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C365030",
+    "componentModelEn": "HPCR0402F56K0K9",
+    "componentBrandEn": "RESI",
+    "componentLibraryType": "expand",
+    "stockCount": 26,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+125℃ 100mW 50V 56kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0316
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0248
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0209
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0171
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0151
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.014
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_RESI-HPCR0402F56K0K9_C365030.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C384315",
+    "componentModelEn": "WR04X563JTL",
+    "componentBrandEn": "Walsin Tech Corp",
+    "componentLibraryType": "expand",
+    "stockCount": 150,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thick Film Resistor ±100ppm/℃ ±5% 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0016
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0013
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0008
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Walsin-Tech-Corp-WR04X563JTL_C384315.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C407726",
+    "componentModelEn": "0402WGD5602TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "expand",
+    "stockCount": 2504,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thick Film Resistor ±0.5% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0056
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0046
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.004
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0036
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0033
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0031
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2205312000_UNI-ROYAL-Uniroyal-Elec-0402WGD5602TCE_C407726.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C413104",
+    "componentModelEn": "ERJ2RKF5602X",
+    "componentBrandEn": "PANASONIC",
+    "componentLibraryType": "expand",
+    "stockCount": 671,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100mW 56kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0057
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0048
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0043
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.004
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0038
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0036
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/1912111437_PANASONIC-ERJ2RKF5602X_C413104.pdf",
+    "leastPatchNumber": 20
+   }
+  ],
+  "C25796": [
+   {
+    "componentCode": "C25796",
+    "componentModelEn": "0402WGF5602TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "expand",
+    "stockCount": 584747,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 50V 56kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": true,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0006
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF5602TCE_C25796.pdf",
+    "leastPatchNumber": 20
+   }
   ]
  }
 }
