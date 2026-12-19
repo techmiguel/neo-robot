@@ -10,9 +10,9 @@ la alimentación por batería y el medidor de carga.
 | Requisito | Decisión |
 |---|---|
 | Qué va en la placa | Todo: ESP32-S3, micrófono, OLED, amplificador, cargador, protección, 3,3 V y medidor de batería |
-| Batería | 3 × 18650 en paralelo (1S3P), como el montaje actual |
+| Batería | 3 × 18650 de 1800 mAh en paralelo (1S3P, 5,4 Ah), como el montaje actual. **Fuera del PCB**: la placa solo lleva dos pines, BAT+ y BAT− (19-12-2026) |
 | OLED | Módulo SSD1306 de 0,96" soldado por sus 4 pines a la placa |
-| Tamaño | Lo más compacta posible: en la práctica, que no sobresalga del pack de 3 × 18650 (placa encima del pack) |
+| Tamaño | Lo más compacta posible. Como el pack va aparte, el tamaño lo marcan el módulo ESP32-S3 y el módulo OLED |
 | Conexiones fuera de la placa | USB-C (carga, flasheo y consola), batería y altavoz. Sin pines de flasheo: la ROM del ESP32-S3 entra en modo descarga por el USB nativo aunque la flash esté vacía. Pulsadores BOOT y RESET para recuperar la placa |
 
 ## 2. Arquitectura de alimentación
@@ -53,7 +53,7 @@ Diferencias con el montaje de la protoboard (TP4056 → MT3608 a 5 V → regulad
 | Micrófono | **ICS-43434** (TDK) | C5656610 | Sucesor del INMP441 (descatalogado), mismo bus I2S. Puerto inferior: agujero en el PCB |
 | Medidor | **MAX17048G+T10** | C2682616 | Fuel gauge de 1S por I2C, sin perfil de celda que calibrar |
 | OLED | Módulo SSD1306 0,96" | — | Soldado a mano por sus 4 pines; comparte el I2C con el cargador y el medidor |
-| Conectores | JST PH 2P SMD (altavoz), JST XH 2P THT 3 A (batería) | C54582899, C158012 | El XH aguanta los picos del pack (carga de 2 A más consumo); el PH basta para el altavoz |
+| Conectores | JST PH 2P SMD (altavoz), JST XH 2P THT 3 A (batería: BAT+ y BAT−) | C54582899, C158012 | Los dos pines de la batería van en un XH: tiene polaridad (no se puede enchufar al revés, que con litio es peligroso) y aguanta los picos (carga de 2 A más consumo). El PH basta para el altavoz |
 
 ## 4. Coste (5 placas, PCBA económico, una cara)
 
@@ -83,16 +83,16 @@ Alternativas evaluadas (no entran en la BOM):
 
 1. **Micrófono distinto.** El modelo de wake word se entrenó con audio del INMP441. Con el ICS-43434 hay
    que repetir la evaluación y, si baja la detección, reentrenar con clips grabados en la placa nueva.
-2. **Tiempo de carga.** Con celdas de 2500 mAh (unos 7,5 Ah en total; ajustar a las reales), a 2,04 A son
-   unas 3,7 h más la fase de tensión constante. Con un puerto USB de PC (unos 500 mA) la carga es mucho más
+2. **Tiempo de carga.** Con 3 celdas de 1800 mAh (5,4 Ah), a 2,04 A son unas 2,6 h de corriente constante más
+   la fase de tensión constante (0,38 C por celda, dentro de lo normal para una 18650). Con un puerto USB de PC (unos 500 mA) la carga es mucho más
    lenta y el temporizador de 10 h la cortaría: el firmware puede alargarlo o desactivarlo por I2C.
 3. **Corriente de descarga.** Confirmar con los datasheets que el BATFET del BQ25601 y el umbral de
    sobrecorriente del DW01A con el FS8205A aguantan los picos de NEO hablando (unos 0,8 A a 5 V medidos en la
    protoboard, más a la tensión de la batería).
 4. **Volumen del altavoz.** A la tensión de la batería el MAX98357A da menos potencia que a 5 V. Calcularlo
    con el datasheet y, si hace falta, subir la ganancia.
-5. **Tamaño y disposición.** El pack de 3 × 18650 fija el área. Falta medir el portapilas que se vaya a
-   usar; la OLED no puede tapar la antena del módulo, y el agujero del micrófono tiene que coincidir con la
-   caja.
+5. **Tamaño y disposición.** El pack va fuera del PCB, así que el área la fijan el módulo ESP32-S3
+   (25,5 × 18 mm) y el módulo OLED. La OLED no puede tapar la antena del módulo, y el agujero del micrófono
+   tiene que coincidir con la caja.
 6. **Seguridad.** Las tres celdas deben ser del mismo modelo y estar a la misma tensión antes de unirlas.
    El montaje y las pruebas con baterías los hace Migue.

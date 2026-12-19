@@ -78,7 +78,7 @@ lite.BOM = [
     ("R17,R18", "4,7 kΩ 1 %", "0402", "C25900", 2, "Pull-ups de SDA/SCL"),
 ]
 lite.DNP = []
-lite.HAND = [("J3", "JST XH 2P THT, 3 A", "Pack 3 × 18650 en paralelo (B+/B−); LCSC C158012"),
+lite.HAND = [("J3", "JST XH 2P THT, 3 A", "BAT+ y BAT− del pack de 3 × 18650 en paralelo (fuera del PCB); LCSC C158012"),
              ("—", "OLED SSD1306 0,96\" (módulo)", "Soldada por sus 4 pines a la placa")]
 lite.ALT = [("U1 → ETA6003", "C5455585", "cargador conmutado 2 A con power path, sin I2C; más barato, datasheet más pobre"),
             ("U1 → BQ24074", "C54313", "lineal 1,5 A con power path; más simple, pero ~2 W de calor a 1,5 A"),
