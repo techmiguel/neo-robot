@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "B:\\embedded_ai_systems\\_gh\\neo-robot\\hardware\\neo-compact\\kicad\\NEO_Compact.kicad_sch")
-		(date "2026-12-19T18:42:19")
+		(date "2026-12-19T19:16:55")
 		(tool "Eeschema 10.0.5")
 		(sheet
 			(number "1")
@@ -1546,33 +1546,21 @@
 		(comp
 			(ref "J2")
 			(value "ALTAVOZ 8 Ω")
-			(footprint "Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal")
-			(description "Altavoz 8 Ω (OUTP, OUTN de U5), JST PH SMD")
+			(footprint "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical")
+			(description "Altavoz 8 Ω (OUTP, OUTN de U5), JST PH THT soldado a mano en la cara inferior")
 			(fields
 				(field
-					(name "MPN") "S2B-PH-SM4-TB")
-				(field
-					(name "LCSC") "C54582899")
-				(field
-					(name "Footprint") "Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal")
+					(name "Footprint") "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Altavoz 8 Ω (OUTP, OUTN de U5), JST PH SMD")
+					(name "Description") "Altavoz 8 Ω (OUTP, OUTN de U5), JST PH THT soldado a mano en la cara inferior")
 			)
 			(libsource
 				(lib "Connector_Generic")
 				(part "Conn_01x02")
 				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
-			)
-			(property
-				(name "MPN")
-				(value "S2B-PH-SM4-TB")
-			)
-			(property
-				(name "LCSC")
-				(value "C54582899")
 			)
 			(property
 				(name "Sheetname")
@@ -1581,6 +1569,9 @@
 			(property
 				(name "Sheetfile")
 				(value "NEO_Compact.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
 			)
 			(property
 				(name "ki_keywords")
@@ -1613,7 +1604,7 @@
 			(ref "J3")
 			(value "BATERÍA")
 			(footprint "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical")
-			(description "Pack 3 × 18650 en paralelo: 1 = BAT+ (B+), 2 = BAT- (B-). JST XH polarizado, 3 A")
+			(description "Pack 3 × 18650 en paralelo: 1 = BAT+ (B+), 2 = BAT- (B-). JST XH polarizado, 3 A, cara inferior")
 			(fields
 				(field
 					(name "Footprint") "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical")
@@ -1621,7 +1612,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Pack 3 × 18650 en paralelo: 1 = BAT+ (B+), 2 = BAT- (B-). JST XH polarizado, 3 A")
+					(name "Description") "Pack 3 × 18650 en paralelo: 1 = BAT+ (B+), 2 = BAT- (B-). JST XH polarizado, 3 A, cara inferior")
 			)
 			(libsource
 				(lib "Connector_Generic")
@@ -1732,20 +1723,20 @@
 		(comp
 			(ref "L1")
 			(value "1uH")
-			(footprint "NEO_Compact:L_Sunltech_SLO0415")
-			(description "1 µH, 4 A, 39 mΩ: inductor del cargador")
+			(footprint "NEO_Compact:L_TDK_VLS4012HBX")
+			(description "1 µH, 6,8 A (−30 % L), 53 mΩ, 1,2 mm de alto: cabe bajo la OLED (TDK)")
 			(fields
 				(field
-					(name "MPN") "SLO0415S1R0MTT")
+					(name "MPN") "VLS4012HBX-1R0M")
 				(field
-					(name "LCSC") "C325988")
+					(name "LCSC") "C5159361")
 				(field
-					(name "Footprint") "NEO_Compact:L_Sunltech_SLO0415")
+					(name "Footprint") "NEO_Compact:L_TDK_VLS4012HBX")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "1 µH, 4 A, 39 mΩ: inductor del cargador")
+					(name "Description") "1 µH, 6,8 A (−30 % L), 53 mΩ, 1,2 mm de alto: cabe bajo la OLED (TDK)")
 			)
 			(libsource
 				(lib "Device")
@@ -1754,11 +1745,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "SLO0415S1R0MTT")
+				(value "VLS4012HBX-1R0M")
 			)
 			(property
 				(name "LCSC")
-				(value "C325988")
+				(value "C5159361")
 			)
 			(property
 				(name "Sheetname")
@@ -3348,7 +3339,7 @@
 		(comp
 			(ref "U1")
 			(value "BQ25601")
-			(footprint "Package_DFN_QFN:Texas_RTW_WQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm_ThermalVias")
+			(footprint "Package_DFN_QFN:Texas_RTW_WQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm")
 			(datasheet "http://www.ti.com/lit/ds/symlink/bq25601.pdf")
 			(description "Cargador conmutado 1S 3 A con power path NVDC, I2C 0x6B (TI SLUSCK5A)")
 			(fields
@@ -3357,7 +3348,7 @@
 				(field
 					(name "LCSC") "C468236")
 				(field
-					(name "Footprint") "Package_DFN_QFN:Texas_RTW_WQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm_ThermalVias")
+					(name "Footprint") "Package_DFN_QFN:Texas_RTW_WQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm")
 				(field
 					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/bq25601.pdf")
 				(field
@@ -5383,7 +5374,7 @@
 		(net
 			(code "1")
 			(name "+3V3")
-			(class "Default")
+			(class "Rail3V3")
 			(node
 				(ref "C10")
 				(pin "1")
@@ -5500,7 +5491,7 @@
 		(net
 			(code "3")
 			(name "/BAT")
-			(class "Default")
+			(class "Power")
 			(node
 				(ref "C16")
 				(pin "1")
@@ -5555,7 +5546,7 @@
 		(net
 			(code "4")
 			(name "/BATN")
-			(class "Default")
+			(class "Power")
 			(node
 				(ref "C8")
 				(pin "2")
@@ -5604,7 +5595,7 @@
 		(net
 			(code "6")
 			(name "/BB_L1")
-			(class "Default")
+			(class "Power")
 			(node
 				(ref "L2")
 				(pin "1")
@@ -5621,7 +5612,7 @@
 		(net
 			(code "7")
 			(name "/BB_L2")
-			(class "Default")
+			(class "Power")
 			(node
 				(ref "L2")
 				(pin "2")
@@ -5758,7 +5749,7 @@
 		(net
 			(code "15")
 			(name "/CHG_SW")
-			(class "Default")
+			(class "Power")
 			(node
 				(ref "C6")
 				(pin "2")
@@ -5905,7 +5896,7 @@
 		(net
 			(code "22")
 			(name "/ESP_DN")
-			(class "Default")
+			(class "USB")
 			(node
 				(ref "R13")
 				(pin "2")
@@ -5921,7 +5912,7 @@
 		(net
 			(code "23")
 			(name "/ESP_DP")
-			(class "Default")
+			(class "USB")
 			(node
 				(ref "R12")
 				(pin "2")
@@ -5937,7 +5928,7 @@
 		(net
 			(code "24")
 			(name "/FET_D")
-			(class "Default")
+			(class "Power")
 			(node
 				(ref "Q1")
 				(pin "2")
@@ -6215,7 +6206,7 @@
 		(net
 			(code "38")
 			(name "/SPK_N")
-			(class "Default")
+			(class "Speaker")
 			(node
 				(ref "J2")
 				(pin "2")
@@ -6232,7 +6223,7 @@
 		(net
 			(code "39")
 			(name "/SPK_P")
-			(class "Default")
+			(class "Speaker")
 			(node
 				(ref "J2")
 				(pin "1")
@@ -6249,7 +6240,7 @@
 		(net
 			(code "40")
 			(name "/SYS")
-			(class "Default")
+			(class "Power")
 			(node
 				(ref "C14")
 				(pin "1")
@@ -6337,7 +6328,7 @@
 		(net
 			(code "41")
 			(name "/USB_DN")
-			(class "Default")
+			(class "USB")
 			(node
 				(ref "D1")
 				(pin "3")
@@ -6371,7 +6362,7 @@
 		(net
 			(code "42")
 			(name "/USB_DP")
-			(class "Default")
+			(class "USB")
 			(node
 				(ref "D1")
 				(pin "1")
@@ -6405,7 +6396,7 @@
 		(net
 			(code "43")
 			(name "GND")
-			(class "Default")
+			(class "GND")
 			(node
 				(ref "C1")
 				(pin "2")
@@ -6711,7 +6702,7 @@
 		(net
 			(code "44")
 			(name "VBUS")
-			(class "Default")
+			(class "Power")
 			(node
 				(ref "C1")
 				(pin "1")

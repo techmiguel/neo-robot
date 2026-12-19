@@ -133,15 +133,15 @@ def build():
             "22": "REGN", "15": "SYS", "16": "SYS", "13": "BAT", "14": "BAT", "11": "CHG_TS",
             "2": "CHG_PSEL", "9": "GND", "12": "NC", "5": "I2C_SCL", "6": "I2C_SDA", "7": "CHG_INT",
             "3": "NC", "4": "CHG_STAT", "8": "NC", "10": "NC", "17": "GND", "18": "GND", "25": "GND"},
-           fp="Package_DFN_QFN:Texas_RTW_WQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm_ThermalVias",
+           fp="Package_DFN_QFN:Texas_RTW_WQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm",   # vías térmicas propias en la fase 4 (las de 0,2 mm tienen suplemento)
            lcsc="C468236", mpn="BQ25601RTWR",
            desc="Cargador conmutado 1S 3 A con power path NVDC, I2C 0x6B (TI SLUSCK5A)")
     g.C("C1", "1uF", 160.02, 45.72, "VBUS", "GND", desc="VBUS de U1")
     g.C("C2", "10uF", 170.18, 45.72, "PMID", "GND", desc="PMID de U1")
     g.R("R5", "10k", 160.02, 124.46, "CHG_PSEL", "GND", desc="PSEL bajo: límite de entrada 2,4 A (Tabla 9-1)")
     g.part("Device:L", "L1", "1uH", 254.0, 45.72, {"1": "CHG_SW", "2": "SYS"},
-           fp=f"{FP}:L_Sunltech_SLO0415", lcsc="C325988", mpn="SLO0415S1R0MTT",
-           desc="1 µH, 4 A, 39 mΩ: inductor del cargador")
+           fp=f"{FP}:L_TDK_VLS4012HBX", lcsc="C5159361", mpn="VLS4012HBX-1R0M",
+           desc="1 µH, 6,8 A (−30 % L), 53 mΩ, 1,2 mm de alto: cabe bajo la OLED (TDK)")
     g.C("C6", "47nF", 264.16, 45.72, "CHG_BTST", "CHG_SW", desc="Bootstrap BTST-SW (datasheet: 47 nF)")
     g.C("C3", "10uF", 274.32, 45.72, "SYS", "GND", desc="SYS de U1")
     g.C("C4", "10uF", 284.48, 45.72, "SYS", "GND", desc="SYS de U1")
@@ -172,7 +172,7 @@ def build():
     g.R("R8", "1k", 180.34, 243.84, "DW_CS", "GND", desc="CS del DW01A a P- (GND de la placa)")
     g.part("Connector_Generic:Conn_01x02", "J3", "BATERÍA", 284.48, 182.88, {"1": "BAT", "2": "BATN"},
            fp="Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical", in_bom=False,
-           desc="Pack 3 × 18650 en paralelo: 1 = BAT+ (B+), 2 = BAT- (B-). JST XH polarizado, 3 A")
+           desc="Pack 3 × 18650 en paralelo: 1 = BAT+ (B+), 2 = BAT- (B-). JST XH polarizado, 3 A, cara inferior")
     g.part(f"{P}:MAX17048", "U7", "MAX17048", 254.0, 254.0,
            {"3": "BAT", "2": "BAT", "1": "GND", "6": "GND", "4": "GND", "9": "GND",
             "8": "I2C_SDA", "7": "I2C_SCL", "5": "GAUGE_ALRT"},
@@ -246,8 +246,8 @@ def build():
     g.R("R14", "470k", 414.02, 220.98, "+3V3", "AMP_SD", desc="SD_MODE: alta impedancia en GPIO40 = (L+R)/2")
     g.R("R15", "0", 424.18, 220.98, "SYS", "GAIN", desc="GAIN_SLOT a VDD: ganancia de 6 dB")
     g.part("Connector_Generic:Conn_01x02", "J2", "ALTAVOZ 8 Ω", 434.34, 254.0, {"1": "SPK_P", "2": "SPK_N"},
-           fp="Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal", lcsc="C54582899",
-           mpn="S2B-PH-SM4-TB", desc="Altavoz 8 Ω (OUTP, OUTN de U5), JST PH SMD")
+           fp="Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical", in_bom=False,
+           desc="Altavoz 8 Ω (OUTP, OUTN de U5), JST PH THT soldado a mano en la cara inferior")
     g.text(388.62, 265, "Salidas sin filtro: pistas anchas y juntas hasta J2.\n"
            "Potencia menor que a 5 V: calcular en la fase 6.")
 
@@ -271,7 +271,7 @@ def build():
         g.part("Mechanical:MountingHole", f"H{i + 1}", "M2", 477.52 + 10.16 * i, 175.26, {},
                fp="MountingHole:MountingHole_2.2mm_M2", in_bom=False, desc="Taladro de montaje M2")
     g.text(470, 185, "I2C compartido: OLED 0x3C, MAX17048 0x36, BQ25601 0x6B.\n"
-           "J3 (batería) y J4 (OLED) se sueldan a mano; J2 (altavoz) lo monta JLCPCB.")
+           "J2 (altavoz), J3 (batería) y J4 (OLED) se sueldan a mano; J2 y J3 en la cara inferior.")
     return g
 
 

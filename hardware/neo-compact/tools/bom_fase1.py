@@ -31,7 +31,8 @@ lite.BOM = [
     # --- Cargador con power path ---
     ("U1", "BQ25601 (TI), cargador conmutado 1S 3 A, I2C, NVDC", "WQFN-24 4 × 4", "C468236", 25,
      "Carga sola sin firmware (modo por defecto): ICHG 2,04 A, timer 10 h; SYS ≥ 3,5 V con USB"),
-    ("L1", "1 µH 4 A (sat. 6 A)", "4,3 × 4 mm", "C325988", 2, "Inductor del cargador (ISAT > ICHG + rizado/2)"),
+    ("L1", "1 µH, TDK VLS4012HBX (6,8 A −30 % L)", "4 × 4 × 1,2 mm", "C5159361", 2,
+     "Inductor del cargador (ISAT > ICHG + rizado/2); 1,2 mm para caber bajo la OLED (fase 3)"),
     ("C1", "1 µF X5R", "0402", "C52923", 2, "VBUS"),
     ("C2,C3,C4,C5", "10 µF 25 V X5R", "0805", "C15850", 2, "PMID, SYS ×2, BAT"),
     ("C6", "47 nF X7R", "0402", "C272875", 2, "BTST"),
@@ -66,7 +67,6 @@ lite.BOM = [
     ("C18", "10 µF 25 V X5R", "0805", "C15850", 2, "VDD de U5"),
     ("R14", "470 kΩ 1 %", "0402", "C25790", 2, "SD_MODE"),
     ("R15", "0 Ω", "0402", "C17168", 2, "GAIN_SLOT"),
-    ("J2", "JST PH 2P SMD", "S2B-PH-SM4-TB", "C54582899", 4, "Altavoz 8 Ω"),
     # --- Micrófono en la placa ---
     ("U6", "ICS-43434 (TDK), micrófono MEMS I2S", "LGA 3,5 × 2,65 mm", "C5656610", 6,
      "Sucesor del INMP441, puerto inferior: agujero en el PCB frente a la abertura de la caja"),
@@ -78,7 +78,8 @@ lite.BOM = [
     ("R17,R18", "4,7 kΩ 1 %", "0402", "C25900", 2, "Pull-ups de SDA/SCL"),
 ]
 lite.DNP = []
-lite.HAND = [("J3", "JST XH 2P THT, 3 A", "BAT+ y BAT− del pack de 3 × 18650 en paralelo (fuera del PCB); LCSC C158012"),
+lite.HAND = [("J2", "JST PH 2P THT vertical", "Altavoz 8 Ω, en la cara inferior; LCSC C131337 (B2B-PH-K-S)"),
+             ("J3", "JST XH 2P THT, 3 A", "BAT+ y BAT− del pack de 3 × 18650 en paralelo (fuera del PCB), en la cara inferior; LCSC C158012"),
              ("—", "OLED SSD1306 0,96\" (módulo)", "Soldada por sus 4 pines a la placa")]
 lite.ALT = [("U1 → ETA6003", "C5455585", "cargador conmutado 2 A con power path, sin I2C; más barato, datasheet más pobre"),
             ("U1 → BQ24074", "C54313", "lineal 1,5 A con power path; más simple, pero ~2 W de calor a 1,5 A"),

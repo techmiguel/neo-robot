@@ -412,9 +412,9 @@
   },
   "J2": {
    "dnp": false,
-   "footprint": "Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal",
-   "in_bom": true,
-   "lcsc": "C54582899",
+   "footprint": "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical",
+   "in_bom": false,
+   "lcsc": "",
    "value": "ALTAVOZ 8 Ω"
   },
   "J3": {
@@ -433,9 +433,9 @@
   },
   "L1": {
    "dnp": false,
-   "footprint": "NEO_Compact:L_Sunltech_SLO0415",
+   "footprint": "NEO_Compact:L_TDK_VLS4012HBX",
    "in_bom": true,
-   "lcsc": "C325988",
+   "lcsc": "C5159361",
    "value": "1uH"
   },
   "L2": {
@@ -622,7 +622,7 @@
   },
   "U1": {
    "dnp": false,
-   "footprint": "Package_DFN_QFN:Texas_RTW_WQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm_ThermalVias",
+   "footprint": "Package_DFN_QFN:Texas_RTW_WQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm",
    "in_bom": true,
    "lcsc": "C468236",
    "value": "BQ25601"

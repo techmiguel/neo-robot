@@ -43,7 +43,7 @@ Diferencias con el montaje de la protoboard (TP4056 → MT3608 a 5 V → regulad
 |---|---|---|---|
 | USB-C | HRO TYPE-C-31-M-12, 5,1 kΩ en CC1/CC2, USBLC6-2SC6 | C165948, C25905, C7519 | Igual que NEO Lite (fase 6). Se quitan el LDO TLV1117 y el fusible de 1,1 A: la carga pide hasta 2,4 A |
 | Cargador | **BQ25601** (TI) | C468236 | Conmutado (se calienta poco a 2 A), 3 A, power path NVDC, I2C. **Carga solo sin firmware**: tras el arranque está en modo por defecto con ICHG = 2,04 A, 4,208 V y temporizador de 10 h (datasheet SLUSCK5A, § 9.3.5.1 y REG02). El firmware puede leer el estado y cambiar la corriente por I2C |
-| | Inductor 1 µH, 4 A | C325988 | La saturación debe superar ICHG más la mitad del rizado (§ 10.2.2.1) |
+| | Inductor 1 µH (TDK VLS4012HBX desde la fase 3; antes C325988) | C5159361 | La saturación debe superar ICHG más la mitad del rizado (§ 10.2.2.1). La fase 3 la cambió por una de 1,2 mm de alto para que quepa bajo la OLED |
 | | TS con 10 k + 10 k | C25744 | El pack no tiene termistor; el datasheet indica este divisor cuando TS no se usa |
 | | PSEL a GND | C25744 | Límite de entrada de 2,4 A (alto = 500 mA, Tabla 9-1) |
 | Protección del pack | DW01A + FS8205A | C351410, C2830320 | Protección clásica de 1S (sobrecarga, sobredescarga, sobrecorriente) para las tres celdas a la vez |
@@ -67,7 +67,8 @@ Diferencias con el montaje de la protoboard (TP4056 → MT3608 a 5 V → regulad
 | **Total sin envío ni impuestos** | **138,21 (27,64 por placa)** |
 
 Cifras actualizadas en la fase 2: valores del divisor de 3,3 V y R19 (pull-up de INT); ver
-`fase2-esquematico.md`, § 4.
+`fase2-esquematico.md`, § 4. La fase 3 lo baja a **134,58 USD** (L1 de 1,2 mm de alto y J2 soldado a mano);
+ver `fase3-colocacion.md`, § 2.
 
 Las piezas más caras: ESP32-S3 (27,10 las 5), ICS-43434 (21,14), MAX17048 (9,51), MAX98357A (6,20),
 BQ25601 (5,38) y TPS63802 (4,77). Todas con stock de sobra (la más justa, el ICS-43434: 4893 uds.).

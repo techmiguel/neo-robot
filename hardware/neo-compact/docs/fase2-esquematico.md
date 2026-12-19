@@ -54,13 +54,13 @@ el de LCSC.
 
 | Pieza | Símbolo | Huella |
 |---|---|---|
-| BQ25601 | KiCad `Battery_Management:BQ25601` | KiCad `Texas_RTW_WQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm_ThermalVias` |
+| BQ25601 | KiCad `Battery_Management:BQ25601` | KiCad `Texas_RTW_WQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm` (vías térmicas en la fase 4) |
 | DW01A | KiCad `Battery_Management:DW01A` (pin 2 se llama CS; en LCSC, VM) | KiCad `SOT-23-6` |
 | ICS-43434 | KiCad `Sensor_Audio:ICS-43434` | KiCad `InvenSense_ICS-43434-6_3.5x2.65mm` |
 | TPS63802 | **Local**, de la Tabla 7-1 del datasheet (SLVSEU9D) | **Local**, pads de LCSC C2845237 (VSON-10 3 × 2 mm) |
 | MAX17048 | **Local**, de la biblioteca de LCSC (TDFN-8 + pad expuesto) | **Local**, pads de LCSC C2682616 |
 | FS8205A | **Local**, de la biblioteca de LCSC (S1, D, S2, G2, D, G1) | KiCad `SOT-23-6` |
-| L1 (1 µH) | KiCad `Device:L` | **Local**, pads de LCSC C325988 (4,4 × 4,2 mm) |
+| L1 (1 µH) | KiCad `Device:L` | **Local**, pads de LCSC C5159361 (TDK VLS4012HBX, 4 × 4 mm; cambiada en la fase 3) |
 | MAX98357A | Copia local de NEO Lite (pin 17 pasivo) | KiCad `TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm` |
 
 Las huellas locales salen de `tools/gen_footprints.py`: solo pads, contorno, patio y marca del

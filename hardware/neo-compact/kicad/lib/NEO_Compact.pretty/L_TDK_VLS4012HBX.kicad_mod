@@ -1,0 +1,13 @@
+(footprint "L_TDK_VLS4012HBX"
+	(version 20241229)
+	(generator "neo_compact_gen_footprints")
+	(layer "F.Cu")
+	(descr "Inductor TDK VLS4012HBX 4,0 × 4,0 × 1,2 mm, pads de LCSC C5159361")
+	(property "Reference" "REF**" (at 0 -3.25 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+	(property "Value" "L_TDK_VLS4012HBX" (at 0 3.25 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+	(attr smd)
+	(fp_rect (start -2.000 -2.000) (end 2.000 2.000) (stroke (width 0.1) (type default)) (fill no) (layer "F.Fab"))
+	(fp_rect (start -2.65 -2.25) (end 2.65 2.25) (stroke (width 0.05) (type default)) (fill no) (layer "F.CrtYd"))
+	(pad "2" smd rect (at 1.600 0.000) (size 1.600 3.500) (layers "F.Cu" "F.Paste" "F.Mask"))
+	(pad "1" smd rect (at -1.600 0.000) (size 1.600 3.500) (layers "F.Cu" "F.Paste" "F.Mask"))
+)

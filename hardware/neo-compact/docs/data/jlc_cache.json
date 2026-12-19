@@ -11272,6 +11272,5572 @@
     "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF5602TCE_C25796.pdf",
     "leastPatchNumber": 20
    }
+  ],
+  "1uH 252012 power inductor": [
+   {
+    "componentCode": "C135261",
+    "componentModelEn": "SMNR4020-1UH",
+    "componentBrandEn": "SXN(Shun Xiang Nuo Elec)",
+    "componentLibraryType": "expand",
+    "stockCount": 626,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 38mΩ 4.78A 5.1A Magnetic Shielded Inductor ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0596
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0471
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0409
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0362
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0324
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0307
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2108131530_SXN-Shun-Xiang-Nuo-Elec-SMNR4020-1UH_C135261.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C354542",
+    "componentModelEn": "CKCS252010-1uH/N",
+    "componentBrandEn": "CENKER",
+    "componentLibraryType": "expand",
+    "stockCount": 1615,
+    "componentSpecificationEn": "1008",
+    "describe": "1.65A 1.85A 108mΩ 1uH Magnetic Shielded Inductor ±30% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0432
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0334
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0285
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0248
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0219
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_CENKER-CKCS252010-1uH-N_C354542.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C354562",
+    "componentModelEn": "CKCS3015-1uH/N",
+    "componentBrandEn": "CENKER",
+    "componentLibraryType": "expand",
+    "stockCount": 803,
+    "componentSpecificationEn": "SMD,3x3mm",
+    "describe": "1uH 2.32A 2.32A 39mΩ Magnetic Shielded Inductor ±30% SMD,3x3mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0414
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.032
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0274
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0238
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0211
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0196
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_CENKER-CKCS3015-1uH-N_C354562.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C354578",
+    "componentModelEn": "CKCS4018-1uH/N",
+    "componentBrandEn": "CENKER",
+    "componentLibraryType": "expand",
+    "stockCount": 2766,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 25mΩ 2A 4.2A Magnetic Shielded Inductor ±30% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0504
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0399
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0346
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0307
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0274
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0259
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_CENKER-CKCS4018-1uH-N_C354578.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C354579",
+    "componentModelEn": "CKCS4020-1uH/M",
+    "componentBrandEn": "CENKER",
+    "componentLibraryType": "expand",
+    "stockCount": 2,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 2.15A 29mΩ 4.78A Magnetic Shielded Inductor ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0456
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.036
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0313
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0279
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.025
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0237
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_CENKER-CKCS4020-1uH-M_C354579.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C354601",
+    "componentModelEn": "CKCS5040-1uH/N",
+    "componentBrandEn": "CENKER",
+    "componentLibraryType": "expand",
+    "stockCount": 1431,
+    "componentSpecificationEn": "SMD,5x5mm",
+    "describe": "12mΩ 1uH 4.9A 7.35A Magnetic Shielded Inductor ±30% SMD,5x5mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0549
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0434
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1499,
+      "productPrice": 0.0377
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 4499,
+      "productPrice": 0.0333
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 10499,
+      "productPrice": 0.0298
+     },
+     {
+      "startNumber": 10500,
+      "endNumber": -1,
+      "productPrice": 0.0282
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2310231620_CENKER-CKCS5040-1uH-N_C354601.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C354618",
+    "componentModelEn": "CKCS6028-1uH/N",
+    "componentBrandEn": "CENKER",
+    "componentLibraryType": "expand",
+    "stockCount": 1925,
+    "componentSpecificationEn": "SMD,6x6mm",
+    "describe": "13mΩ 1uH 5.2A 5.75A Magnetic Shielded Inductor ±30% SMD,6x6mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0806
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0644
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0561
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1999,
+      "productPrice": 0.0499
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.045
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": -1,
+      "productPrice": 0.0425
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2311161803_CENKER-CKCS6028-1uH-N_C354618.pdf",
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C354627",
+    "componentModelEn": "CKCS6045-1uH/N",
+    "componentBrandEn": "CENKER",
+    "componentLibraryType": "expand",
+    "stockCount": 1388,
+    "componentSpecificationEn": "SMD,6x6mm",
+    "describe": "11mΩ 1uH 5.14A 9.85A Magnetic Shielded Inductor ±30% SMD,6x6mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0653
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0517
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1499,
+      "productPrice": 0.0448
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 4499,
+      "productPrice": 0.0398
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 10499,
+      "productPrice": 0.0357
+     },
+     {
+      "startNumber": 10500,
+      "endNumber": -1,
+      "productPrice": 0.0336
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_CENKER-CKCS6045-1uH-N_C354627.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2826616",
+    "componentModelEn": "CD32-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 2876,
+    "componentSpecificationEn": "SMD,3.5x3mm",
+    "describe": "1uH 3.34A 35mΩ Unshielded Inductor ±20% SMD,3.5x3mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0315
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.025
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0212
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0175
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0155
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0145
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-CD32-1R0M-1UH_C2826616.pdf",
+    "leastPatchNumber": 15
+   },
+   {
+    "componentCode": "C2826637",
+    "componentModelEn": "CD43-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 1961,
+    "componentSpecificationEn": "SMD,4.5x4mm",
+    "describe": "1uH 3.8A 33mΩ Unshielded Inductor ±20% SMD,4.5x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0398
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.031
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0261
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0232
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0206
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0193
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-CD43-1R0M-1UH_C2826637.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2826656",
+    "componentModelEn": "CD54-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 5,
+    "componentSpecificationEn": "SMD,5.8x5.2mm",
+    "describe": "1uH 20mΩ 5A Unshielded Inductor ±20% SMD,5.8x5.2mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0456
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0364
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1499,
+      "productPrice": 0.0318
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 4499,
+      "productPrice": 0.0258
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 10499,
+      "productPrice": 0.023
+     },
+     {
+      "startNumber": 10500,
+      "endNumber": -1,
+      "productPrice": 0.0215
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-CD54-1R0M-1UH_C2826656.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2826675",
+    "componentModelEn": "CD73-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 1376,
+    "componentSpecificationEn": "SMD,7.8x7mm",
+    "describe": "18mΩ 1uH 7A Unshielded Inductor ±20% SMD,7.8x7mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0362
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 999,
+      "productPrice": 0.0287
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 1999,
+      "productPrice": 0.022
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0196
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0175
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0162
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-CD73-1R0M-1UH_C2826675.pdf",
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C2826687",
+    "componentModelEn": "CD75-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 1284,
+    "componentSpecificationEn": "SMD,7.8x7mm",
+    "describe": "13mΩ 1uH 7.5A Unshielded Inductor ±20% SMD,7.8x7mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.06
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0482
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0425
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0344
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0308
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0292
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-CD75-1R0M-1UH_C2826687.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2849428",
+    "componentModelEn": "PNLS252012-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 704,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH 2.45A 2.45A 637mΩ Magnetic Shielded Inductor ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0404
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0324
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0284
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0232
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0209
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0196
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS252012-1R0M-1UH_C2849428.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2849444",
+    "componentModelEn": "PNLS3015-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 41,
+    "componentSpecificationEn": "1212",
+    "describe": "1uH 2.32A 2.32A 30mΩ Magnetic Shielded Inductor ±20% 1212 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0377
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0298
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0254
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0209
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0186
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0173
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS3015-1R0M-1UH_C2849444.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2849457",
+    "componentModelEn": "PNLS4012-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 4546,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 2.61A 2.61A 65mΩ Magnetic Shielded Inductor ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0611
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0492
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0434
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4499,
+      "productPrice": 0.0388
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 8999,
+      "productPrice": 0.0316
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0298
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS4012-1R0M-1UH_C2849457.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2849466",
+    "componentModelEn": "PNLS4030-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 149,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 22mΩ 5A 5A Magnetic Shielded Inductor ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0557
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0442
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0383
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0339
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0303
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0287
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS4030-1R0M-1UH_C2849466.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2849481",
+    "componentModelEn": "PNLS5020-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 3116,
+    "componentSpecificationEn": "SMD,5x5mm",
+    "describe": "1uH 20mΩ 4.33A 4.33A Magnetic Shielded Inductor ±20% SMD,5x5mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0681
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0548
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0482
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0391
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0351
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0331
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS5020-1R0M-1UH_C2849481.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2849495",
+    "componentModelEn": "PNLS5040-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 688,
+    "componentSpecificationEn": "SMD,5x5mm",
+    "describe": "18mΩ 1uH 7.35A 7.35A Magnetic Shielded Inductor ±20% SMD,5x5mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0911
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0732
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0642
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1999,
+      "productPrice": 0.0575
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0465
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": -1,
+      "productPrice": 0.0438
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS5040-1R0M-1UH_C2849495.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2849518",
+    "componentModelEn": "PNLS6028-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 78,
+    "componentSpecificationEn": "SMD,6x6mm",
+    "describe": "1uH 20mΩ 5.75A 5.75A Magnetic Shielded Inductor ±20% SMD,6x6mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0795
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0639
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0561
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0453
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0408
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0383
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS6028-1R0M-1UH_C2849518.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2849531",
+    "componentModelEn": "PNLS6045-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 261,
+    "componentSpecificationEn": "SMD,6x6mm",
+    "describe": "12.1A 12.2A 12mΩ 1uH Magnetic Shielded Inductor ±20% SMD,6x6mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0787
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0632
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1499,
+      "productPrice": 0.0554
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 4499,
+      "productPrice": 0.0448
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 10499,
+      "productPrice": 0.0403
+     },
+     {
+      "startNumber": 10500,
+      "endNumber": -1,
+      "productPrice": 0.0378
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS6045-1R0M-1UH_C2849531.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2849548",
+    "componentModelEn": "PNLS8040-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 513,
+    "componentSpecificationEn": "SMD,8x8mm",
+    "describe": "10.15A 10.15A 1uH 7mΩ Magnetic Shielded Inductor ±20% SMD,8x8mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0758
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.06
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 999,
+      "productPrice": 0.052
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 1999,
+      "productPrice": 0.046
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 4999,
+      "productPrice": 0.0411
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0388
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS8040-1R0M-1UH_C2849548.pdf",
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C2997539",
+    "componentModelEn": "PNLS252010-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 1931,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH 2.05A 2.05A 66mΩ Magnetic Shielded Inductor ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0692
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0551
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0481
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0429
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0386
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0365
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2204211700_DMBJ-PNLS252010-1R0M-1UH_C2997539.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2997549",
+    "componentModelEn": "PNLS3010-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 1948,
+    "componentSpecificationEn": "1212",
+    "describe": "1.4A 1.4A 1uH 85mΩ Magnetic Shielded Inductor ±20% 1212 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0613
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0489
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0425
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0364
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0326
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0307
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2204211700_DMBJ-PNLS3010-1R0M-1UH_C2997549.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2997562",
+    "componentModelEn": "PNLS3012-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 1353,
+    "componentSpecificationEn": "1212",
+    "describe": "1.87A 1.87A 1uH 60mΩ Magnetic Shielded Inductor ±20% 1212 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0536
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0427
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0372
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0318
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0285
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0269
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2204211700_DMBJ-PNLS3012-1R0M-1UH_C2997562.pdf",
+    "leastPatchNumber": 5
+   }
+  ],
+  "1uH 2520 molded inductor": [
+   {
+    "componentCode": "C2454239",
+    "componentModelEn": "104CDMCCDS-1R0MC",
+    "componentBrandEn": "Sumida",
+    "componentLibraryType": "expand",
+    "stockCount": 2,
+    "componentSpecificationEn": "SMD,11.5x10mm",
+    "describe": "19.5A 1uH 2.65mΩ 31A Molded Inductor ±20% SMD,11.5x10mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.0681
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.8727
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.775
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.679
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.5275
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.4966
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Sumida-104CDMCCDS-1R0MC_C2454239.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C3224700",
+    "componentModelEn": "CC453232-1R0KL",
+    "componentBrandEn": "BOURNS",
+    "componentLibraryType": "expand",
+    "stockCount": 68,
+    "componentSpecificationEn": "1812",
+    "describe": "1.05A 110mΩ 1uH Consumer grade Molded inductor ±10% 1812 Inductors (SMD) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.2654
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.2589
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.254
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 0.2491
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 0.2491
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 0.2491
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404021307_BOURNS-CC453232-1R0KL_C3224700.pdf",
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C7510991",
+    "componentModelEn": "LQM21PZ1R0NGCD",
+    "componentBrandEn": "Murata Electronics",
+    "componentLibraryType": "expand",
+    "stockCount": 12,
+    "componentSpecificationEn": "0805",
+    "describe": "100mΩ 1uH 50MHz 900mA Molded Inductor ±30% 0805 Inductors (SMD) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0964
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0769
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0671
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0598
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 3999,
+      "productPrice": 0.0539
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": -1,
+      "productPrice": 0.051
+     }
+    ],
+    "dataManualUrl": null,
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C49009298",
+    "componentModelEn": "ZETC404030S-1R0MGT-LF",
+    "componentBrandEn": "ZE",
+    "componentLibraryType": "expand",
+    "stockCount": 1930,
+    "componentSpecificationEn": "SMD,4.1x4.1mm",
+    "describe": "10.2A 12mΩ 15.7A 1uH Molded Inductor ±20% SMD,4.1x4.1mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.3056
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.24
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2119
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1999,
+      "productPrice": 0.1768
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.1612
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": -1,
+      "productPrice": 0.1518
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C49009299",
+    "componentModelEn": "ZEPIM404030S-1R0MG",
+    "componentBrandEn": "ZE",
+    "componentLibraryType": "expand",
+    "stockCount": 5,
+    "componentSpecificationEn": "SMD,4.1x4.1mm",
+    "describe": "10.2A 12mΩ 15.7A 1uH Molded Inductor ±20% SMD,4.1x4.1mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.3076
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.242
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2138
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1999,
+      "productPrice": 0.1788
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.1631
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": -1,
+      "productPrice": 0.1537
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C49009300",
+    "componentModelEn": "ZET-CORE-404030ST1R0MGCA",
+    "componentBrandEn": "ZE",
+    "componentLibraryType": "expand",
+    "stockCount": 195,
+    "componentSpecificationEn": "SMD,4.1x4.1mm",
+    "describe": "10.2A 12mΩ 15.7A 1uH Molded Inductor ±20% SMD,4.1x4.1mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.3076
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.242
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2138
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1999,
+      "productPrice": 0.1788
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.1631
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": -1,
+      "productPrice": 0.1537
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C49009301",
+    "componentModelEn": "ZEPIM404030T1R0MGLF",
+    "componentBrandEn": "ZE",
+    "componentLibraryType": "expand",
+    "stockCount": 160,
+    "componentSpecificationEn": "SMD,4.1x4.1mm",
+    "describe": "10.2A 12mΩ 15.7A 1uH Molded Inductor ±20% SMD,4.1x4.1mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.3037
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.2381
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2099
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1999,
+      "productPrice": 0.1749
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.1593
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": -1,
+      "productPrice": 0.1498
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C49009302",
+    "componentModelEn": "ZEMS404030-1R0M",
+    "componentBrandEn": "ZE",
+    "componentLibraryType": "expand",
+    "stockCount": 126,
+    "componentSpecificationEn": "SMD,4.1x4.1mm",
+    "describe": "10.2A 12mΩ 15.7A 1uH Molded Inductor ±20% SMD,4.1x4.1mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.3076
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.242
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2138
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1999,
+      "productPrice": 0.1788
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.1631
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": -1,
+      "productPrice": 0.1537
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C55200333",
+    "componentModelEn": "CMLO201610S1R0MTT",
+    "componentBrandEn": "Cybermax",
+    "componentLibraryType": "expand",
+    "stockCount": 3000,
+    "componentSpecificationEn": "0806",
+    "describe": "1uH 3.1A 3.5A 55mΩ Metal Magnetic Powder Core Molded Inductor ±20% 0806 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0499
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0393
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0341
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0302
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0269
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0253
+     }
+    ],
+    "dataManualUrl": null,
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C55200348",
+    "componentModelEn": "CMLO252010S1R0MTT",
+    "componentBrandEn": "Cybermax",
+    "componentLibraryType": "expand",
+    "stockCount": 2940,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH 3.8A 4.2A 45mΩ Metal Magnetic Powder Core Molded Inductor ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.052
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0414
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.036
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0321
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.029
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0274
+     }
+    ],
+    "dataManualUrl": null,
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C55200356",
+    "componentModelEn": "CMLO252012S1R0MTT",
+    "componentBrandEn": "Cybermax",
+    "componentLibraryType": "expand",
+    "stockCount": 2990,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH 4.5A 40mΩ 4A Metal Magnetic Powder Core Molded Inductor ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0499
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0393
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0341
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0302
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0269
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0253
+     }
+    ],
+    "dataManualUrl": null,
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C55265176",
+    "componentModelEn": "AFL160808-1R0MLC",
+    "componentBrandEn": "APV",
+    "componentLibraryType": "expand",
+    "stockCount": 995,
+    "componentSpecificationEn": "0603",
+    "describe": "1.4A 140mΩ 1uH 2.2A Metal Magnetic Powder Core Molded Inductor ±20% 0603 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2093
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1658
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1471
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.1239
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 3999,
+      "productPrice": 0.1135
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": -1,
+      "productPrice": 0.1073
+     }
+    ],
+    "dataManualUrl": null,
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C165771",
+    "componentModelEn": "B82442H1102K000",
+    "componentBrandEn": "TDK",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,8x4.5mm",
+    "describe": "1uH 2.5A 24mΩ Automotive grade Molded inductor ±10% SMD,8x4.5mm Inductors (SMD) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.7213
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.5927
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.5275
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.4641
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.4266
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": -1,
+      "productPrice": 0.4054
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231020_TDK-B82442H1102K000_C165771.pdf",
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C2454281",
+    "componentModelEn": "0830CDMCCDS-1R0MC",
+    "componentBrandEn": "Sumida",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,8.1x7.8mm",
+    "describe": "14.5A 17A 1uH 4.5mΩ Molded Inductor ±20% SMD,8.1x7.8mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.4432
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.4432
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.4432
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.1716
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.1655
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.1625
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Sumida-0830CDMCCDS-1R0MC_C2454281.pdf",
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C2595943",
+    "componentModelEn": "0640CDMCCDS-1R0MC",
+    "componentBrandEn": "Sumida",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,7.1x6.6mm",
+    "describe": "13.5A 13.5A 1uH 5.5mΩ Molded Inductor ±20% SMD,7.1x6.6mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.3799
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.3799
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.3799
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.1471
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.1419
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.1394
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Sumida-0640CDMCCDS-1R0MC_C2595943.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2595996",
+    "componentModelEn": "0840CDMCCDS-1R0MC",
+    "componentBrandEn": "Sumida",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,8.1x7.8mm",
+    "describe": "15.3A 16.5A 1uH 5.6mΩ Molded Inductor ±20% SMD,8.1x7.8mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.6529
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.6529
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.6529
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.254
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.2443
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.2394
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Sumida-0840CDMCCDS-1R0MC_C2595996.pdf",
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C2682499",
+    "componentModelEn": "0320CDMCCDS-1R0MC",
+    "componentBrandEn": "Sumida",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "1212",
+    "describe": "1uH 26mΩ 4.4A 4.4A Molded Inductor ±20% 1212 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.692
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.5666
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.5048
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.4429
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.3599
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.3403
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2106070437_Sumida-0320CDMCCDS-1R0MC_C2682499.pdf",
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C20700173",
+    "componentModelEn": "1840R-10J",
+    "componentBrandEn": "API Delevan",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "Plugin,D4.8xL11.1mm",
+    "describe": "1.05A 1uH 250mΩ Consumer grade Molded unshielded RF inductor ±5% Plugin,D4.8xL11.1mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 6.3089
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 6.3089
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 6.3089
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 2.5171
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 2.434
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 2.3917
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C20775622",
+    "componentModelEn": "1840R-10G",
+    "componentBrandEn": "API Delevan",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "Plugin,D4.8xL11.1mm",
+    "describe": "1.05A 1uH 250mΩ Consumer grade Molded unshielded RF inductor ±2% Plugin,D4.8xL11.1mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 14.1611
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 14.1611
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 14.1611
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 5.6511
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 5.4623
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 5.3695
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C20849769",
+    "componentModelEn": "1840R-10K",
+    "componentBrandEn": "API Delevan",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "Plugin,D4.8xL11.1mm",
+    "describe": "1.05A 1uH 250mΩ Consumer grade Molded unshielded RF inductor ±10% Plugin,D4.8xL11.1mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 5.0406
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 5.0406
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 5.0406
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 2.0124
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.944
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.9114
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C20925784",
+    "componentModelEn": "2150R-04G",
+    "componentBrandEn": "API Delevan",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "Plugin,D5.6xL14.2mm",
+    "describe": "1.48A 140mΩ 1uH Consumer grade Molded unshielded RF inductor ±2% Plugin,D5.6xL14.2mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 7.1783
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 7.1783
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 7.1783
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 2.8655
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 2.7694
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 2.7222
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C21094915",
+    "componentModelEn": "ER1025-20KS",
+    "componentBrandEn": "API Delevan",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "Plugin,D2.4xL6.4mm",
+    "describe": "1uH 1Ω 385mA Molded RF inductor Other ±10% Plugin,D2.4xL6.4mm Power Inductors",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 6.1656
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 6.1656
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 249,
+      "productPrice": 6.1656
+     },
+     {
+      "startNumber": 250,
+      "endNumber": 499,
+      "productPrice": 2.4601
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 2.3787
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 2.338
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C21267371",
+    "componentModelEn": "0819-24J",
+    "componentBrandEn": "API Delevan",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "Plugin,D2xL5.1mm",
+    "describe": "1uH 250mΩ 435mA Consumer grade Molded unshielded RF inductor ±5% Plugin,D2xL5.1mm Power Inductors",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.5874
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 1.5874
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 1.5874
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.6334
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.6122
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.6024
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C21975162",
+    "componentModelEn": "ER1025-20KR",
+    "componentBrandEn": "API Delevan",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "Plugin,D2.4xL6.4mm",
+    "describe": "1uH 1Ω 385mA Molded RF inductor Other ±10% Plugin,D2.4xL6.4mm Power Inductors",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 6.2421
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 6.2421
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 249,
+      "productPrice": 6.2421
+     },
+     {
+      "startNumber": 250,
+      "endNumber": 499,
+      "productPrice": 2.491
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 2.408
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 2.3673
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C22047819",
+    "componentModelEn": "2150R-04K",
+    "componentBrandEn": "API Delevan",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "Plugin,D5.6xL14.2mm",
+    "describe": "1.48A 140mΩ 1uH Consumer grade Molded unshielded RF inductor ±10% Plugin,D5.6xL14.2mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.0661
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 2.0661
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 2.0661
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.8255
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.7978
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.7832
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   }
+  ],
+  "1uH 1008 power inductor": [
+   {
+    "componentCode": "C354542",
+    "componentModelEn": "CKCS252010-1uH/N",
+    "componentBrandEn": "CENKER",
+    "componentLibraryType": "expand",
+    "stockCount": 1615,
+    "componentSpecificationEn": "1008",
+    "describe": "1.65A 1.85A 108mΩ 1uH Magnetic Shielded Inductor ±30% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0432
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0334
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0285
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0248
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0219
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_CENKER-CKCS252010-1uH-N_C354542.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2849428",
+    "componentModelEn": "PNLS252012-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 704,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH 2.45A 2.45A 637mΩ Magnetic Shielded Inductor ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0404
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0324
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0284
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0232
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0209
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0196
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS252012-1R0M-1UH_C2849428.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2997539",
+    "componentModelEn": "PNLS252010-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 1931,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH 2.05A 2.05A 66mΩ Magnetic Shielded Inductor ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0692
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0551
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0481
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0429
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0386
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0365
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2204211700_DMBJ-PNLS252010-1R0M-1UH_C2997539.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C17694430",
+    "componentModelEn": "MPL-SE2512-1R0",
+    "componentBrandEn": "Monolithic Power Systems",
+    "componentLibraryType": "expand",
+    "stockCount": 98,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH 3.4A 35mΩ 4.2A Magnetic Shielded Inductor ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2959
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 99,
+      "productPrice": 0.2959
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.2573
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.1801
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.1801
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": -1,
+      "productPrice": 0.1801
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2403111702_Monolithic-Power-Systems-MPL-SE2512-1R0_C17694430.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C66001",
+    "componentModelEn": "SWPA252012S1R0MT",
+    "componentBrandEn": "Sunlord",
+    "componentLibraryType": "expand",
+    "stockCount": 4211,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH Wire-wound inductor ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0642
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0557
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0515
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0466
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0442
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0429
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2310251550_Sunlord-SWPA252012S1R0MT_C66001.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C76827",
+    "componentModelEn": "NLV25T-1R0J-PF",
+    "componentBrandEn": "TDK",
+    "componentLibraryType": "expand",
+    "stockCount": 6,
+    "componentSpecificationEn": "1008",
+    "describe": "1.1Ω 1uH 245mA Industrial grade Magnetic Shielded Inductor ±5% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0469
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0375
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0329
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0294
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0266
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0251
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_TDK-NLV25T-1R0J-PF_C76827.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C88211",
+    "componentModelEn": "VLS252010HBX-1R0M-1",
+    "componentBrandEn": "TDK",
+    "componentLibraryType": "expand",
+    "stockCount": 5896,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH 3.57A 3A 54mΩ ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0556
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0438
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.038
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0334
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.03
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0282
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/1810241910_TDK-VLS252010HBX-1R0M-1_C88211.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C89451",
+    "componentModelEn": "VLS252010ET-1R0N",
+    "componentBrandEn": "TDK",
+    "componentLibraryType": "expand",
+    "stockCount": 4,
+    "componentSpecificationEn": "1008",
+    "describe": "1.75A 1.75A 1uH 84mΩ ±30% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1018
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0795
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0683
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1999,
+      "productPrice": 0.06
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0533
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": -1,
+      "productPrice": 0.0499
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_TDK-VLS252010ET-1R0N_C89451.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C92924",
+    "componentModelEn": "MAMK2520T1R0M",
+    "componentBrandEn": "Taiyo Yuden",
+    "componentLibraryType": "expand",
+    "stockCount": 3550,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH 2.7A 3.1A 59mΩ ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0909
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0725
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0634
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0565
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.051
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0482
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/1809191953_Taiyo-Yuden-MAMK2520T1R0M_C92924.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C96807",
+    "componentModelEn": "SWPA252010S1R0NT",
+    "componentBrandEn": "Sunlord",
+    "componentLibraryType": "expand",
+    "stockCount": 1976,
+    "componentSpecificationEn": "1008",
+    "describe": "1.65A 1.85A 108mΩ 1uH ±30% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0409
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0323
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0274
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0225
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0199
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0186
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2310251550_Sunlord-SWPA252010S1R0NT_C96807.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C96813",
+    "componentModelEn": "SWPA252012S1R0NT",
+    "componentBrandEn": "Sunlord",
+    "componentLibraryType": "expand",
+    "stockCount": 4468,
+    "componentSpecificationEn": "1008",
+    "describe": "1.93A 1uH 2.59A 90mΩ ±30% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0422
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0336
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0287
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0259
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0233
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.022
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2310251550_Sunlord-SWPA252012S1R0NT_C96813.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C97029",
+    "componentModelEn": "WPN252010H1R0MT",
+    "componentBrandEn": "Sunlord",
+    "componentLibraryType": "expand",
+    "stockCount": 823,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH 2.5A 3.5A 76mΩ ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0416
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0329
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0282
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0253
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0228
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0215
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2310251551_Sunlord-WPN252010H1R0MT_C97029.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C98337",
+    "componentModelEn": "MPL2520S1R0MHT",
+    "componentBrandEn": "Sunlord",
+    "componentLibraryType": "expand",
+    "stockCount": 2459,
+    "componentSpecificationEn": "1008",
+    "describe": "1.6A 100mΩ 1uH 60MHz Consumer grade Multilayer inductor ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0821
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.065
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0564
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0499
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0447
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0422
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Sunlord-MPL2520S1R0MHT_C98337.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C98345",
+    "componentModelEn": "MPH252010S1R0MT",
+    "componentBrandEn": "Sunlord",
+    "componentLibraryType": "expand",
+    "stockCount": 401,
+    "componentSpecificationEn": "1008",
+    "describe": "1.15A 1.6A 1uH 75mΩ Magnetic Shielded Inductor ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0644
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0515
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.045
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0354
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0315
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0297
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2310251550_Sunlord-MPH252010S1R0MT_C98345.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C98348",
+    "componentModelEn": "WPN252012H1R0MT",
+    "componentBrandEn": "Sunlord",
+    "componentLibraryType": "expand",
+    "stockCount": 32710,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH 3A 4.2A 54mΩ ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0434
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0351
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0305
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0266
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0243
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.023
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2310251551_Sunlord-WPN252012H1R0MT_C98348.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C133914",
+    "componentModelEn": "DFP252010TF-1R0M",
+    "componentBrandEn": "TAI-TECH",
+    "componentLibraryType": "expand",
+    "stockCount": 13,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0435
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0344
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0298
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0263
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0235
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0222
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2009171135_TAI-TECH-DFP252010TF-1R0M_C133914.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C133924",
+    "componentModelEn": "DFP252012TF-1R0M",
+    "componentBrandEn": "TAI-TECH",
+    "componentLibraryType": "expand",
+    "stockCount": 928,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH 3.4A 3.4A 57mΩ ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0461
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.037
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0326
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0256
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.023
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0215
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2009171304_TAI-TECH-DFP252012TF-1R0M_C133924.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C141885",
+    "componentModelEn": "SPH252012H1R0MT",
+    "componentBrandEn": "Sunlord",
+    "componentLibraryType": "expand",
+    "stockCount": 1219,
+    "componentSpecificationEn": "1008",
+    "describe": "1.7A 1.7A 1uH 44mΩ ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0453
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0367
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0324
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0272
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0246
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0233
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2310251550_Sunlord-SPH252012H1R0MT_C141885.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C155162",
+    "componentModelEn": "UHP252012NF-1R0M",
+    "componentBrandEn": "TAI-TECH",
+    "componentLibraryType": "expand",
+    "stockCount": 2,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH 2.3A 58.8mΩ ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0425
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0336
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.029
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0256
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.023
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0217
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2009171408_TAI-TECH-UHP252012NF-1R0M_C155162.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C167447",
+    "componentModelEn": "1239AS-H-1R0M=P2",
+    "componentBrandEn": "Murata Electronics",
+    "componentLibraryType": "expand",
+    "stockCount": 10382,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH 3A 3A 59mΩ ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1282
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1064
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0955
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0872
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0806
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0774
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410010331_Murata-Electronics-1239AS-H-1R0M-P2_C167447.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C167680",
+    "componentModelEn": "FNR252010S1R0NT",
+    "componentBrandEn": "cjiang (Changjiang Microelectronics Tech)",
+    "componentLibraryType": "expand",
+    "stockCount": 267,
+    "componentSpecificationEn": "1008",
+    "describe": "1.8A 108mΩ 1uH 2.2A Magnetic Shielded Inductor ±30% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0406
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0315
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0264
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0233
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0207
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0193
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_cjiang--Changjiang-Microelectronics-Tech-FNR252010S1R0NT_C167680.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C167690",
+    "componentModelEn": "FNR252012S1R0NT",
+    "componentBrandEn": "cjiang (Changjiang Microelectronics Tech)",
+    "componentLibraryType": "expand",
+    "stockCount": 127,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH 2.1A 2.9A 90mΩ Magnetic Shielded Inductor ±30% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0352
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0276
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0235
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0209
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0188
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0175
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_cjiang--Changjiang-Microelectronics-Tech-FNR252012S1R0NT_C167690.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C185898",
+    "componentModelEn": "MPH252012C1R0MT",
+    "componentBrandEn": "Sunlord",
+    "componentLibraryType": "expand",
+    "stockCount": 2834,
+    "componentSpecificationEn": "1008",
+    "describe": "106mΩ 1uH 2.1A 2.1A Magnetic Shielded Inductor ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1489
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1178
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1021
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0904
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0811
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0764
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2310251550_Sunlord-MPH252012C1R0MT_C185898.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C206399",
+    "componentModelEn": "SLW252012S1R0MST",
+    "componentBrandEn": "Sunltech Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 159,
+    "componentSpecificationEn": "1008",
+    "describe": "1.58A 1uH 3A 92mΩ Magnetic Shielded Inductor ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0469
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0385
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0342
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0311
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0285
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0272
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1806022339_Sunltech-Tech-SLW252012S1R0MST_C206399.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C207865",
+    "componentModelEn": "SLW252012P1R0MST",
+    "componentBrandEn": "Sunltech Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 785,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH 3A 4.3A 54mΩ Magnetic Shielded Inductor ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0294
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0237
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0204
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0161
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0144
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0135
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Sunltech-Tech-SLW252012P1R0MST_C207865.pdf",
+    "leastPatchNumber": 5
+   }
+  ],
+  "1uH 3012 inductor": [
+   {
+    "componentCode": "C135261",
+    "componentModelEn": "SMNR4020-1UH",
+    "componentBrandEn": "SXN(Shun Xiang Nuo Elec)",
+    "componentLibraryType": "expand",
+    "stockCount": 626,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 38mΩ 4.78A 5.1A Magnetic Shielded Inductor ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0596
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0471
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0409
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0362
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0324
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0307
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2108131530_SXN-Shun-Xiang-Nuo-Elec-SMNR4020-1UH_C135261.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C354542",
+    "componentModelEn": "CKCS252010-1uH/N",
+    "componentBrandEn": "CENKER",
+    "componentLibraryType": "expand",
+    "stockCount": 1615,
+    "componentSpecificationEn": "1008",
+    "describe": "1.65A 1.85A 108mΩ 1uH Magnetic Shielded Inductor ±30% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0432
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0334
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0285
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0248
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0219
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_CENKER-CKCS252010-1uH-N_C354542.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C354562",
+    "componentModelEn": "CKCS3015-1uH/N",
+    "componentBrandEn": "CENKER",
+    "componentLibraryType": "expand",
+    "stockCount": 803,
+    "componentSpecificationEn": "SMD,3x3mm",
+    "describe": "1uH 2.32A 2.32A 39mΩ Magnetic Shielded Inductor ±30% SMD,3x3mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0414
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.032
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0274
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0238
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0211
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0196
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_CENKER-CKCS3015-1uH-N_C354562.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C354578",
+    "componentModelEn": "CKCS4018-1uH/N",
+    "componentBrandEn": "CENKER",
+    "componentLibraryType": "expand",
+    "stockCount": 2766,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 25mΩ 2A 4.2A Magnetic Shielded Inductor ±30% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0504
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0399
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0346
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0307
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0274
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0259
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_CENKER-CKCS4018-1uH-N_C354578.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C354579",
+    "componentModelEn": "CKCS4020-1uH/M",
+    "componentBrandEn": "CENKER",
+    "componentLibraryType": "expand",
+    "stockCount": 2,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 2.15A 29mΩ 4.78A Magnetic Shielded Inductor ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0456
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.036
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0313
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0279
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.025
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0237
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_CENKER-CKCS4020-1uH-M_C354579.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C354601",
+    "componentModelEn": "CKCS5040-1uH/N",
+    "componentBrandEn": "CENKER",
+    "componentLibraryType": "expand",
+    "stockCount": 1431,
+    "componentSpecificationEn": "SMD,5x5mm",
+    "describe": "12mΩ 1uH 4.9A 7.35A Magnetic Shielded Inductor ±30% SMD,5x5mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0549
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0434
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1499,
+      "productPrice": 0.0377
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 4499,
+      "productPrice": 0.0333
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 10499,
+      "productPrice": 0.0298
+     },
+     {
+      "startNumber": 10500,
+      "endNumber": -1,
+      "productPrice": 0.0282
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2310231620_CENKER-CKCS5040-1uH-N_C354601.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C354618",
+    "componentModelEn": "CKCS6028-1uH/N",
+    "componentBrandEn": "CENKER",
+    "componentLibraryType": "expand",
+    "stockCount": 1925,
+    "componentSpecificationEn": "SMD,6x6mm",
+    "describe": "13mΩ 1uH 5.2A 5.75A Magnetic Shielded Inductor ±30% SMD,6x6mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0806
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0644
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0561
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1999,
+      "productPrice": 0.0499
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.045
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": -1,
+      "productPrice": 0.0425
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2311161803_CENKER-CKCS6028-1uH-N_C354618.pdf",
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C354627",
+    "componentModelEn": "CKCS6045-1uH/N",
+    "componentBrandEn": "CENKER",
+    "componentLibraryType": "expand",
+    "stockCount": 1388,
+    "componentSpecificationEn": "SMD,6x6mm",
+    "describe": "11mΩ 1uH 5.14A 9.85A Magnetic Shielded Inductor ±30% SMD,6x6mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0653
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0517
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1499,
+      "productPrice": 0.0448
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 4499,
+      "productPrice": 0.0398
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 10499,
+      "productPrice": 0.0357
+     },
+     {
+      "startNumber": 10500,
+      "endNumber": -1,
+      "productPrice": 0.0336
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_CENKER-CKCS6045-1uH-N_C354627.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2826616",
+    "componentModelEn": "CD32-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 2876,
+    "componentSpecificationEn": "SMD,3.5x3mm",
+    "describe": "1uH 3.34A 35mΩ Unshielded Inductor ±20% SMD,3.5x3mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0315
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.025
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0212
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0175
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0155
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0145
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-CD32-1R0M-1UH_C2826616.pdf",
+    "leastPatchNumber": 15
+   },
+   {
+    "componentCode": "C2826637",
+    "componentModelEn": "CD43-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 1961,
+    "componentSpecificationEn": "SMD,4.5x4mm",
+    "describe": "1uH 3.8A 33mΩ Unshielded Inductor ±20% SMD,4.5x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0398
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.031
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0261
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0232
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0206
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0193
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-CD43-1R0M-1UH_C2826637.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2826656",
+    "componentModelEn": "CD54-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 5,
+    "componentSpecificationEn": "SMD,5.8x5.2mm",
+    "describe": "1uH 20mΩ 5A Unshielded Inductor ±20% SMD,5.8x5.2mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0456
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0364
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1499,
+      "productPrice": 0.0318
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 4499,
+      "productPrice": 0.0258
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 10499,
+      "productPrice": 0.023
+     },
+     {
+      "startNumber": 10500,
+      "endNumber": -1,
+      "productPrice": 0.0215
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-CD54-1R0M-1UH_C2826656.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2826675",
+    "componentModelEn": "CD73-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 1376,
+    "componentSpecificationEn": "SMD,7.8x7mm",
+    "describe": "18mΩ 1uH 7A Unshielded Inductor ±20% SMD,7.8x7mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0362
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 999,
+      "productPrice": 0.0287
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 1999,
+      "productPrice": 0.022
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0196
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0175
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0162
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-CD73-1R0M-1UH_C2826675.pdf",
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C2826687",
+    "componentModelEn": "CD75-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 1284,
+    "componentSpecificationEn": "SMD,7.8x7mm",
+    "describe": "13mΩ 1uH 7.5A Unshielded Inductor ±20% SMD,7.8x7mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.06
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0482
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0425
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0344
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0308
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0292
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-CD75-1R0M-1UH_C2826687.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2849428",
+    "componentModelEn": "PNLS252012-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 704,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH 2.45A 2.45A 637mΩ Magnetic Shielded Inductor ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0404
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0324
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0284
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0232
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0209
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0196
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS252012-1R0M-1UH_C2849428.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2849444",
+    "componentModelEn": "PNLS3015-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 41,
+    "componentSpecificationEn": "1212",
+    "describe": "1uH 2.32A 2.32A 30mΩ Magnetic Shielded Inductor ±20% 1212 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0377
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0298
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0254
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0209
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0186
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0173
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS3015-1R0M-1UH_C2849444.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2849457",
+    "componentModelEn": "PNLS4012-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 4546,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 2.61A 2.61A 65mΩ Magnetic Shielded Inductor ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0611
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0492
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0434
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4499,
+      "productPrice": 0.0388
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 8999,
+      "productPrice": 0.0316
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0298
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS4012-1R0M-1UH_C2849457.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2849466",
+    "componentModelEn": "PNLS4030-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 149,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 22mΩ 5A 5A Magnetic Shielded Inductor ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0557
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0442
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0383
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0339
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0303
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0287
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS4030-1R0M-1UH_C2849466.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2849481",
+    "componentModelEn": "PNLS5020-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 3116,
+    "componentSpecificationEn": "SMD,5x5mm",
+    "describe": "1uH 20mΩ 4.33A 4.33A Magnetic Shielded Inductor ±20% SMD,5x5mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0681
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0548
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0482
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0391
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0351
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0331
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS5020-1R0M-1UH_C2849481.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2849495",
+    "componentModelEn": "PNLS5040-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 688,
+    "componentSpecificationEn": "SMD,5x5mm",
+    "describe": "18mΩ 1uH 7.35A 7.35A Magnetic Shielded Inductor ±20% SMD,5x5mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0911
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0732
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0642
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1999,
+      "productPrice": 0.0575
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0465
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": -1,
+      "productPrice": 0.0438
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS5040-1R0M-1UH_C2849495.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2849518",
+    "componentModelEn": "PNLS6028-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 78,
+    "componentSpecificationEn": "SMD,6x6mm",
+    "describe": "1uH 20mΩ 5.75A 5.75A Magnetic Shielded Inductor ±20% SMD,6x6mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0795
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0639
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0561
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0453
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0408
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0383
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS6028-1R0M-1UH_C2849518.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2849531",
+    "componentModelEn": "PNLS6045-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 261,
+    "componentSpecificationEn": "SMD,6x6mm",
+    "describe": "12.1A 12.2A 12mΩ 1uH Magnetic Shielded Inductor ±20% SMD,6x6mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0787
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0632
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1499,
+      "productPrice": 0.0554
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 4499,
+      "productPrice": 0.0448
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 10499,
+      "productPrice": 0.0403
+     },
+     {
+      "startNumber": 10500,
+      "endNumber": -1,
+      "productPrice": 0.0378
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS6045-1R0M-1UH_C2849531.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2849548",
+    "componentModelEn": "PNLS8040-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 513,
+    "componentSpecificationEn": "SMD,8x8mm",
+    "describe": "10.15A 10.15A 1uH 7mΩ Magnetic Shielded Inductor ±20% SMD,8x8mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0758
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.06
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 999,
+      "productPrice": 0.052
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 1999,
+      "productPrice": 0.046
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 4999,
+      "productPrice": 0.0411
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0388
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS8040-1R0M-1UH_C2849548.pdf",
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C2997539",
+    "componentModelEn": "PNLS252010-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 1931,
+    "componentSpecificationEn": "1008",
+    "describe": "1uH 2.05A 2.05A 66mΩ Magnetic Shielded Inductor ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0692
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0551
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0481
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0429
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0386
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0365
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2204211700_DMBJ-PNLS252010-1R0M-1UH_C2997539.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2997549",
+    "componentModelEn": "PNLS3010-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 1948,
+    "componentSpecificationEn": "1212",
+    "describe": "1.4A 1.4A 1uH 85mΩ Magnetic Shielded Inductor ±20% 1212 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0613
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0489
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0425
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0364
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0326
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0307
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2204211700_DMBJ-PNLS3010-1R0M-1UH_C2997549.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2997562",
+    "componentModelEn": "PNLS3012-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 1353,
+    "componentSpecificationEn": "1212",
+    "describe": "1.87A 1.87A 1uH 60mΩ Magnetic Shielded Inductor ±20% 1212 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0536
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0427
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0372
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0318
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0285
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0269
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2204211700_DMBJ-PNLS3012-1R0M-1UH_C2997562.pdf",
+    "leastPatchNumber": 5
+   }
+  ],
+  "1uH 4012 inductor": [
+   {
+    "componentCode": "C2849457",
+    "componentModelEn": "PNLS4012-1R0M 1UH",
+    "componentBrandEn": "DMBJ",
+    "componentLibraryType": "expand",
+    "stockCount": 4546,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 2.61A 2.61A 65mΩ Magnetic Shielded Inductor ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0611
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0492
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0434
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4499,
+      "productPrice": 0.0388
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 8999,
+      "productPrice": 0.0316
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0298
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_DMBJ-PNLS4012-1R0M-1UH_C2849457.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C96865",
+    "componentModelEn": "SWPA4012S1R0NT",
+    "componentBrandEn": "Sunlord",
+    "componentLibraryType": "expand",
+    "stockCount": 1141,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1.65A 1uH 2.61A 65mΩ ±30% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0753
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0596
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0517
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0458
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4499,
+      "productPrice": 0.0377
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": -1,
+      "productPrice": 0.0354
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2310251551_Sunlord-SWPA4012S1R0NT_C96865.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C98394",
+    "componentModelEn": "SPH4012H1R0MT",
+    "componentBrandEn": "Sunlord",
+    "componentLibraryType": "expand",
+    "stockCount": 1984,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH Magnetic Shielded Inductor ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1029
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0806
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0694
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0611
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4499,
+      "productPrice": 0.0544
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": -1,
+      "productPrice": 0.0512
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2310251550_Sunlord-SPH4012H1R0MT_C98394.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C142136",
+    "componentModelEn": "LVS404012-1R0M-N",
+    "componentBrandEn": "Chilisin Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 40,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1.53A 1uH 2.5A 62.4mΩ Magnetic Shielded Inductor ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0717
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0561
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0482
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0422
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0375
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0352
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1806010951_Chilisin-Elec-LVS404012-1R0M-N_C142136.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C167773",
+    "componentModelEn": "FNR4012S1R0MT",
+    "componentBrandEn": "cjiang (Changjiang Microelectronics Tech)",
+    "componentLibraryType": "expand",
+    "stockCount": 2883,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 2.5A 3.2A 65mΩ Magnetic Shielded Inductor ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0564
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.045
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0393
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4499,
+      "productPrice": 0.0351
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 8999,
+      "productPrice": 0.0295
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0277
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_cjiang--Changjiang-Microelectronics-Tech-FNR4012S1R0MT_C167773.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C207874",
+    "componentModelEn": "SLW4012P1R0MST",
+    "componentBrandEn": "Sunltech Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 42,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 3.3A 5.4A 65mΩ ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1155
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0946
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0842
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0764
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4499,
+      "productPrice": 0.0702
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": -1,
+      "productPrice": 0.0671
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809211913_Sunltech-Tech-SLW4012P1R0MST_C207874.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C242231",
+    "componentModelEn": "SLW4012S1R0NST",
+    "componentBrandEn": "Sunltech Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 1378,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1.65A 1uH 2.61A 50mΩ Magnetic Shielded Inductor ±30% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0702
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0578
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0517
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4499,
+      "productPrice": 0.0469
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 8999,
+      "productPrice": 0.0393
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0375
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Sunltech-Tech-SLW4012S1R0NST_C242231.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C257194",
+    "componentModelEn": "SQH4012S-1R0N-LF",
+    "componentBrandEn": "Coilmaster Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 1987,
+    "componentSpecificationEn": "SMD,4.2x4.2mm",
+    "describe": "1.5A 1uH 2.5A 72mΩ ±30% SMD,4.2x4.2mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2207
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1946
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1835
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.1695
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.1633
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.1596
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.1578
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.1565
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Coilmaster-Elec-SQH4012S-1R0N-LF_C257194.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C281252",
+    "componentModelEn": "MPIT4012-1R0M-LF",
+    "componentBrandEn": "microgate",
+    "componentLibraryType": "expand",
+    "stockCount": 237,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 2A 3A 50mΩ ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0834
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0665
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.058
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0517
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4499,
+      "productPrice": 0.0465
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": -1,
+      "productPrice": 0.044
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_microgate-MPIT4012-1R0M-LF_C281252.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C316330",
+    "componentModelEn": "WPN4012H1R0MT",
+    "componentBrandEn": "Sunlord",
+    "componentLibraryType": "expand",
+    "stockCount": 496,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 3.2A 5.7A 59mΩ ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1148
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0914
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0797
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0709
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4499,
+      "productPrice": 0.0598
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": -1,
+      "productPrice": 0.0562
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2310251551_Sunlord-WPN4012H1R0MT_C316330.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C357045",
+    "componentModelEn": "HPC4012TF-1R0M",
+    "componentBrandEn": "TAI-TECH",
+    "componentLibraryType": "expand",
+    "stockCount": 140,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "12mΩ 1uH 2.5A 3.3A ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0456
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0359
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.031
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4499,
+      "productPrice": 0.0272
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 8999,
+      "productPrice": 0.0243
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0228
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2009171309_TAI-TECH-HPC4012TF-1R0M_C357045.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C411511",
+    "componentModelEn": "CMLW4012S1R0NST",
+    "componentBrandEn": "Cybermax",
+    "componentLibraryType": "expand",
+    "stockCount": 1633,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1.65A 1uH 2.61A 50mΩ Consumer grade Magnetic Shielded Inductor ±30% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0749
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0603
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.053
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4499,
+      "productPrice": 0.0476
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 8999,
+      "productPrice": 0.0373
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0351
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Cybermax-CMLW4012S1R0NST_C411511.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C486502",
+    "componentModelEn": "MPIT4012-1R0N-LF",
+    "componentBrandEn": "microgate",
+    "componentLibraryType": "expand",
+    "stockCount": 31,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH ±30% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0722
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0567
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0489
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4499,
+      "productPrice": 0.0432
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 8999,
+      "productPrice": 0.0385
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0362
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_microgate-MPIT4012-1R0N-LF_C486502.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C497775",
+    "componentModelEn": "YNR4012-1R0M",
+    "componentBrandEn": "YJYCOIN",
+    "componentLibraryType": "expand",
+    "stockCount": 2580,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1.65A 1uH 2.61A 50mΩ Magnetic Shielded Inductor ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0619
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0489
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0425
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4499,
+      "productPrice": 0.0377
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 8999,
+      "productPrice": 0.0338
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0318
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_YJYCOIN-YNR4012-1R0M_C497775.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C501938",
+    "componentModelEn": "VLS4012ET-1R0N",
+    "componentBrandEn": "TDK",
+    "componentLibraryType": "expand",
+    "stockCount": 8,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 2.5A 2.5A 50mΩ ±30% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1264
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.099
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 999,
+      "productPrice": 0.0854
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 1999,
+      "productPrice": 0.0751
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 4999,
+      "productPrice": 0.0668
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0627
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2004061131_TDK-VLS4012ET-1R0N_C501938.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C602020",
+    "componentModelEn": "FHD4012S-1R0MT",
+    "componentBrandEn": "cjiang (Changjiang Microelectronics Tech)",
+    "componentLibraryType": "expand",
+    "stockCount": 2230,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 3.5A 4.6A 49mΩ ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0681
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0544
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0476
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4499,
+      "productPrice": 0.0425
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 8999,
+      "productPrice": 0.0355
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0336
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_cjiang--Changjiang-Microelectronics-Tech-FHD4012S-1R0MT_C602020.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C843275",
+    "componentModelEn": "FNR4012S1R0NT",
+    "componentBrandEn": "cjiang (Changjiang Microelectronics Tech)",
+    "componentLibraryType": "expand",
+    "stockCount": 3188,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 2.5A 3.2A 65mΩ Magnetic Shielded Inductor ±30% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0557
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0445
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0388
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4499,
+      "productPrice": 0.0346
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 8999,
+      "productPrice": 0.0289
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0272
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_cjiang--Changjiang-Microelectronics-Tech-FNR4012S1R0NT_C843275.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C917370",
+    "componentModelEn": "MAI4012A-1R0MT",
+    "componentBrandEn": "Ceaiya",
+    "componentLibraryType": "expand",
+    "stockCount": 3246,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 3.8A 3A 49mΩ ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0746
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.059
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0512
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4499,
+      "productPrice": 0.0453
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 8999,
+      "productPrice": 0.0408
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0383
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Ceaiya-MAI4012A-1R0MT_C917370.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C2827374",
+    "componentModelEn": "SNR4012BYD1R0N",
+    "componentBrandEn": "SOREDE",
+    "componentLibraryType": "expand",
+    "stockCount": 4455,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1.65A 1uH 2.64A 65mΩ ±30% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.064
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0565
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0528
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.05
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4499,
+      "productPrice": 0.0478
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": -1,
+      "productPrice": 0.0466
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2105242008_SOREDE-SNR4012BYD1R0N_C2827374.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C3223502",
+    "componentModelEn": "VLS4012HBX-1R0M-N",
+    "componentBrandEn": "TDK",
+    "componentLibraryType": "expand",
+    "stockCount": 424,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 5.27A 53mΩ 6.03A ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1998
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1563
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 999,
+      "productPrice": 0.1376
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 1999,
+      "productPrice": 0.1143
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 4999,
+      "productPrice": 0.1039
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0977
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404021301_TDK-VLS4012HBX-1R0M-N_C3223502.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C5159361",
+    "componentModelEn": "VLS4012HBX-1R0M",
+    "componentBrandEn": "TDK",
+    "componentLibraryType": "expand",
+    "stockCount": 4865,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 5.86A 53mΩ 7.55A ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1365
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1197
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 999,
+      "productPrice": 0.1126
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 1999,
+      "productPrice": 0.0987
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 4999,
+      "productPrice": 0.0946
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0922
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404151054_TDK-VLS4012HBX-1R0M_C5159361.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C5289322",
+    "componentModelEn": "XRNR4012-1.0uH/N",
+    "componentBrandEn": "XR",
+    "componentLibraryType": "expand",
+    "stockCount": 293,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1.65A 1uH 2.61A 50mΩ Magnetic Shielded Inductor ±30% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0746
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.059
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0512
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4499,
+      "productPrice": 0.0453
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 8999,
+      "productPrice": 0.0408
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0383
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2211290930_XR-XRNR4012-1-0uH-N_C5289322.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C6025997",
+    "componentModelEn": "WPN4012H1R0MTY01",
+    "componentBrandEn": "Sunlord",
+    "componentLibraryType": "expand",
+    "stockCount": 942,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 3.6A 4.5A 49mΩ ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0886
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0699
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0605
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0535
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4499,
+      "productPrice": 0.0478
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": -1,
+      "productPrice": 0.045
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2306011004_Sunlord-WPN4012H1R0MTY01_C6025997.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C7427093",
+    "componentModelEn": "ANR4012T1R0M",
+    "componentBrandEn": "APV",
+    "componentLibraryType": "expand",
+    "stockCount": 4335,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 2.5A 3.2A Consumer grade Magnetic Shielded Inductor ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0443
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0357
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0315
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4499,
+      "productPrice": 0.0284
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 8999,
+      "productPrice": 0.0258
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0245
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309201138_APV-ANR4012T1R0M_C7427093.pdf",
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C7497060",
+    "componentModelEn": "ANR4012T1R0N",
+    "componentBrandEn": "APV",
+    "componentLibraryType": "expand",
+    "stockCount": 105,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 2.5A 3.2A Consumer grade Magnetic Shielded Inductor ±30% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0562
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0443
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0385
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4499,
+      "productPrice": 0.0341
+     },
+     {
+      "startNumber": 4500,
+      "endNumber": 8999,
+      "productPrice": 0.0307
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0289
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309201138_APV-ANR4012T1R0N_C7497060.pdf",
+    "leastPatchNumber": 5
+   }
+  ],
+  "C5159361": [
+   {
+    "componentCode": "C5159361",
+    "componentModelEn": "VLS4012HBX-1R0M",
+    "componentBrandEn": "TDK",
+    "componentLibraryType": "expand",
+    "stockCount": 4865,
+    "componentSpecificationEn": "SMD,4x4mm",
+    "describe": "1uH 5.86A 53mΩ 7.55A ±20% SMD,4x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1365
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1197
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 999,
+      "productPrice": 0.1126
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 1999,
+      "productPrice": 0.0987
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 4999,
+      "productPrice": 0.0946
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0922
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404151054_TDK-VLS4012HBX-1R0M_C5159361.pdf",
+    "leastPatchNumber": 5
+   }
   ]
  }
 }

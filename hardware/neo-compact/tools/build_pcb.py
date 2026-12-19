@@ -1,0 +1,183 @@
+#!/usr/bin/env python3
+"""
+build_pcb.py — Crea el PCB de la placa compacta desde la netlist del esquemático y coloca las
+piezas (fase 3). Se ejecuta con el Python de KiCad (necesita pcbnew y sexpdata):
+
+  "C:/Program Files/KiCad/10.0/bin/python.exe" tools/build_pcb.py
+
+Reutiliza de NEO Lite (../neo-lite/tools/build_pcb.py) la lectura de la netlist, el contorno y las
+reglas. Aquí cambian el tamaño, las clases de neta, la colocación (PLACE), la cara inferior para
+los conectores de cable (J2, J3) y el dibujo del módulo OLED que va encima.
+
+Disposición «apilada»: el módulo OLED (27 × 27 mm) va arriba, soldado por su tira de pines con un
+separador de plástico; debajo de él, en la placa, solo piezas bajas (≤ 1,5 mm). El ESP32-S3 abajo
+a la izquierda con la antena fuera del borde inferior; a su derecha, USB-C y pulsadores.
+"""
+import json
+import os
+import sys
+
+import pcbnew
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "..", "neo-lite", "tools"))
+import build_pcb as lb  # noqa: E402
+
+KDIR = os.path.join(HERE, "..", "kicad")
+LOCAL = os.path.join(KDIR, "lib")
+PCB = os.path.join(KDIR, "NEO_Compact.kicad_pcb")
+lb.SCH = os.path.join(KDIR, "NEO_Compact.kicad_sch")
+
+# Contorno: 30 × 51 mm, esquinas de 1 mm
+lb.X0, lb.Y0, lb.W, lb.H, lb.RC = 100.0, 100.0, 30.0, 51.0, 1.0
+
+# Módulo OLED de Migue: 27 × 27 mm, centrado arriba. Pendiente de medir en el módulo (fase 3, § 5):
+OLED = {"x": 101.5, "y": 100.5, "size": 27.0,
+        "pin_row": 1.5,          # de su borde superior a la fila de pines (típico; sin medir)
+        "gap": 1.5}              # altura máxima de las piezas bajo el módulo (separador 2,5 mm − su cara trasera)
+PIN1_X = OLED["x"] + OLED["size"] / 2 - 1.5 * 2.54   # 4 pines de 2,54 mm centrados en el módulo
+PIN_Y = OLED["y"] + OLED["pin_row"]
+
+# ref -> (x, y, rotación). Cara superior salvo BACK.
+BACK = {"J2", "J3"}           # conectores THT de cable, soldados a mano por debajo
+PLACE = {
+    # --- ESP32-S3: girado 180°, la antena (6,3 mm) sobresale del borde inferior; el límite cuerpo/antena
+    # (y = +6,75 mm girado) coincide con el borde, como en NEO Lite
+    "U4": (110.0, 144.25, 180),
+    # franja derecha del módulo: 3V3 (pin 2) y EN (pin 3) abajo; D-/D+ (13/14) arriba
+    "C12": (121.0, 148.6, 90), "C13": (121.0, 145.6, 90), "R11": (121.0, 143.3, 90), "C17": (121.0, 141.1, 90),
+    "R12": (118.6, 129.4, 0), "R13": (116.0, 129.4, 0),
+    # --- columna derecha: USB-C hacia el borde derecho, pulsadores debajo
+    "J1": (126.65, 133.0, 90), "SW2": (126.1, 141.4, 0), "SW1": (126.1, 147.3, 0),
+    # franja entre la OLED y el módulo: puntos de prueba
+    "TP1": (103.0, 129.6, 0), "TP2": (106.0, 129.6, 0), "TP3": (109.0, 129.6, 0),
+    # --- bajo la OLED, a la derecha: entrada USB y cargador (flujo de abajo arriba)
+    "D1": (125.3, 124.6, 0), "R1": (121.2, 125.6, 0), "R2": (121.2, 124.4, 0),
+    "C1": (121.0, 122.4, 90),
+    "U1": (124.3, 117.8, 0), "C2": (128.6, 118.0, 90), "C6": (128.6, 113.6, 90), "C7": (121.0, 116.0, 90),
+    "R3": (121.0, 118.1, 90), "R4": (121.0, 120.2, 90), "R5": (119.0, 122.6, 90),
+    "L1": (125.5, 109.0, 0), "C3": (125.5, 113.0, 0), "C4": (121.0, 109.0, 90), "C5": (118.9, 112.0, 90),
+    "R6": (119.0, 115.0, 90), "D2": (119.0, 117.6, 90), "R19": (119.0, 120.4, 90),
+    # --- bajo la OLED, en el centro: batería (J3 por debajo), protección y medidor
+    "J3": (111.0, 107.3, 0),
+    "U2": (112.0, 112.6, 0), "Q1": (112.0, 116.8, 0), "R7": (115.4, 111.6, 90), "C8": (115.4, 113.8, 90),
+    "R8": (115.4, 116.6, 90),
+    "U7": (112.2, 120.8, 0), "C19": (115.2, 120.0, 90), "C16": (115.2, 122.2, 90), "R16": (109.4, 121.0, 90),
+    # 3V3: buck-boost junto a la franja que baja al pin 3V3
+    "U3": (114.0, 125.4, 90), "L2": (110.6, 125.6, 90), "C9": (117.6, 125.6, 90),
+    "C10": (107.4, 123.2, 0), "C11": (107.4, 125.0, 0), "R9": (112.0, 128.6, 0), "R10": (112.0, 129.9, 0),
+    # --- bajo la OLED, a la izquierda: amplificador (J2 por debajo), micrófono y pull-ups de I2C
+    "U5": (104.4, 120.0, 0), "C18": (101.9, 115.6, 90), "C14": (104.0, 116.6, 0),
+    "R14": (107.4, 117.6, 90), "R15": (107.4, 120.4, 90),
+    "J2": (102.8, 110.0, 0),
+    "U6": (104.0, 125.6, 0), "C15": (101.6, 123.6, 90),
+    "R17": (108.0, 104.6, 0), "R18": (108.0, 105.8, 0),
+    # --- módulo OLED: tira de 4 pines (GND, VCC, SCL, SDA de izquierda a derecha) y taladros M2 en sus
+    # esquinas superiores (a confirmar con los del módulo)
+    "J4": (PIN1_X, PIN_Y, 90),
+    "H1": (104.0, 103.0, 0), "H2": (126.0, 103.0, 0),
+}
+
+# Clases de neta (mm). Corrientes: carga 2,04 A (SW, SYS, BAT y la protección), picos de NEO al
+# hablar y el inductor del buck-boost. En pines de 0,5 mm de paso la pista se estrecha (fase 4).
+lb.NETCLASSES = {
+    "Default": {"track": 0.2, "clearance": 0.15, "via_d": 0.6, "via_drill": 0.3},
+    "Power": {"track": 0.8, "clearance": 0.2, "via_d": 0.8, "via_drill": 0.4,
+              "nets": ["VBUS", "/SYS", "/BAT", "/BATN", "/FET_D", "/CHG_SW", "/BB_L1", "/BB_L2"]},
+    "Rail3V3": {"track": 0.5, "clearance": 0.2, "via_d": 0.7, "via_drill": 0.35, "nets": ["+3V3"]},
+    "GND": {"track": 0.4, "clearance": 0.15, "via_d": 0.6, "via_drill": 0.3, "nets": ["GND"]},
+    "Speaker": {"track": 0.4, "clearance": 0.15, "via_d": 0.7, "via_drill": 0.35, "nets": ["/SPK_P", "/SPK_N"]},
+    "USB": {"track": 0.2, "clearance": 0.15, "via_d": 0.6, "via_drill": 0.3,
+            "nets": ["/USB_DP", "/USB_DN", "/ESP_DP", "/ESP_DN"]},
+}
+HAND = {"J2", "J3", "J4"}     # soldados a mano: fuera de la BOM y del archivo de posiciones de JLCPCB
+
+
+def oled_drawing(board):
+    """Contorno del módulo OLED en la capa de usuario, para colocar y para la caja."""
+    x, y, s = OLED["x"], OLED["y"], OLED["size"]
+    r = pcbnew.PCB_SHAPE(board, pcbnew.SHAPE_T_RECT)
+    r.SetStart(lb.pt(x, y))
+    r.SetEnd(lb.pt(x + s, y + s))
+    r.SetLayer(pcbnew.Dwgs_User)
+    r.SetWidth(lb.mm(0.15))
+    board.Add(r)
+    t = pcbnew.PCB_TEXT(board)
+    t.SetText(f"MODULO OLED {s:.0f}x{s:.0f} (encima): piezas <= {OLED['gap']} mm debajo")
+    t.SetPosition(lb.pt(x + s / 2, y + s - 1.5))
+    t.SetLayer(pcbnew.Dwgs_User)
+    t.SetTextSize(pcbnew.VECTOR2I(lb.mm(0.8), lb.mm(0.8)))
+    board.Add(t)
+
+
+def main():
+    comps, pinnets = lb.read_netlist()
+    missing, extra = set(comps) - set(PLACE), set(PLACE) - set(comps)
+    if missing or extra:
+        raise SystemExit(f"PLACE no coincide con la netlist: faltan {sorted(missing)}, sobran {sorted(extra)}")
+
+    board = pcbnew.CreateEmptyBoard()
+    lb.rules(board)
+    lb.outline(board)
+    oled_drawing(board)
+    netinfo = {}
+    for name in sorted(set(pinnets.values())):
+        netinfo[name] = pcbnew.NETINFO_ITEM(board, name)
+        board.Add(netinfo[name])
+
+    for ref in sorted(comps):
+        c = comps[ref]
+        lib, name = c["footprint"].split(":")
+        fp = pcbnew.FootprintLoad(os.path.join(LOCAL if lib == "NEO_Compact" else lb.FPDIR, f"{lib}.pretty"), name)
+        if fp is None:
+            raise SystemExit(f"{ref}: no se pudo cargar {c['footprint']}")
+        fp.SetFPID(pcbnew.LIB_ID(lib, name))
+        fp.SetReference(ref)
+        fp.SetValue(c["value"])
+        fp.SetPath(pcbnew.KIID_PATH(c["path"]))
+        for k in ("LCSC", "MPN"):
+            v = c["fields"].get(k) or c["props"].get(k)
+            if v:
+                fp.SetField(k, v)
+                fp.GetField(k).SetVisible(False)   # KiCad 10: GetField; KiCad 9: GetFieldByName
+        if ref.startswith(("TP", "H")) or ref in HAND:
+            fp.SetExcludedFromBOM(True)
+            fp.SetExcludedFromPosFiles(True)
+        if ref == "U4":   # vías térmicas de 0,2 mm a 0,3/0,6 mm, sin suplemento de JLCPCB (como NEO Lite)
+            for pad in fp.Pads():
+                if pad.GetAttribute() == pcbnew.PAD_ATTRIB_PTH and pad.GetDrillSize().x < lb.mm(0.3):
+                    pad.SetDrillSize(pcbnew.VECTOR2I(lb.mm(0.3), lb.mm(0.3)))
+                    pad.SetSize(pcbnew.VECTOR2I(lb.mm(0.6), lb.mm(0.6)))
+        x, y, rot = PLACE[ref]
+        fp.SetPosition(lb.pt(x, y))
+        fp.SetOrientationDegrees(rot)
+        board.Add(fp)
+        if ref in BACK:
+            fp.Flip(fp.GetPosition(), pcbnew.FLIP_DIRECTION_TOP_BOTTOM)
+        for pad in fp.Pads():
+            net = pinnets.get((ref, pad.GetNumber()))
+            if net is not None:
+                pad.SetNet(netinfo[net])
+
+    # el orden de la tira debe ser el del módulo visto de frente: GND, VCC, SCL, SDA de izquierda a derecha
+    j4 = sorted((p for p in board.FindFootprintByReference("J4").Pads()), key=lambda p: p.GetPosition().x)
+    order = [p.GetNetname() for p in j4]
+    if order != ["GND", "+3V3", "/I2C_SCL", "/I2C_SDA"]:
+        raise SystemExit(f"J4 en orden {order}: no coincide con el módulo OLED")
+
+    pcbnew.SaveBoard(PCB, board)
+    # SaveBoard reescribe el .kicad_pro: se reponen los ajustes de ERC de gen_schematic.py
+    pro_path = os.path.join(KDIR, "NEO_Compact.kicad_pro")
+    pro = json.load(open(pro_path))
+    pro.setdefault("erc", {}).setdefault("rule_severities", {}).update(
+        {"lib_symbol_issues": "ignore", "lib_symbol_mismatch": "ignore", "footprint_link_issues": "ignore"})
+    json.dump(pro, open(pro_path, "w"), indent=2)
+    with open(os.path.join(KDIR, "fp-lib-table"), "w") as fh:
+        fh.write('(fp_lib_table\n\t(version 7)\n\t(lib (name "NEO_Compact") (type "KiCad") '
+                 '(uri "${KIPRJMOD}/lib/NEO_Compact.pretty") (options "") '
+                 '(descr "Huellas generadas de la placa compacta"))\n)\n')
+    print(f"{PCB}: {len(comps)} huellas, {len(netinfo)} netas, contorno {lb.W:.0f} × {lb.H:.0f} mm")
+
+
+if __name__ == "__main__":
+    sys.exit(main())

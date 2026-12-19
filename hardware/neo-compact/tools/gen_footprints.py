@@ -23,8 +23,8 @@ FOOTPRINTS = [
      "TPS63802DLA, VSON-10 3 × 2 mm, pads de LCSC C2845237"),
     ("Maxim_TDFN-8-1EP_2x2mm_P0.5mm_EP1.2x0.8mm", "C2682616", 9, (2.0, 2.0),
      "MAX17048G+T10, TDFN-8 2 × 2 mm con pad expuesto, pads de LCSC C2682616"),
-    ("L_Sunltech_SLO0415", "C325988", 2, (4.4, 4.2),
-     "Inductor Sunltech SLO0415S1R0MTT 4,4 × 4,2 mm, pads de LCSC C325988"),
+    ("L_TDK_VLS4012HBX", "C5159361", 2, (4.0, 4.0),
+     "Inductor TDK VLS4012HBX 4,0 × 4,0 × 1,2 mm, pads de LCSC C5159361"),
 ]
 
 
