@@ -1,0 +1,4553 @@
+{
+ "fecha": "2026-12-19",
+ "consultas": {
+  "C165948": [
+   {
+    "componentCode": "C165948",
+    "componentModelEn": "TYPE-C-31-M-12",
+    "componentBrandEn": "Korean Hroparts Elec",
+    "componentLibraryType": "expand",
+    "stockCount": 239677,
+    "componentSpecificationEn": "SMD",
+    "describe": "-30℃~+80℃ 1 10,000 cycles 16P 20V 5A 7.35mm Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.186
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1469
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 999,
+      "productPrice": 0.1277
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 1999,
+      "productPrice": 0.1036
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 4999,
+      "productPrice": 0.0989
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0961
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2205251630_Korean-Hroparts-Elec-TYPE-C-31-M-12_C165948.pdf",
+    "leastPatchNumber": 2
+   }
+  ],
+  "C25905": [
+   {
+    "componentCode": "C25905",
+    "componentModelEn": "0402WGF5101TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "base",
+    "stockCount": 9097903,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 5.1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0004
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF5101TCE_C25905.pdf",
+    "leastPatchNumber": 20
+   }
+  ],
+  "C7519": [
+   {
+    "componentCode": "C7519",
+    "componentModelEn": "USBLC6-2SC6",
+    "componentBrandEn": "STMicroelectronics",
+    "componentLibraryType": "expand",
+    "stockCount": 43020,
+    "componentSpecificationEn": "SOT-23-6L",
+    "describe": "-40℃~+125℃ 150nA 17V 2 3.5pF 5.25V 5A 6V ESD IEC 61000-4-2 Unidirectional SOT-23-6L ESD and Surge Protection (TVS/ESD) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1614
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1269
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1101
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0951
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0909
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0885
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121836_STMicroelectronics-USBLC6-2SC6_C7519.pdf",
+    "leastPatchNumber": 5
+   }
+  ],
+  "C468236": [
+   {
+    "componentCode": "C468236",
+    "componentModelEn": "BQ25601RTWR",
+    "componentBrandEn": "Texas Instruments",
+    "componentLibraryType": "expand",
+    "stockCount": 10343,
+    "componentSpecificationEn": "QFN-24-EP(4x4)",
+    "describe": "-40℃~+85℃ 1 2.6V 3.9V~13.5V 3A 50uA Charging IC I2C Lithium Battery Support QFN-24-EP(4x4) Battery Management ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.0762
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.8743
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.7636
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.6383
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.5829
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.5585
+     }
+    ],
+    "dataManualUrl": "https://www.ti.com/cn/lit/gpn/bq25601",
+    "leastPatchNumber": 0
+   }
+  ],
+  "C325988": [
+   {
+    "componentCode": "C325988",
+    "componentModelEn": "SLO0415S1R0MTT",
+    "componentBrandEn": "Sunltech Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 5411,
+    "componentSpecificationEn": "SMD,4.3x4mm",
+    "describe": "1uH 39mΩ 4A 6A ±20% SMD,4.3x4mm Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.197
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1633
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.149
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1345
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1249
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1192
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Sunltech-Tech-SLO0415S1R0MTT_C325988.pdf",
+    "leastPatchNumber": 5
+   }
+  ],
+  "C52923": [
+   {
+    "componentCode": "C52923",
+    "componentModelEn": "CL05A105KA5NQNC",
+    "componentBrandEn": "Samsung Electro-Mechanics",
+    "componentLibraryType": "base",
+    "stockCount": 11803500,
+    "componentSpecificationEn": "0402",
+    "describe": "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0043
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0034
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.003
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0027
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0025
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0025
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05A105KA5NQNC_C52923.pdf",
+    "leastPatchNumber": 20
+   }
+  ],
+  "C15850": [
+   {
+    "componentCode": "C15850",
+    "componentModelEn": "CL21A106KAYNNNE",
+    "componentBrandEn": "Samsung Electro-Mechanics",
+    "componentLibraryType": "base",
+    "stockCount": 6822310,
+    "componentSpecificationEn": "0805",
+    "describe": "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.022
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0167
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0141
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0123
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0116
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0111
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A106KAYNNNE_C15850.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C9900163687",
+    "componentModelEn": "C15850",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "0805",
+    "describe": "0805 SMT ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "dataManualUrl": null,
+    "leastPatchNumber": 5
+   },
+   {
+    "componentCode": "C18096778",
+    "componentModelEn": "EC1585-000",
+    "componentBrandEn": "TE Connectivity",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "-",
+    "describe": "- Comprehensive Electronic ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": -1,
+      "productPrice": 0.0486
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 5
+   }
+  ],
+  "C272875": [
+   {
+    "componentCode": "C272875",
+    "componentModelEn": "CC0402KRX7R9BB473",
+    "componentBrandEn": "YAGEO",
+    "componentLibraryType": "expand",
+    "stockCount": 459428,
+    "componentSpecificationEn": "0402",
+    "describe": "47nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0032
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0024
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.002
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0018
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0016
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0016
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0402KRX7R9BB473_C272875.pdf",
+    "leastPatchNumber": 20
+   }
+  ],
+  "C23733": [
+   {
+    "componentCode": "C23733",
+    "componentModelEn": "CL05A475MP5NRNC",
+    "componentBrandEn": "Samsung Electro-Mechanics",
+    "componentLibraryType": "base",
+    "stockCount": 2506464,
+    "componentSpecificationEn": "0402",
+    "describe": "10V 4.7uF X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0063
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0049
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.0043
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0038
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 49999,
+      "productPrice": 0.0036
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": -1,
+      "productPrice": 0.0035
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05A475MP5NRNC_C23733.pdf",
+    "leastPatchNumber": 20
+   }
+  ],
+  "C25744": [
+   {
+    "componentCode": "C25744",
+    "componentModelEn": "0402WGF1002TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "base",
+    "stockCount": 35781932,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 10kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf",
+    "leastPatchNumber": 20
+   }
+  ],
+  "C2286": [
+   {
+    "componentCode": "C2286",
+    "componentModelEn": "KT-0603R",
+    "componentBrandEn": "Hubei KENTO Elec",
+    "componentLibraryType": "base",
+    "stockCount": 9524694,
+    "componentSpecificationEn": "0603",
+    "describe": "-40℃~+85℃ 1.6mm x 0.8mm square LED 1.8V~2.4V 120° 20mA 300mcd 40mW 615nm~630nm 645nm Discrete Diode Red Water Clear 0603 LED Indication - Discrete ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0076
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 3999,
+      "productPrice": 0.0058
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 7999,
+      "productPrice": 0.0046
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 47999,
+      "productPrice": 0.004
+     },
+     {
+      "startNumber": 48000,
+      "endNumber": 99999,
+      "productPrice": 0.0037
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0036
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C9900076661",
+    "componentModelEn": "SN9C2286",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "QFN52",
+    "describe": "QFN52 New Arrivals ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "dataManualUrl": null,
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C9900015580",
+    "componentModelEn": "SN9C2286A",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "QFN52",
+    "describe": "QFN52 SMT ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "dataManualUrl": null,
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C47283796",
+    "componentModelEn": "SN9C2286AJG",
+    "componentBrandEn": "SONIX",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "QFN-52_6x6mm",
+    "describe": "QFN-52_6x6mm SMT ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "dataManualUrl": null,
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C679844",
+    "componentModelEn": "LTC2286CUP#PBF",
+    "componentBrandEn": "Analog Devices",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "QFN-64-EP(9x9)",
+    "describe": "0.6LSB 0℃~+70℃ 10 2 2.7V~3.4V 25MHz QFN-64-EP(9x9) Analog to Digital Converters (ADC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 7.2711
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 6.2568
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 5.6365
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 5.1171
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 5.1171
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 5.1171
+     }
+    ],
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/2210190630_Analog-Devices-LTC2286CUP-PBF_C679844.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C679846",
+    "componentModelEn": "LTC2286IUP#PBF",
+    "componentBrandEn": "Analog Devices",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "QFN-64-EP(9x9)",
+    "describe": "-40℃~+85℃ 0.6LSB 10 2 2.7V~3.4V 25MHz QFN-64-EP(9x9) Analog to Digital Converters (ADC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 7.3215
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 6.2991
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 5.6755
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 5.1529
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 5.1529
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 5.1529
+     }
+    ],
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/2205191116_Analog-Devices-LTC2286IUP-PBF_C679846.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C679845",
+    "componentModelEn": "LTC2286CUP#TRPBF",
+    "componentBrandEn": "Analog Devices",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "QFN-64-EP(9x9)",
+    "describe": "0.1LSB 0℃~+70℃ 10 2 2.7V~3.4V 25MHz QFN-64-EP(9x9) Analog to Digital Converters (ADC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 11.1166
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 11.1166
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 11.1166
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 4.3031
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 4.1517
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 4.0768
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2205191116_Analog-Devices-LTC2286CUP-TRPBF_C679845.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C679847",
+    "componentModelEn": "LTC2286IUP#TRPBF",
+    "componentBrandEn": "Analog Devices",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "QFN-64-EP(9x9)",
+    "describe": "-40℃~+85℃ 0.1LSB 10 2 2.7V~3.4V 25MHz QFN-64-EP(9x9) Analog to Digital Converters (ADC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 7.3215
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 6.2991
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 5.6755
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 5.1529
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 5.1529
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 5.1529
+     }
+    ],
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/2210190630_Analog-Devices-LTC2286IUP-TRPBF_C679847.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C3232218",
+    "componentModelEn": "SAKXC2286M104F80LAA",
+    "componentBrandEn": "Infineon Technologies",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "LQFP-144-EP(20x20)",
+    "describe": "-40℃~+125℃ 10bit 118 16/32 Bit 3V~5.5V 50KB 80MHz 832KB Built-in FLASH Others LQFP-144-EP(20x20) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 10.7291
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 10.7291
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 10.7291
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 4.1533
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 4.0068
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 3.9351
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404021349_Infineon-Technologies-SAKXC2286M104F80LAA_C3232218.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C3232208",
+    "componentModelEn": "XC2286M72F66LABHXUMA1",
+    "componentBrandEn": "Infineon Technologies",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "LQFP-144-EP(20x20)",
+    "describe": "10bit 118 3V~5.5V 576KB 66MHz LQFP-144-EP(20x20) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.4357
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 2.4357
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 2.4357
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.9427
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.9101
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.8939
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404021349_Infineon-Technologies-XC2286M72F66LABHXUMA1_C3232208.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C3232199",
+    "componentModelEn": "XC2286M72F80LRABKXUMA1",
+    "componentBrandEn": "Infineon Technologies",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "LQFP-144-EP(20x20)",
+    "describe": "10bit 118 3V~5.5V 576KB 80MHz Others LQFP-144-EP(20x20) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.4357
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 2.4357
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 2.4357
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.9427
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.9101
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.8939
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C3232211",
+    "componentModelEn": "XC2286M104F66LABHXUMA1",
+    "componentBrandEn": "Infineon Technologies",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "LQFP-144-EP(20x20)",
+    "describe": "10bit 118 3V~5.5V 66MHz 832KB LQFP-144-EP(20x20) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 7.258
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 7.258
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 7.258
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 2.8085
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 2.7108
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 2.662
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404021349_Infineon-Technologies-XC2286M104F66LABHXUMA1_C3232211.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C3232213",
+    "componentModelEn": "SAH-XC2286M72F66LABHXUMA1",
+    "componentBrandEn": "Infineon Technologies",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "LQFP-144-EP(20x20)",
+    "describe": "-40℃~+110℃ 10bit 118 16/32 Bit 3V~5.5V 50KB 576KB 66MHz Built-in FLASH Others LQFP-144-EP(20x20) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 7.258
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 7.258
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 7.258
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 2.8085
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 2.7108
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 2.662
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404021349_Infineon-Technologies-SAH-XC2286M72F66LABHXUMA1_C3232213.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C3232217",
+    "componentModelEn": "SAHXC2286M104F66LAAHXUMA1",
+    "componentBrandEn": "Infineon Technologies",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "LQFP-144-EP(20x20)",
+    "describe": "-40℃~+110℃ 10bit 118 16/32 Bit 3V~5.5V 50KB 66MHz 832KB Built-in FLASH Others LQFP-144-EP(20x20) Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 7.258
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 7.258
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 7.258
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 2.8085
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 2.7108
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 2.662
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C7355666",
+    "componentModelEn": "SAH-XC2286M104F66LABHXUMA1",
+    "componentBrandEn": "Infineon Technologies",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "-",
+    "describe": "- Microcontrollers (MCU/MPU/SOC) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.8443
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 2.8443
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 2.8443
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 1.1348
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.0974
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.0795
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   }
+  ],
+  "C25879": [
+   {
+    "componentCode": "C25879",
+    "componentModelEn": "0402WGF2201TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "base",
+    "stockCount": 3082674,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 2.2kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF2201TCE_C25879.pdf",
+    "leastPatchNumber": 20
+   }
+  ],
+  "C351410": [
+   {
+    "componentCode": "C351410",
+    "componentModelEn": "DW01A",
+    "componentBrandEn": "PUOLOP",
+    "componentLibraryType": "expand",
+    "stockCount": 43309,
+    "componentSpecificationEn": "SOT-23-6L",
+    "describe": "-40℃~+85℃ 1 2.5V 300mV~10V 3uA 4.3V Protection IC Support SOT-23-6L Battery Management ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0517
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0399
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0334
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0261
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0227
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0209
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_PUOLOP-DW01A_C351410.pdf",
+    "leastPatchNumber": 5
+   }
+  ],
+  "C2830320": [
+   {
+    "componentCode": "C2830320",
+    "componentModelEn": "FS8205A",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentLibraryType": "expand",
+    "stockCount": 140254,
+    "componentSpecificationEn": "SOT-23-6",
+    "describe": "-55℃~+150℃ 1.2V 1.5W 2 N-Channel 20V 31.5mΩ@2.5V 466pF 5.7nC@4.5V 58pF 65pF 6A Common Drain N-Channel ±10V SOT-23-6 MOSFETs ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0497
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0378
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.032
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0305
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0269
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0253
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2108132230_TECH-PUBLIC-FS8205A_C2830320.pdf",
+    "leastPatchNumber": 5
+   }
+  ],
+  "C25076": [
+   {
+    "componentCode": "C25076",
+    "componentModelEn": "0402WGF1000TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "base",
+    "stockCount": 8609865,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 100Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0006
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF1000TCE_C25076.pdf",
+    "leastPatchNumber": 20
+   }
+  ],
+  "C1525": [
+   {
+    "componentCode": "C1525",
+    "componentModelEn": "CL05B104KO5NNNC",
+    "componentBrandEn": "Samsung Electro-Mechanics",
+    "componentLibraryType": "base",
+    "stockCount": 28724056,
+    "componentSpecificationEn": "0402",
+    "describe": "100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0029
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0022
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0019
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0017
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0016
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0016
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KO5NNNC_C1525.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C3186512",
+    "componentModelEn": "UC1525BJ",
+    "componentBrandEn": "Texas Instruments",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "DIP-16",
+    "describe": "-55℃~+125℃ 100Hz~400kHz 14mA 2 8V~35V Boost、Flyback、Forward、Push-Pull、Full-Bridge、Half-Bridge Cycle-by-cycle current limiting、Frequency synchronization External Yes DIP-16 AC-DC Controllers and Regulators ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 25.1002
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 24.2894
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 13,
+      "productPrice": 24.2894
+     },
+     {
+      "startNumber": 14,
+      "endNumber": 15,
+      "productPrice": 24.2894
+     },
+     {
+      "startNumber": 16,
+      "endNumber": 17,
+      "productPrice": 24.2894
+     },
+     {
+      "startNumber": 18,
+      "endNumber": -1,
+      "productPrice": 24.2894
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302212109_Texas-Instruments-UC1525BJ_C3186512.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C22427536",
+    "componentModelEn": "UC1525AJ",
+    "componentBrandEn": "Texas Instruments",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "DIP-16",
+    "describe": "-55℃~+125℃ 100Hz~400kHz 2 20mA 500mA 8V~35V External Push-Pull DIP-16 DC-DC Converters ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 2,
+      "productPrice": 33.7485
+     },
+     {
+      "startNumber": 3,
+      "endNumber": 4,
+      "productPrice": 33.7485
+     },
+     {
+      "startNumber": 5,
+      "endNumber": 24,
+      "productPrice": 33.7485
+     },
+     {
+      "startNumber": 25,
+      "endNumber": 26,
+      "productPrice": 32.3061
+     },
+     {
+      "startNumber": 27,
+      "endNumber": 28,
+      "productPrice": 32.3061
+     },
+     {
+      "startNumber": 29,
+      "endNumber": -1,
+      "productPrice": 32.3061
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C35849606",
+    "componentModelEn": "UC1525AL",
+    "componentBrandEn": "Texas Instruments",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "LCCC-20",
+    "describe": "LCCC-20 AC-DC Controllers and Regulators ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 2,
+      "productPrice": 34.3037
+     },
+     {
+      "startNumber": 3,
+      "endNumber": 4,
+      "productPrice": 34.3037
+     },
+     {
+      "startNumber": 5,
+      "endNumber": 44,
+      "productPrice": 34.3037
+     },
+     {
+      "startNumber": 45,
+      "endNumber": 46,
+      "productPrice": 32.7994
+     },
+     {
+      "startNumber": 47,
+      "endNumber": 48,
+      "productPrice": 32.7994
+     },
+     {
+      "startNumber": 49,
+      "endNumber": -1,
+      "productPrice": 32.7994
+     }
+    ],
+    "dataManualUrl": null,
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C22451596",
+    "componentModelEn": "UC1525AL883B",
+    "componentBrandEn": "Texas Instruments",
+    "componentLibraryType": "expand",
+    "stockCount": 5,
+    "componentSpecificationEn": "LCCC-20(8.9x8.9)",
+    "describe": "-55℃~+125℃ 1000mW 100Hz~400kHz 400mA 49% 5.1V 8V~35V PWM Modulation Push-Pull Under Voltage Protection、Adjustable soft-start、Under-voltage lockout LCCC-20(8.9x8.9) AC-DC Controllers and Regulators ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 2,
+      "productPrice": 55.7553
+     },
+     {
+      "startNumber": 3,
+      "endNumber": 4,
+      "productPrice": 55.7553
+     },
+     {
+      "startNumber": 5,
+      "endNumber": 29,
+      "productPrice": 55.7553
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 31,
+      "productPrice": 53.0592
+     },
+     {
+      "startNumber": 32,
+      "endNumber": 33,
+      "productPrice": 53.0592
+     },
+     {
+      "startNumber": 34,
+      "endNumber": -1,
+      "productPrice": 53.0592
+     }
+    ],
+    "dataManualUrl": null,
+    "leastPatchNumber": 2
+   },
+   {
+    "componentCode": "C2949389",
+    "componentModelEn": "CY7C1525V18-200BZC",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "LBGA-165",
+    "describe": "0℃~+70℃ 1.7V~1.9V 72Mbit 750mA Boundary scan (JTAG) function、Built-in delay-locked loop Parallel Port (Parallel) LBGA-165 SRAM",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 11.6685
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 11.6685
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 203,
+      "productPrice": 11.6685
+     },
+     {
+      "startNumber": 204,
+      "endNumber": 509,
+      "productPrice": 4.5163
+     },
+     {
+      "startNumber": 510,
+      "endNumber": 1019,
+      "productPrice": 4.3584
+     },
+     {
+      "startNumber": 1020,
+      "endNumber": -1,
+      "productPrice": 4.2786
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401241115_Infineon-Cypress-Semicon-CY7C1525V18-200BZC_C2949389.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C2949388",
+    "componentModelEn": "CY7C1525V18-200BZXC",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "LBGA-165",
+    "describe": "LBGA-165 SRAM ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 11.6685
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 11.6685
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 11.6685
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 4.5163
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 4.3584
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 4.2786
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C2949391",
+    "componentModelEn": "CY7C1525KV18-333BZC",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "LBGA-165",
+    "describe": "0℃~+70℃ 1.7V~1.9V 290mA 72Mbit 790mA Boundary scan (JTAG) function Parallel Port (Parallel) LBGA-165 SRAM ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 13.4057
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 13.4057
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 135,
+      "productPrice": 13.4057
+     },
+     {
+      "startNumber": 136,
+      "endNumber": 543,
+      "productPrice": 5.1887
+     },
+     {
+      "startNumber": 544,
+      "endNumber": 951,
+      "productPrice": 5.0064
+     },
+     {
+      "startNumber": 952,
+      "endNumber": -1,
+      "productPrice": 4.9152
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401241115_Infineon-Cypress-Semicon-CY7C1525KV18-333BZC_C2949391.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C2949392",
+    "componentModelEn": "CY7C1525KV18-300BZC",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "LBGA-165",
+    "describe": "0℃~+70℃ 1.7V~1.9V 72Mbit 730mA Boundary scan (JTAG) function Parallel Port (Parallel) LBGA-165 SRAM ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 15.081
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 15.081
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 15.081
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 679,
+      "productPrice": 5.8367
+     },
+     {
+      "startNumber": 680,
+      "endNumber": 1359,
+      "productPrice": 5.6316
+     },
+     {
+      "startNumber": 1360,
+      "endNumber": -1,
+      "productPrice": 5.5306
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C2949395",
+    "componentModelEn": "CY7C1525JV18-250BZC",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "LBGA-165",
+    "describe": "0℃~+70℃ 1.255A 1.7V~1.9V 365mA 72Mbit Auto power-down function、Boundary scan (JTAG) function、Built-in delay-locked loop Parallel Port (Parallel) LBGA-165 SRAM",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 13.7134
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 13.7134
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 209,
+      "productPrice": 13.7134
+     },
+     {
+      "startNumber": 210,
+      "endNumber": 524,
+      "productPrice": 5.3076
+     },
+     {
+      "startNumber": 525,
+      "endNumber": 1049,
+      "productPrice": 5.1204
+     },
+     {
+      "startNumber": 1050,
+      "endNumber": -1,
+      "productPrice": 5.0292
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401241115_Infineon-Cypress-Semicon-CY7C1525JV18-250BZC_C2949395.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C2949390",
+    "componentModelEn": "CY7C1525KV18-333BZXC",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "FBGA-165(13x15)",
+    "describe": "0℃~+70℃ 1.7V~1.9V 290mA 72Mbit 790mA Boundary scan (JTAG) function Parallel Port (Parallel) FBGA-165(13x15) SRAM ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 15.9862
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 15.9862
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 15.9862
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 6.1868
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1359,
+      "productPrice": 5.9702
+     },
+     {
+      "startNumber": 1360,
+      "endNumber": -1,
+      "productPrice": 5.8628
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401241115_Infineon-Cypress-Semicon-CY7C1525KV18-333BZXC_C2949390.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C2949393",
+    "componentModelEn": "CY7C1525KV18-250BZXC",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "LBGA-165",
+    "describe": "0℃~+70℃ 1.7V~1.9V 640mA 72Mbit Boundary scan (JTAG) function Parallel Port (Parallel) LBGA-165 SRAM ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 12.5688
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 12.5688
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 135,
+      "productPrice": 12.5688
+     },
+     {
+      "startNumber": 136,
+      "endNumber": 543,
+      "productPrice": 4.8648
+     },
+     {
+      "startNumber": 544,
+      "endNumber": 951,
+      "productPrice": 4.6938
+     },
+     {
+      "startNumber": 952,
+      "endNumber": -1,
+      "productPrice": 4.6091
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C2949394",
+    "componentModelEn": "CY7C1525JV18-250BZXC",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "LBGA-165",
+    "describe": "0℃~+70℃ 1.255A 1.7V~1.9V 365mA 72Mbit Auto power-down function、Boundary scan (JTAG) function、Built-in delay-locked loop Parallel Port (Parallel) LBGA-165 SRAM ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 10.9701
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 10.9701
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 209,
+      "productPrice": 10.9701
+     },
+     {
+      "startNumber": 210,
+      "endNumber": 524,
+      "productPrice": 4.2461
+     },
+     {
+      "startNumber": 525,
+      "endNumber": 1049,
+      "productPrice": 4.0963
+     },
+     {
+      "startNumber": 1050,
+      "endNumber": -1,
+      "productPrice": 4.023
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401241115_Infineon-Cypress-Semicon-CY7C1525JV18-250BZXC_C2949394.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C2950628",
+    "componentModelEn": "CY7C1525KV18-300BZXC",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "LBGA-165",
+    "describe": "0℃~+70℃ 1.7V~1.9V 280mA 72Mbit 730mA Boundary scan (JTAG) function Parallel Port (Parallel) LBGA-165 SRAM ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 14.0146
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 14.0146
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 135,
+      "productPrice": 14.0146
+     },
+     {
+      "startNumber": 136,
+      "endNumber": 543,
+      "productPrice": 5.4248
+     },
+     {
+      "startNumber": 544,
+      "endNumber": 951,
+      "productPrice": 5.2327
+     },
+     {
+      "startNumber": 952,
+      "endNumber": -1,
+      "productPrice": 5.1399
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401241123_Infineon-Cypress-Semicon-CY7C1525KV18-300BZXC_C2950628.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C2952839",
+    "componentModelEn": "CY7C1525KV18-250BZXIT",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "FBGA-165(13x15)",
+    "describe": "-40℃~+85℃ 1.7V~1.9V 270mA 640mA 72Mbit Boundary scan (JTAG) function Parallel Port (Parallel) FBGA-165(13x15) SRAM ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 12.5688
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 12.5688
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 12.5688
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 4.8648
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 4.6938
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 4.6091
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401241123_Infineon-Cypress-Semicon-CY7C1525KV18-250BZXIT_C2952839.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C2955032",
+    "componentModelEn": "CY7C1525JV18-250BZCES",
+    "componentBrandEn": "Infineon/Cypress Semicon",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "FBGA-165(15x17)",
+    "describe": "0℃~+70℃ 1.255A 1.7V~1.9V 365mA 72Mbit Boundary scan (JTAG) function、Built-in delay-locked loop Parallel Port (Parallel) FBGA-165(15x17) SRAM ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 5.4851
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 5.4851
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 5.4851
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 2.1231
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 2.0482
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 2.0124
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C20291151",
+    "componentModelEn": "DSC1525JL2A-24M00000T",
+    "componentBrandEn": "Microchip Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "-",
+    "describe": "- Programmable Oscillators ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.4568
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 2.4568
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 2.4568
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.9802
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.9476
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.9313
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2401240917_Microchip-Tech-DSC1525JL2A-24M00000T_C20291151.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C20291152",
+    "componentModelEn": "DSC1525JL2A-25M00000T",
+    "componentBrandEn": "Microchip Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "-",
+    "describe": "- Programmable Oscillators ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.4568
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 2.4568
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 2.4568
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.9802
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.9476
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.9313
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2401240917_Microchip-Tech-DSC1525JL2A-25M00000T_C20291152.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C20291153",
+    "componentModelEn": "DSC1525JL2A-27M00000T",
+    "componentBrandEn": "Microchip Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "-",
+    "describe": "- Programmable Oscillators ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.4568
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 2.4568
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 2.4568
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.9802
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.9476
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.9313
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2401240917_Microchip-Tech-DSC1525JL2A-27M00000T_C20291153.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C20291154",
+    "componentModelEn": "DSC1525JL2A-50M00000T",
+    "componentBrandEn": "Microchip Tech",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "-",
+    "describe": "- Programmable Oscillators ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.4568
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 2.4568
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 2.4568
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.9802
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.9476
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.9313
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2401240917_Microchip-Tech-DSC1525JL2A-50M00000T_C20291154.pdf",
+    "leastPatchNumber": 0
+   }
+  ],
+  "C11702": [
+   {
+    "componentCode": "C11702",
+    "componentModelEn": "0402WGF1001TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "base",
+    "stockCount": 21329346,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF1001TCE_C11702.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C7190590",
+    "componentModelEn": "FC1-17-02-T",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,P=1mm,Surface Mount，Right Angle",
+    "describe": "-55℃~+105℃ 0.3mm 17P 1mm Double-Sided Contacts, Top and Bottom Entry Phosphor bronze Surface Mount, Right Angle Tin SMD,P=1mm,卧贴 FFC, FPC (Flat Flexible) Connector Assemblies ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 5.8074
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 5.8074
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 202,
+      "productPrice": 5.8074
+     },
+     {
+      "startNumber": 203,
+      "endNumber": 492,
+      "productPrice": 2.3184
+     },
+     {
+      "startNumber": 493,
+      "endNumber": 985,
+      "productPrice": 2.2403
+     },
+     {
+      "startNumber": 986,
+      "endNumber": -1,
+      "productPrice": 2.2028
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C5886496",
+    "componentModelEn": "SFMC-117-02-H-D",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,P=1.27mm",
+    "describe": "-55℃~+125℃ 1.27mm 1.27mm 2 2.9A 34P 4.7mm Gold Surface Mount,Vertical SMD,P=1.27mm Female Headers ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 15.6492
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 15.6492
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 207,
+      "productPrice": 15.6492
+     },
+     {
+      "startNumber": 208,
+      "endNumber": 493,
+      "productPrice": 6.2454
+     },
+     {
+      "startNumber": 494,
+      "endNumber": 987,
+      "productPrice": 6.0353
+     },
+     {
+      "startNumber": 988,
+      "endNumber": -1,
+      "productPrice": 5.9328
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312031856_Samtec-SFMC-117-02-H-D_C5886496.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C5886498",
+    "componentModelEn": "SFMC-117-02-L-D",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,P=1.27mm",
+    "describe": "-55℃~+125℃ 1.27mm 1.27mm 2 2.9A 34P 4.7mm Surface Mount,Vertical Tin SMD,P=1.27mm Female Headers ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 9.8809
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 9.8809
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 207,
+      "productPrice": 9.8809
+     },
+     {
+      "startNumber": 208,
+      "endNumber": 493,
+      "productPrice": 3.9433
+     },
+     {
+      "startNumber": 494,
+      "endNumber": 987,
+      "productPrice": 3.8114
+     },
+     {
+      "startNumber": 988,
+      "endNumber": -1,
+      "productPrice": 3.7463
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312031856_Samtec-SFMC-117-02-L-D_C5886498.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C6294503",
+    "componentModelEn": "SFMC-117-02-F-D",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,P=1.27mm",
+    "describe": "-55℃~+125℃ 1.27mm 1.27mm 2 2.9A 34P 4.7mm Surface Mount,Vertical Tin SMD,P=1.27mm Female Headers ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 16.2874
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 16.2874
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 207,
+      "productPrice": 16.2874
+     },
+     {
+      "startNumber": 208,
+      "endNumber": 493,
+      "productPrice": 6.4993
+     },
+     {
+      "startNumber": 494,
+      "endNumber": 987,
+      "productPrice": 6.2828
+     },
+     {
+      "startNumber": 988,
+      "endNumber": -1,
+      "productPrice": 6.1754
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312100143_Samtec-SFMC-117-02-F-D_C6294503.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C7358033",
+    "componentModelEn": "SFMC-117-02-S-D",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,P=1.27mm",
+    "describe": "-55℃~+125℃ 1.27mm 1.27mm 2 2.9A 34P 4.7mm Surface Mount,Vertical Tin SMD,P=1.27mm Female Headers ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 12.3767
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 12.3767
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 207,
+      "productPrice": 12.3767
+     },
+     {
+      "startNumber": 208,
+      "endNumber": 493,
+      "productPrice": 4.9396
+     },
+     {
+      "startNumber": 494,
+      "endNumber": 987,
+      "productPrice": 4.7736
+     },
+     {
+      "startNumber": 988,
+      "endNumber": -1,
+      "productPrice": 4.6922
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312272300_Samtec-SFMC-117-02-S-D_C7358033.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C17315421",
+    "componentModelEn": "TFC-117-02-L-D-A",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD",
+    "describe": "-55℃~+125℃ 1.27mm 1.27mm 17 2 24.77mm 2x17P 34P 5.588mm 5.72mm Black LCP Phosphor bronze Surface Mount,Vertical Tin UL94V-0 SMD Wire To Board Connector ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 16.9842
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 16.9842
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 197,
+      "productPrice": 16.9842
+     },
+     {
+      "startNumber": 198,
+      "endNumber": 505,
+      "productPrice": 6.7777
+     },
+     {
+      "startNumber": 506,
+      "endNumber": 989,
+      "productPrice": 6.5514
+     },
+     {
+      "startNumber": 990,
+      "endNumber": -1,
+      "productPrice": 6.4391
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C17696518",
+    "componentModelEn": "TFC-117-02-F-D-A",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD",
+    "describe": "-55℃~+125℃ 1.27mm 1.27mm 17 2 24.77mm 2x17P 34P 5.588mm 5.72mm Black LCP Phosphor bronze Surface Mount,Vertical Tin UL94V-0 SMD Wire To Board Connector ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 13.7411
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 13.7411
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 197,
+      "productPrice": 13.7411
+     },
+     {
+      "startNumber": 198,
+      "endNumber": 505,
+      "productPrice": 5.4834
+     },
+     {
+      "startNumber": 506,
+      "endNumber": 989,
+      "productPrice": 5.2995
+     },
+     {
+      "startNumber": 990,
+      "endNumber": -1,
+      "productPrice": 5.2099
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C5700232",
+    "componentModelEn": "FC1-17-02-T-WT-TR",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,P=1mm,Surface Mount，Right Angle",
+    "describe": "-55℃~+105℃ 0.3mm 17P 1mm Double-Sided Contacts, Top and Bottom Entry Phosphor Bronze Surface Mount, Right Angle Tin SMD,P=1mm,Surface Mount，Right Angle FFC, FPC (Flat Flexible) Connector Assemblies ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 3.6958
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 3.6958
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 3.6958
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 1.4751
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1374,
+      "productPrice": 1.4262
+     },
+     {
+      "startNumber": 1375,
+      "endNumber": -1,
+      "productPrice": 1.4018
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C6216506",
+    "componentModelEn": "SFMC-117-02-L-D-P",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,P=1.27mm",
+    "describe": "-55℃~+125℃ 1.27mm 1.27mm 2 2.9A 34P 4.7mm Surface Mount,Vertical Tin SMD,P=1.27mm Female Headers ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 9.3306
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 9.3306
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 207,
+      "productPrice": 9.3306
+     },
+     {
+      "startNumber": 208,
+      "endNumber": 493,
+      "productPrice": 3.7235
+     },
+     {
+      "startNumber": 494,
+      "endNumber": 987,
+      "productPrice": 3.5997
+     },
+     {
+      "startNumber": 988,
+      "endNumber": -1,
+      "productPrice": 3.5379
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2312090211_Samtec-SFMC-117-02-L-D-P_C6216506.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C7075841",
+    "componentModelEn": "SFMC-117-02-S-D-P",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,P=1.27mm",
+    "describe": "-55℃~+125℃ 1.27mm 1.27mm 2 2.9A 34P 4.7mm Surface Mount,Vertical Tin SMD,P=1.27mm Female Headers ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 23.643
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 23.643
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 207,
+      "productPrice": 23.643
+     },
+     {
+      "startNumber": 208,
+      "endNumber": 493,
+      "productPrice": 9.4348
+     },
+     {
+      "startNumber": 494,
+      "endNumber": 987,
+      "productPrice": 9.1189
+     },
+     {
+      "startNumber": 988,
+      "endNumber": -1,
+      "productPrice": 8.9643
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312271444_Samtec-SFMC-117-02-S-D-P_C7075841.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C7310286",
+    "componentModelEn": "SFMC-117-02-S-D-K",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,P=1.27mm",
+    "describe": "-55℃~+125℃ 1.27mm 1.27mm 2 2.9A 34P 4.7mm Surface Mount,Vertical Tin SMD,P=1.27mm Female Headers ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 23.2995
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 23.2995
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 207,
+      "productPrice": 23.2995
+     },
+     {
+      "startNumber": 208,
+      "endNumber": 493,
+      "productPrice": 9.298
+     },
+     {
+      "startNumber": 494,
+      "endNumber": 987,
+      "productPrice": 8.9871
+     },
+     {
+      "startNumber": 988,
+      "endNumber": -1,
+      "productPrice": 8.834
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312272138_Samtec-SFMC-117-02-S-D-K_C7310286.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C7358030",
+    "componentModelEn": "SFMC-117-02-L-D-K",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,P=1.27mm",
+    "describe": "-55℃~+125℃ 1.27mm 1.27mm 2 2.9A 34P 4.7mm Surface Mount,Vertical Tin SMD,P=1.27mm Female Headers ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 18.692
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 18.692
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 207,
+      "productPrice": 18.692
+     },
+     {
+      "startNumber": 208,
+      "endNumber": 493,
+      "productPrice": 7.4583
+     },
+     {
+      "startNumber": 494,
+      "endNumber": 987,
+      "productPrice": 7.2092
+     },
+     {
+      "startNumber": 988,
+      "endNumber": -1,
+      "productPrice": 7.0871
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312272300_Samtec-SFMC-117-02-L-D-K_C7358030.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C7358040",
+    "componentModelEn": "SFMC-117-02-SM-D",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,P=1.27mm",
+    "describe": "-55℃~+125℃ 1.27mm 1.27mm 2 2.9A 34P 4.7mm Surface Mount,Vertical Tin SMD,P=1.27mm Female Headers ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 22.899
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 22.899
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 207,
+      "productPrice": 22.899
+     },
+     {
+      "startNumber": 208,
+      "endNumber": 493,
+      "productPrice": 9.1368
+     },
+     {
+      "startNumber": 494,
+      "endNumber": 987,
+      "productPrice": 8.8324
+     },
+     {
+      "startNumber": 988,
+      "endNumber": -1,
+      "productPrice": 8.681
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312272300_Samtec-SFMC-117-02-SM-D_C7358040.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C17433558",
+    "componentModelEn": "MOLC-117-02-S-Q-P",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD",
+    "describe": "-55℃~+125℃ 1.27mm 4 Phosphor Bronze Surface Mount,Vertical Tin SMD Wire To Board Connector ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 52.0384
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 52.0384
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 206,
+      "productPrice": 52.0384
+     },
+     {
+      "startNumber": 207,
+      "endNumber": 505,
+      "productPrice": 20.7646
+     },
+     {
+      "startNumber": 506,
+      "endNumber": 988,
+      "productPrice": 20.071
+     },
+     {
+      "startNumber": 989,
+      "endNumber": -1,
+      "productPrice": 19.7275
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C6216508",
+    "componentModelEn": "SFMC-117-02-L-D-TR",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,P=1.27mm",
+    "describe": "-55℃~+125℃ 1.27mm 1.27mm 2 2.9A 34P 4.7mm Surface Mount,Vertical Tin SMD,P=1.27mm Female Headers ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 12.1765
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 12.1765
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 12.1765
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 699,
+      "productPrice": 4.8582
+     },
+     {
+      "startNumber": 700,
+      "endNumber": 1399,
+      "productPrice": 4.6971
+     },
+     {
+      "startNumber": 1400,
+      "endNumber": -1,
+      "productPrice": 4.6157
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2312051031_Samtec-SFMC-117-02-L-D-TR_C6216508.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C6480439",
+    "componentModelEn": "SFMC-117-02-S-D-TR",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,P=1.27mm",
+    "describe": "-55℃~+125℃ 1.27mm 1.27mm 2 2.9A 34P 4.7mm Surface Mount,Vertical Tin SMD,P=1.27mm Female Headers ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 15.1917
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 15.1917
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 15.1917
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 699,
+      "productPrice": 6.0614
+     },
+     {
+      "startNumber": 700,
+      "endNumber": 1399,
+      "productPrice": 5.8595
+     },
+     {
+      "startNumber": 1400,
+      "endNumber": -1,
+      "productPrice": 5.7602
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2312051047_Samtec-SFMC-117-02-S-D-TR_C6480439.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C17291558",
+    "componentModelEn": "TFC-117-02-F-D-K-TR",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD",
+    "describe": "-55℃~+125℃ 1.27mm 1.27mm 17 2 24.77mm 2x17P 34P 5.588mm 5.72mm Black LCP Phosphor Bronze Surface Mount,Vertical Tin UL94V-0 SMD Wire To Board Connector ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 11.6359
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 11.6359
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 349,
+      "productPrice": 11.6359
+     },
+     {
+      "startNumber": 350,
+      "endNumber": 699,
+      "productPrice": 4.6433
+     },
+     {
+      "startNumber": 700,
+      "endNumber": 1049,
+      "productPrice": 4.4887
+     },
+     {
+      "startNumber": 1050,
+      "endNumber": -1,
+      "productPrice": 4.4121
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C20374341",
+    "componentModelEn": "MOLC-117-02-STL-Q",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,P=1.27mm",
+    "describe": "SMD,P=1.27mm Pin Headers ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 59.228
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 59.228
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 59.228
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 23.6333
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 22.8436
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 22.4529
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2401171340_Samtec-MOLC-117-02-STL-Q_C20374341.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C6216510",
+    "componentModelEn": "SFMC-117-02-S-D-P-TR",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,P=1.27mm",
+    "describe": "-55℃~+125℃ 1.27mm 1.27mm 2 2.9A 34P 4.7mm Surface Mount,Vertical Tin SMD,P=1.27mm Female Headers ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 17.5817
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 17.5817
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 17.5817
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 449,
+      "productPrice": 7.0154
+     },
+     {
+      "startNumber": 450,
+      "endNumber": 899,
+      "productPrice": 6.781
+     },
+     {
+      "startNumber": 900,
+      "endNumber": -1,
+      "productPrice": 6.6654
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2312090211_Samtec-SFMC-117-02-S-D-P-TR_C6216510.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C6673128",
+    "componentModelEn": "SFMC-117-02-L-D-P-TR",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,P=1.27mm",
+    "describe": "-55℃~+125℃ 1.27mm 1.27mm 2 2.9A 34P 4.7mm Surface Mount,Vertical Tin SMD,P=1.27mm Female Headers ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 14.1969
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 14.1969
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 14.1969
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 449,
+      "productPrice": 5.6641
+     },
+     {
+      "startNumber": 450,
+      "endNumber": 899,
+      "productPrice": 5.4753
+     },
+     {
+      "startNumber": 900,
+      "endNumber": -1,
+      "productPrice": 5.3825
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312220729_Samtec-SFMC-117-02-L-D-P-TR_C6673128.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C7358037",
+    "componentModelEn": "SFMC-117-02-S-D-K-TR",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,P=1.27mm",
+    "describe": "-55℃~+125℃ 1.27mm 1.27mm 2 2.9A 34P 4.7mm Surface Mount,Vertical Tin SMD,P=1.27mm Female Headers ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 17.935
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 17.935
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 17.935
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 699,
+      "productPrice": 7.1571
+     },
+     {
+      "startNumber": 700,
+      "endNumber": 1399,
+      "productPrice": 6.9178
+     },
+     {
+      "startNumber": 1400,
+      "endNumber": -1,
+      "productPrice": 6.7989
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312051133_Samtec-SFMC-117-02-S-D-K-TR_C7358037.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C17565089",
+    "componentModelEn": "TFC-117-02-F-D-A-K-TR",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD",
+    "describe": "-55℃~+125℃ 1.27mm 1.27mm 17 2 24.77mm 2x17P 34P 5.588mm 5.72mm Black LCP Phosphor bronze Surface Mount,Vertical Tin UL94V-0 SMD Wire To Board Connector ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 11.6359
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 11.6359
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 349,
+      "productPrice": 11.6359
+     },
+     {
+      "startNumber": 350,
+      "endNumber": 699,
+      "productPrice": 4.6433
+     },
+     {
+      "startNumber": 700,
+      "endNumber": 1049,
+      "productPrice": 4.4887
+     },
+     {
+      "startNumber": 1050,
+      "endNumber": -1,
+      "productPrice": 4.4121
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C17674278",
+    "componentModelEn": "SFMC-117-02-L-D-K-TR",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "SMD,P=1.27mm",
+    "describe": "-55℃~+125℃ 1.27mm 1.27mm 2 2.9A 34P 4.7mm Surface Mount,Vertical Tin SMD,P=1.27mm Female Headers ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 12.5949
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 12.5949
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 249,
+      "productPrice": 12.5949
+     },
+     {
+      "startNumber": 250,
+      "endNumber": 499,
+      "productPrice": 5.0259
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 4.8582
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 4.7752
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2311161551_Samtec-SFMC-117-02-L-D-K-TR_C17674278.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C20374346",
+    "componentModelEn": "MOLC-117-02-STL-Q-P",
+    "componentBrandEn": "Samtec",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "-",
+    "describe": "- Wire To Board Connector ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 60.0241
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 60.0241
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 60.0241
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 23.9507
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 23.1497
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 22.7557
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2401161110_Samtec-MOLC-117-02-STL-Q-P_C20374346.pdf",
+    "leastPatchNumber": 0
+   }
+  ],
+  "C2845237": [
+   {
+    "componentCode": "C2845237",
+    "componentModelEn": "TPS63802DLAR",
+    "componentBrandEn": "Texas Instruments",
+    "componentLibraryType": "expand",
+    "stockCount": 21999,
+    "componentSpecificationEn": "VSON-10(2x3)",
+    "describe": "-40℃~+125℃@(TJ) 1 1.3V~5.5V 1.4MHz、1.6MHz、2.1MHz 1.8V~5.2V 11uA 2A Adjustable Buck-Boost Buck-Boost Built-in Yes VSON-10(2x3) DC-DC Converters ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.9541
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.8059
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.7001
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.6138
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.5862
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.5699
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220830_Texas-Instruments-TPS63802DLAR_C2845237.pdf",
+    "leastPatchNumber": 0
+   }
+  ],
+  "C54431896": [
+   {
+    "componentCode": "C54431896",
+    "componentModelEn": "CYA252012-0.47UH",
+    "componentBrandEn": "SHOU HAN",
+    "componentLibraryType": "expand",
+    "stockCount": 2436,
+    "componentSpecificationEn": "1008",
+    "describe": "26mΩ 3.7A 470nH 5A ±20% 1008 Power Inductors ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0692
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0551
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0481
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0429
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0386
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0365
+     }
+    ],
+    "dataManualUrl": null,
+    "leastPatchNumber": 5
+   }
+  ],
+  "C59461": [
+   {
+    "componentCode": "C59461",
+    "componentModelEn": "CL10A226MQ8NRNC",
+    "componentBrandEn": "Samsung Electro-Mechanics",
+    "componentLibraryType": "base",
+    "stockCount": 3379984,
+    "componentSpecificationEn": "0603",
+    "describe": "22uF 6.3V X5R ±20% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0219
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0147
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 3999,
+      "productPrice": 0.0115
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 7999,
+      "productPrice": 0.0091
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 19999,
+      "productPrice": 0.0082
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0076
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A226MQ8NRNC_C59461.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C2872700",
+    "componentModelEn": "TLC59461PWP",
+    "componentBrandEn": "Texas Instruments",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "TSSOP-28-EP",
+    "describe": "TSSOP-28-EP LED Drivers ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 3.7202
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 3.7202
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 3.7202
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 1.4409
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.3904
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.3644
+     }
+    ],
+    "dataManualUrl": "https://www.ti.com/cn/lit/gpn/tlc59461",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C2679111",
+    "componentModelEn": "TLC59461PWPR",
+    "componentBrandEn": "Texas Instruments",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "HTSSOP-28-EP",
+    "describe": "-40℃~+85℃ 1% 16 30MHz~33MHz 3V~5.5V 40mA Built-in PWM HTSSOP-28-EP LED Drivers ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 3.8814
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 3.3278
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 2.999
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 2.6652
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 2.6652
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 2.6652
+     }
+    ],
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/2303011130_Texas-Instruments-TLC59461PWPR_C2679111.pdf",
+    "leastPatchNumber": 0
+   }
+  ],
+  "C2913202": [
+   {
+    "componentCode": "C2913202",
+    "componentModelEn": "ESP32-S3-WROOM-1-N16R8",
+    "componentBrandEn": "Espressif Systems",
+    "componentLibraryType": "expand",
+    "stockCount": 20404,
+    "componentSpecificationEn": "SMD,25.5x18mm",
+    "describe": "-103.5dBm -40℃~+65℃ 2.4GHz 20.5dBm 355mA 3V~3.6V 95mA ESP32-S3R8 On-board PCB Antenna UART、SPI、I2C、GPIO、I2S、USB SMD,25.5x18mm WiFi Modules ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 5.4199
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 4.7557
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 4.2363
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 649,
+      "productPrice": 3.7821
+     },
+     {
+      "startNumber": 650,
+      "endNumber": 1299,
+      "productPrice": 3.6193
+     },
+     {
+      "startNumber": 1300,
+      "endNumber": -1,
+      "productPrice": 3.5509
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411121101_Espressif-Systems-ESP32-S3-WROOM-1-N16R8_C2913202.pdf",
+    "leastPatchNumber": 0
+   }
+  ],
+  "C318884": [
+   {
+    "componentCode": "C318884",
+    "componentModelEn": "TS-1187A-B-A-B",
+    "componentBrandEn": "XKB Connection",
+    "componentLibraryType": "base",
+    "stockCount": 680211,
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "describe": "-30℃~+85℃ 1.5mm 1.6N 100,000 cycles 12V 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0196
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0149
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 3999,
+      "productPrice": 0.0128
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 7999,
+      "productPrice": 0.011
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 19999,
+      "productPrice": 0.0104
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.01
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_XKB-Connection-TS-1187A-B-A-B_C318884.pdf",
+    "leastPatchNumber": 5
+   }
+  ],
+  "C25092": [
+   {
+    "componentCode": "C25092",
+    "componentModelEn": "0402WGF220JTCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "base",
+    "stockCount": 7136165,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 22Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF220JTCE_C25092.pdf",
+    "leastPatchNumber": 20
+   }
+  ],
+  "C910544": [
+   {
+    "componentCode": "C910544",
+    "componentModelEn": "MAX98357AETE+T",
+    "componentBrandEn": "Analog Devices Inc./Maxim Integrated",
+    "componentLibraryType": "expand",
+    "stockCount": 19369,
+    "componentSpecificationEn": "TQFN-16-EP(3x3)",
+    "describe": "-40℃~+85℃ 2.4mA 2.5V~5.5V 3.2Wx1@4Ω 77dB 92% Automatic mute/no-noise switch、Enable/shutdown function、Filterless architecture Class D TQFN-16-EP(3x3) Audio Amplifiers ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.2406
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.0762
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.9215
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.8059
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.7587
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.7359
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2201242100_Analog-Devices-Inc--Maxim-Integrated-MAX98357AETE-T_C910544.pdf",
+    "leastPatchNumber": 0
+   }
+  ],
+  "C25790": [
+   {
+    "componentCode": "C25790",
+    "componentModelEn": "0402WGF4703TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "expand",
+    "stockCount": 795747,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 470kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": true,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0006
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF4703TCE_C25790.pdf",
+    "leastPatchNumber": 20
+   },
+   {
+    "componentCode": "C19429154",
+    "componentModelEn": "M87C257-90C1",
+    "componentBrandEn": "STMicroelectronics",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "PLCC-32(11.4x13.9)",
+    "describe": "PLCC-32(11.4x13.9) Non-Volatile Memory (ROM) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 12.8065
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 12.8065
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 191,
+      "productPrice": 12.8065
+     },
+     {
+      "startNumber": 192,
+      "endNumber": 511,
+      "productPrice": 5.1106
+     },
+     {
+      "startNumber": 512,
+      "endNumber": 991,
+      "productPrice": 4.9396
+     },
+     {
+      "startNumber": 992,
+      "endNumber": -1,
+      "productPrice": 4.855
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312201843_STMicroelectronics-M87C257-90C1_C19429154.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C19751348",
+    "componentModelEn": "M87C257-90C1TR",
+    "componentBrandEn": "STMicroelectronics",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "PLCC-32",
+    "describe": "PLCC-32 Non-Volatile Memory (ROM) ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 10.7893
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 10.7893
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 10.7893
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 749,
+      "productPrice": 4.3063
+     },
+     {
+      "startNumber": 750,
+      "endNumber": 1499,
+      "productPrice": 4.1614
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": -1,
+      "productPrice": 4.0914
+     }
+    ],
+    "dataManualUrl": "",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C9900126617",
+    "componentModelEn": "C2579-001 GPIO Ribbon Cable",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "Accessories",
+    "describe": "Accessories New Arrivals ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "dataManualUrl": null,
+    "leastPatchNumber": 2
+   }
+  ],
+  "C17168": [
+   {
+    "componentCode": "C17168",
+    "componentModelEn": "0402WGF0000TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "base",
+    "stockCount": 13939178,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 0Ω 50V 62.5mW Thick Film Resistor ±1% ±800ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0006
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf",
+    "leastPatchNumber": 20
+   }
+  ],
+  "C54582899": [
+   {
+    "componentCode": "C54582899",
+    "componentModelEn": "XY-S2B-PH-SM4-TB",
+    "componentBrandEn": "XYECONN",
+    "componentLibraryType": "expand",
+    "stockCount": 3033,
+    "componentSpecificationEn": "SMD,P=2mm,Surface Mount，Right Angle",
+    "describe": "SMD,P=2mm,卧贴 Wire To Board Connector ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0466
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0372
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0323
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0287
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0259
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0245
+     }
+    ],
+    "dataManualUrl": null,
+    "leastPatchNumber": 2
+   }
+  ],
+  "C5656610": [
+   {
+    "componentCode": "C5656610",
+    "componentModelEn": "ICS-43434",
+    "componentBrandEn": "TDK InvenSense",
+    "componentLibraryType": "expand",
+    "stockCount": 4893,
+    "componentSpecificationEn": "LGA-6(3.5x2.7)",
+    "describe": "-26dB -40℃~+85℃ 0.98mm 1.65V~3.63V 2.65mm 3.5mm 550uA 64dB I2S Omnidirectional Omnidirectional pickup LGA-6(3.5x2.7) MEMS Microphones ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 4.2282
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 3.6567
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 3.3669
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 2.9762
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 2.8362
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 2.7776
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312010321_TDK-InvenSense-ICS-43434_C5656610.pdf",
+    "leastPatchNumber": 0
+   }
+  ],
+  "C2682616": [
+   {
+    "componentCode": "C2682616",
+    "componentModelEn": "MAX17048G+T10",
+    "componentBrandEn": "Analog Devices Inc./Maxim Integrated",
+    "componentLibraryType": "expand",
+    "stockCount": 38548,
+    "componentSpecificationEn": "DFN-8-EP(2x2)",
+    "describe": "-40℃~+85℃ 1 2.5V~4.5V 3uA Automatic recharge、Programmable charging current、Overcharge protection、Over-discharge protection I2C Lithium Battery Monitoring IC Not supported Not supported DFN-8-EP(2x2) Battery Management ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.9016
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.6591
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.4881
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 1.3318
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.1478
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.1185
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121738_Analog-Devices-Inc--Maxim-Integrated-MAX17048G-T10_C2682616.pdf",
+    "leastPatchNumber": 0
+   }
+  ],
+  "C25900": [
+   {
+    "componentCode": "C25900",
+    "componentModelEn": "0402WGF4701TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentLibraryType": "base",
+    "stockCount": 15160533,
+    "componentSpecificationEn": "0402",
+    "describe": "-55℃~+155℃ 4.7kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0006
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF4701TCE_C25900.pdf",
+    "leastPatchNumber": 20
+   }
+  ],
+  "C5455585": [
+   {
+    "componentCode": "C5455585",
+    "componentModelEn": "ETA6003Q3Q",
+    "componentBrandEn": "etasolution",
+    "componentLibraryType": "expand",
+    "stockCount": 9577,
+    "componentSpecificationEn": "QFN3X3-16",
+    "describe": "-40℃~+85℃ 1 2A 4.2V 4.4V~5.5V 70uA Charging IC Lithium Battery Support Support QFN3X3-16 Battery Management ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.5341
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.4299
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.3843
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.3289
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.2605
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.2443
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304131730_etasolution-ETA6003Q3Q_C5455585.pdf",
+    "leastPatchNumber": 5
+   }
+  ],
+  "C54313": [
+   {
+    "componentCode": "C54313",
+    "componentModelEn": "BQ24074RGTR",
+    "componentBrandEn": "Texas Instruments",
+    "componentLibraryType": "expand",
+    "stockCount": 4273,
+    "componentSpecificationEn": "QFN-16-EP(3x3)",
+    "describe": "-40℃~+125℃ 1 1.5A 4.2V 4.35V~10.2V 6.5uA Charging IC Lithium Battery Not supported Support QFN-16-EP(3x3) Battery Management ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.1556
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.8789
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.7063
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 1.5272
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.3155
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.2797
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809192125_Texas-Instruments-BQ24074RGTR_C54313.pdf",
+    "leastPatchNumber": 0
+   }
+  ],
+  "C881838": [
+   {
+    "componentCode": "C881838",
+    "componentModelEn": "CW2015CHBD",
+    "componentBrandEn": "Cellwise",
+    "componentLibraryType": "expand",
+    "stockCount": 6603,
+    "componentSpecificationEn": "TDFN-8-EP(2x3)",
+    "describe": "-20℃~+70℃ 1 2.5V~4.5V 500nA I2C Lithium Battery Monitoring IC Not supported Support TDFN-8-EP(2x3) Battery Management ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.7685
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.6269
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.5569
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.4868
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.4445
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.4234
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.4185
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.4152
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2201242130_Cellwise-CW2015CHBD_C881838.pdf",
+    "leastPatchNumber": 0
+   }
+  ],
+  "C15483": [
+   {
+    "componentCode": "C15483",
+    "componentModelEn": "TPS63020DSJR",
+    "componentBrandEn": "Texas Instruments",
+    "componentLibraryType": "expand",
+    "stockCount": 20907,
+    "componentSpecificationEn": "VSON-14-EP(3x4)",
+    "describe": "-40℃~+85℃@(TA) 1 1.2V~5.5V 1.8V~5.5V 2.4MHz 3A 50uA Adjustable Buck-Boost Buck-Boost Built-in Yes VSON-14-EP(3x4) DC-DC Converters ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.9753
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.8173
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.705
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.6122
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.6024
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.5845
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809200040_Texas-Instruments-TPS63020DSJR_C15483.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C19501856",
+    "componentModelEn": "REC15-483.4S/H2",
+    "componentBrandEn": "Recom Power",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "-",
+    "describe": "- Isolated Power Modules ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 112.6518
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 112.6518
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 112.6518
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 44.9497
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 43.447
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 42.7046
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312210934_Recom-Power-REC15-483-4S-H2_C19501856.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C19597140",
+    "componentModelEn": "REC15-483.4S/H3",
+    "componentBrandEn": "Recom Power",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "-",
+    "describe": "Short Circuit Protection、Overload protection、Automatic fault recovery、Synchronous rectification control - Isolated Power Modules ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 122.2689
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 122.2689
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 122.2689
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 48.7871
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 47.1558
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 46.3515
+     }
+    ],
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2312271458_Recom-Power-REC15-483-4S-H3_C19597140.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C7337847",
+    "componentModelEn": "REC15-483.4S/H2/M",
+    "componentBrandEn": "Recom Power",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "DIP,50.8x25.4mm",
+    "describe": "1 3.4V 36V~75V 3A 85% DIP,50.8x25.4mm DC-DC Power Modules ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 145.0669
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 145.0669
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 145.0669
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 57.8832
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 55.949
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 54.9934
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404241259_Recom-Power-REC15-483-4S-H2-M_C7337847.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C19570002",
+    "componentModelEn": "REC15-483.4SZ/H2",
+    "componentBrandEn": "Recom Power",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "-",
+    "describe": "- Isolated Power Modules ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 121.9986
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 121.9986
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 121.9986
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 48.678
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 47.0516
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 46.2489
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312211920_Recom-Power-REC15-483-4SZ-H2_C19570002.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C5864677",
+    "componentModelEn": "REC15-483.4SZ/H2/M",
+    "componentBrandEn": "Recom Power",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "DIP-6",
+    "describe": "1 15W 18V~75V 2kV 3.4V 3A 86% Short Circuit Protection、Under Voltage Protection、Overvoltage protection、Overload protection、Synchronous rectification control DIP-6 Isolated Power Modules ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 159.5927
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 159.5927
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 159.5927
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 63.6792
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 61.5513
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 60.4995
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404170933_Recom-Power-REC15-483-4SZ-H2-M_C5864677.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C5721652",
+    "componentModelEn": "REC15-483.4S/H3/M/X2",
+    "componentBrandEn": "Recom Power",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "DIP,50.8x25.4mm",
+    "describe": "1 10W 18V~75V 3.4V 3A 3kV 85% Short Circuit Protection、Under Voltage Protection、Overload protection、Automatic fault recovery、Synchronous rectification control DIP,50.8x25.4mm Isolated Power Modules ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 159.4298
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 159.4298
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 159.4298
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 63.614
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 61.4878
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 60.4377
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404151758_Recom-Power-REC15-483-4S-H3-M-X2_C5721652.pdf",
+    "leastPatchNumber": 0
+   },
+   {
+    "componentCode": "C6758503",
+    "componentModelEn": "REC15-483.4S/H2/M/X2",
+    "componentBrandEn": "Recom Power",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "componentSpecificationEn": "-",
+    "describe": "-40°C ~ 100°C (With Derating) 1 10 W 18V 2 kV 2.00\" L x 1.00\" W x 0.40\" H (50.8mm x 25.4mm x 10.2mm) 3.4V 3A 5-DIP module 75V 85% ITE (commercial), medical Isolation module SCP Through hole - Power Module/Power Supply ROHS",
+    "preferredComponentFlag": false,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": -1,
+      "productPrice": 61.1719
+     }
+    ],
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404111057_Recom-Power-REC15-483-4S-H2-M-X2_C6758503.pdf",
+    "leastPatchNumber": 0
+   }
+  ]
+ }
+}

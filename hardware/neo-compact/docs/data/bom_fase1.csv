@@ -1,0 +1,31 @@
+Designador,Cant./placa,Valor,Huella,LCSC,Modelo,Fabricante,Tipo,Stock,Precio unit. (USD),Coste 5 placas (USD),Estado,Nota
+J1,1,USB-C 16P (solo USB 2.0),HRO TYPE-C-31-M-12,C165948,TYPE-C-31-M-12,Korean Hroparts Elec,extendida,239677,0.186,0.93,OK,"Carga, flasheo y consola por el USB nativo"
+"R1,R2",2,"5,1 kΩ 1 %",0402,C25905,0402WGF5101TCE,UNI-ROYAL(Uniroyal Elec),básica,9097903,0.0008,0.01,OK,CC1/CC2 a GND: sumidero
+D1,1,USBLC6-2SC6 (ST),SOT-23-6,C7519,USBLC6-2SC6,STMicroelectronics,extendida,43020,0.1614,0.81,OK,ESD en D+/D- y VBUS
+U1,1,"BQ25601 (TI), cargador conmutado 1S 3 A, I2C, NVDC",WQFN-24 4 × 4,C468236,BQ25601RTWR,Texas Instruments,extendida,10343,1.0762,5.38,OK,"Carga sola sin firmware (modo por defecto): ICHG 2,04 A, timer 10 h; SYS ≥ 3,5 V con USB"
+L1,1,1 µH 4 A (sat. 6 A),"4,3 × 4 mm",C325988,SLO0415S1R0MTT,Sunltech Tech,extendida,5411,0.197,0.99,OK,Inductor del cargador (ISAT > ICHG + rizado/2)
+"C1,C17,C19",3,1 µF X5R,0402,C52923,CL05A105KA5NQNC,Samsung Electro-Mechanics,básica,11803500,0.0043,0.07,OK,VBUS; EN: RC de arranque; CELL / VDD de U7
+"C2,C3,C4,C5,C9,C12,C18",7,10 µF 25 V X5R,0805,C15850,CL21A106KAYNNNE,Samsung Electro-Mechanics,básica,6822310,0.022,0.81,OK,"PMID, SYS ×2, BAT; Entrada de U3; 3V3 del módulo; VDD de U5"
+C6,1,47 nF X7R,0402,C272875,CC0402KRX7R9BB473,YAGEO,extendida,459428,0.0032,0.02,OK,BTST
+C7,1,"4,7 µF X5R",0402,C23733,CL05A475MP5NRNC,Samsung Electro-Mechanics,básica,2506464,0.0063,0.04,OK,REGN
+"R3,R4,R5,R9,R10,R11,R16",7,10 kΩ 1 %,0402,C25744,0402WGF1002TCE,UNI-ROYAL(Uniroyal Elec),básica,35781932,0.0009,0.03,OK,"TS sin termistor: 10 k REGN-TS y 10 k TS-GND (datasheet); PSEL a GND: límite de entrada 2,4 A (alto = 500 mA); Fija 3,3 V; EN: RC de arranque; Pull-up de ALRT"
+D2,1,LED rojo,0603,C2286,KT-0603R,Hubei KENTO Elec,básica,9524694,0.0076,0.05,OK,STAT: cargando
+R6,1,"2,2 kΩ 1 %",0402,C25879,0402WGF2201TCE,UNI-ROYAL(Uniroyal Elec),básica,3082674,0.001,0.01,OK,Serie del LED de STAT
+U2,1,"DW01A, protección de celda Li-ion",SOT-23-6,C351410,DW01A,PUOLOP,extendida,43309,0.0517,0.26,OK,"Sobrecarga, sobredescarga, sobrecorriente"
+Q1,1,"FS8205A, doble N-MOSFET 20 V",SOT-23-6 / TSSOP-8,C2830320,FS8205A,TECH PUBLIC,extendida,140254,0.0497,0.25,OK,Interruptores de carga y descarga
+R7,1,100 Ω 1 %,0402,C25076,0402WGF1000TCE,UNI-ROYAL(Uniroyal Elec),básica,8609865,0.0011,0.01,OK,VCC del DW01A (con C8)
+"C8,C13,C14,C15,C16",5,100 nF X7R,0402,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,básica,28724056,0.0029,0.08,OK,"VCC del DW01A; Desacoplo de U4, U5, U6, U7"
+R8,1,1 kΩ 1 %,0402,C11702,0402WGF1001TCE,UNI-ROYAL(Uniroyal Elec),básica,21329346,0.001,0.01,OK,CS del DW01A
+U3,1,"TPS63802 (TI), buck-boost 2 A",VSON-10 2 × 3,C2845237,TPS63802DLAR,Texas Instruments,extendida,21999,0.9541,4.77,OK,"3,3 V estables de 4,2 a 3,0 V; 2 A con VIN ≥ 2,3 V; IQ 11 µA"
+L2,1,"0,47 µH 3,7 A",1008,C54431896,CYA252012-0.47UH,SHOU HAN,extendida,2436,0.0692,0.35,OK,Inductor del buck-boost
+"C10,C11",2,"22 µF 6,3 V X5R",0603,C59461,CL10A226MQ8NRNC,Samsung Electro-Mechanics,básica,3379984,0.0219,0.26,OK,Salida de U3
+U4,1,ESP32-S3-WROOM-1-N16R8,"Módulo 25,5 × 18 mm",C2913202,ESP32-S3-WROOM-1-N16R8,Espressif Systems,extendida,20404,5.4199,27.1,OK,"Flash 16 MB, PSRAM 8 MB, antena fuera del borde"
+"SW1,SW2",2,"Pulsador 5,1 × 5,1 mm",SMD 4P,C318884,TS-1187A-B-A-B,XKB Connection,básica,680211,0.0196,0.24,OK,RESET y BOOT
+"R12,R13",2,22 Ω 1 %,0402,C25092,0402WGF220JTCE,UNI-ROYAL(Uniroyal Elec),básica,7136165,0.001,0.01,OK,Serie en D+/D-
+U5,1,MAX98357AETE+T,TQFN-16 3 × 3,C910544,MAX98357AETE+T,Analog Devices Inc./Maxim Integrated,extendida,19369,1.2406,6.2,OK,"I2S + clase D; VDD 2,5–5,5 V: va a SYS, sin elevador a 5 V"
+R14,1,470 kΩ 1 %,0402,C25790,0402WGF4703TCE,UNI-ROYAL(Uniroyal Elec),preferida,795747,0.0012,0.01,OK,SD_MODE
+R15,1,0 Ω,0402,C17168,0402WGF0000TCE,UNI-ROYAL(Uniroyal Elec),básica,13939178,0.001,0.01,OK,GAIN_SLOT
+J2,1,JST PH 2P SMD,S2B-PH-SM4-TB,C54582899,XY-S2B-PH-SM4-TB,XYECONN,extendida,3033,0.0466,0.23,OK,Altavoz 8 Ω
+U6,1,"ICS-43434 (TDK), micrófono MEMS I2S","LGA 3,5 × 2,65 mm",C5656610,ICS-43434,TDK InvenSense,extendida,4893,4.2282,21.14,OK,"Sucesor del INMP441, puerto inferior: agujero en el PCB frente a la abertura de la caja"
+U7,1,"MAX17048G+T10, fuel gauge ModelGauge",TDFN-8 2 × 2,C2682616,MAX17048G+T10,Analog Devices Inc./Maxim Integrated,extendida,38548,1.9016,9.51,OK,Porcentaje de carga por I2C (0x36)
+"R17,R18",2,"4,7 kΩ 1 %",0402,C25900,0402WGF4701TCE,UNI-ROYAL(Uniroyal Elec),básica,15160533,0.0012,0.01,OK,Pull-ups de SDA/SCL
