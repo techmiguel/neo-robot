@@ -21,7 +21,7 @@ kicad-verify (fase 6).
 | 3 | Colocación (lo más compacta posible) | Entregada: `docs/fase3-colocacion.md` (30 × 51 mm, OLED apilada, DRC de colocación limpio) |
 | 4 | Ruteo y DRC | Entregada: `docs/fase4-ruteo.md` (4 capas, DRC sin errores de cobre y sin conexiones pendientes; medidas de la OLED supuestas) |
 | 5 | Acabado: serigrafía, vistas 3D de todas las piezas y kicad-verify | Entregada: `docs/fase5-acabado.md` (puerta `dev`) |
-| 6 | Paquete de fabricación (Gerber, BOM, CPL), coste y puerta `fab` | Entregada: `docs/fase6-fabricacion.md` (puerta BLOQUEADA por 7 requisitos, 1 de ellos FAILED: el par USB) |
+| 6 | Paquete de fabricación (Gerber, BOM, CPL), coste y puerta `fab` | Entregada: `docs/fase6-fabricacion.md` (puerta BLOQUEADA por 6 requisitos NOT_VERIFIABLE, que deciden Migue; 0 FAILED) |
 | — | Firmware | Para el devkit con placa perforada y batería, no para esta placa |
 
 ## Herramientas

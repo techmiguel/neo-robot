@@ -9,7 +9,7 @@ puerta `fab` de kicad-verify.
 | Paquete | `production/NEO_Compact_gerber.zip`: 4 capas de cobre, máscaras, pasta, serigrafía, contorno y taladros PTH/NPTH. También `NEO_Compact_BOM_JLC.csv` (31 grupos, 53 piezas, igual que la fase 1) y `NEO_Compact_CPL_JLC.csv` (53 piezas, todas en la cara superior) |
 | Coste estimado (5 placas, PCBA económico) | **130,58 USD sin el PCB** (piezas y montaje de la fase 3: 134,58 menos los 4,00 del PCB de 2 capas), **más el PCB de 4 capas, sin cotizar**. JLCPCB no publica ese precio fuera de su cotizador |
 | Montaje económico con 4 capas | Sí: la página de capacidades de PCBA de JLCPCB admite 2, 4 y 6 capas en el montaje económico (consultada el 20-12-2026) |
-| Puerta `fab` | **BLOQUEADA por 7 requisitos**: 1 FAILED (par USB) y 6 NOT_VERIFIABLE que piden un dato o una revisión a mano (§ 2). 38 de 55 VERIFIED, 10 NOT_RUN (revisor independiente y firmas) |
+| Puerta `fab` | **BLOQUEADA por 6 requisitos**, todos NOT_VERIFIABLE: piden un dato o una revisión a mano (§ 2). 0 FAILED, 39 de 55 VERIFIED (entre ellos el par USB, ruteado a mano), 10 NOT_RUN (revisor independiente y firmas) y 1 excluido por la herramienta (BRD-LINK-001: sin conexiones entre placas) |
 | Archivos de fabricación frente al PCB | Gerber, taladros, BOM y CPL VERIFIED (FAB-GERBER, FAB-STALE, FAB-DRILL, FAB-BOM, FAB-CPL), con kicad-verify corregido (§ 3) |
 
 Comandos (desde `hardware/neo-compact/`):
@@ -42,7 +42,6 @@ hasta que alguien lo compruebe al pedir. El diseño usa 0,15 mm y vías de 0,3/0
 
 | Requisito | Estado | Qué es | Acción propuesta (decide Migue) |
 |---|---|---|---|
-| PCB-USB-001 | FAILED | D+ y D− difieren en 3,36 mm de longitud (límite por defecto 1,5 mm), y D+ lleva 3 vías frente a 2 de D−. Viene del ruteo automático | Rutear el par a mano, igualado y sin vías, o dispensarlo: a 12 Mbit/s (USB full speed), 3,4 mm son unos 20 ps sobre un bit de 83 ns |
 | PCB-FOOT-001 | NOT_VERIFIABLE | 6 huellas que no son de la biblioteca de KiCad, sin aprobar: L1, U3 y U7 (locales), el USB-C, los pulsadores y el módulo OLED | Comprobarlas contra su ficha y añadirlas a `approved_footprints.txt` |
 | PCB-WIDTH-001 | NOT_VERIFIABLE | +3V3 comprobada con 0,5 A. GND queda sin comprobar: tiene cuellos de 0,225 mm en los pines de U3 y U5, pero la corriente va por los planos | Revisar y dispensar los cuellos de GND |
 | PCB-SILK-001 | NOT_VERIFIABLE | 198 de 199 elementos comprobados. El pad 3 de U6 (micrófono) tiene una forma que la herramienta no lee | Mirarlo en el editor y dispensarlo |

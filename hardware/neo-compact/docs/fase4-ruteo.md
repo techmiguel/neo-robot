@@ -8,8 +8,8 @@ y hueco de 1,5 mm bajo el módulo), porque Migue aún no las ha medido.
 |---|---|
 | Capas | F.Cu y B.Cu de señal y GND, **In1.Cu plano de GND entero**, In2.Cu de señal |
 | DRC (`--schematic-parity`) | **0 conexiones sin rutear, 0 errores de separación, cortocircuitos o taladros, 0 diferencias con el esquemático.** Quedan avisos de serigrafía (`silk_over_copper` 58, `silk_overlap` 36, `silk_edge_clearance` 8; la fase 5 los deja en 4) y `lib_footprint_mismatch` en U4 (vías térmicas agrandadas a propósito, como en NEO Lite) |
-| Pistas | 578 tramos, 947 mm: 349 mm en F.Cu, 435 mm en In2.Cu y 162 mm en B.Cu (pasada de la fase 5) |
-| Vías | 195: 170 de 0,6/0,3 mm, 6 de 0,7/0,35 mm y 19 de 0,8/0,4 mm. 104 son de GND: 70 de cosido y 9 térmicas en el pad de U1 |
+| Pistas | 573 tramos, 982 mm: 377 mm en F.Cu, 374 mm en In2.Cu y 231 mm en B.Cu (pasada con el par USB a mano) |
+| Vías | 193: 169 de 0,6/0,3 mm, 6 de 0,7/0,35 mm y 18 de 0,8/0,4 mm. 106 son de GND: 70 de cosido y 9 térmicas en el pad de U1 |
 | Esquemático | Regenerado con el nuevo mapa de GPIO (§ 2): ERC 0/0 y `verify_schematic.py` OK |
 | Imágenes | `docs/img/fase4_render_top.png` y `docs/img/fase4_render_bottom.png` (ruteo de la fase 4; las del ruteo actual, en `fase5-acabado.md`) |
 
@@ -34,7 +34,11 @@ cada dos o tres pasadas dejó una señal sin rutear.
 ## 1. Método
 
 1. `build_pcb.py` coloca las piezas, pone 9 vías térmicas de 0,3/0,6 mm en el pad de U1 (3 × 3 con
-   paso de 0,9 mm) y rellena el plano de GND de In1.Cu.
+   paso de 0,9 mm) y rellena el plano de GND de In1.Cu. Antes coloca el par USB ruteado a mano
+   (`preroute_usb.py`, con el mecanismo de `preroute.py` de NEO Lite): pistas y vías bloqueadas, que
+   Freerouting recibe como fijas y rodea. D+ y D− llevan 2 vías cada uno, las mismas capas (F.Cu e
+   In2.Cu, junto al plano de GND) y la misma longitud, igualada con un meandro en D+ cuya profundidad
+   se calcula con las posiciones reales de los pads.
 2. `route_pcb.py --stage route` exporta el DSN con franjas de exclusión de 0,3 mm en el borde (en
    F.Cu, In2.Cu y B.Cu) y sin pistas ni vías en F.Cu bajo el cuerpo del módulo. Freerouting recibe
    In1.Cu como plano y lleva cada pad de GND a él con una vía. Después del SES:
@@ -106,9 +110,8 @@ Para las fases siguientes:
 
 1. **Coste.** Estimado en la fase 6: 130,58 USD sin el PCB, más el PCB de 4 capas sin cotizar.
 2. Serigrafía y vistas 3D con todas las piezas (fase 5).
-3. Revisión (fase 6): el tramo estrecho de BB_L1, los lazos del cargador y del buck-boost, y el par
-   USB. D+ pasa por 3 vías y D− por 2 (por In2.Cu), cuando NEO Lite lo llevaba sin vías. A 12 Mbit/s
-   no debería importar, pero se revisa.
+3. Revisión (fase 6): el tramo estrecho de BB_L1 y los lazos del cargador y del buck-boost. El par
+   USB, que en el primer ruteo automático difería en 3,36 mm y en una vía, ahora va a mano (§ 1).
 4. Siguen abiertas las de fases anteriores: huellas locales de U3 y U7 contra el dibujo del
    datasheet, el corte por sobrecorriente del DW01A con el FS8205A, el volumen del altavoz sin 5 V
    y el micrófono nuevo frente al modelo de wake word.
