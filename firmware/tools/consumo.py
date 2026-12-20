@@ -554,10 +554,11 @@ def trazar(global_m, ruta, donde="a la batería"):
     return False
 
 
-def resumen_sesion(m, offset_ma=0.0):
-    """Estadísticas de toda la sesión con NEO alimentado, sin estados (sesiones sin log de NEO)."""
+def resumen_sesion(m, offset_ma=0.0, desde_s=0.0):
+    """Estadísticas de toda la sesión con NEO alimentado, sin estados (sesiones sin log de NEO).
+    `desde_s` descarta el principio: una sesión de reposo que no empezó ya en reposo profundo."""
     m = dict(m, i=m["i"] - offset_ma, imax=m["imax"] - offset_ma)
-    vivo = m["i"] >= UMBRAL_APAGADO_MA
+    vivo = (m["i"] >= UMBRAL_APAGADO_MA) & (m["t"] - m["t"][0] >= desde_s)
     return estadisticas(m, vivo, duraciones(m["t"])) if vivo.any() else None
 
 
@@ -593,16 +594,17 @@ def analizar_sesiones(reposo, conversacion, interacciones, capacidad_mah=None):
 
 
 def cmd_sesiones(args):
-    def leer_todas(rutas):
+    def leer_todas(rutas, desde=()):
         out = []
-        for ruta in rutas or []:
-            r = resumen_sesion(leer(open(ruta, encoding="utf-8", errors="replace"))[0], args.offset_ma)
+        for k, ruta in enumerate(rutas or []):
+            d = desde[k] if k < len(desde) else 0.0
+            r = resumen_sesion(leer(open(ruta, encoding="utf-8", errors="replace"))[0], args.offset_ma, d)
             if r:
-                out.append(dict(r, log=Path(ruta).name))
+                out.append(dict(r, log=Path(ruta).name, desde_s=d))
             else:
                 print(f"Aviso: {ruta} no tiene muestras con NEO alimentado; se omite.")
         return out
-    reposo, conv = leer_todas(args.reposo), leer_todas(args.conversacion)
+    reposo, conv = leer_todas(args.reposo, args.reposo_desde_s or ()), leer_todas(args.conversacion)
     res = analizar_sesiones(reposo, conv, args.interacciones, args.capacidad_mah)
     res.update({"fecha": f"{datetime.now():%Y-%m-%d %H:%M}", "offset_ma": args.offset_ma,
                 "punto_de_medida": LADOS["bateria"][0], "capacidad_mah": args.capacidad_mah,
@@ -757,6 +759,9 @@ def main():
     d.add_argument("--salida", default=str(RAIZ.parent / "docs" / "metrics" / f"autonomia_{datetime.now():%Y%m%d}"))
     se = sub.add_parser("sesiones", help="consumo por sesiones enteras, sin el log de NEO")
     se.add_argument("--reposo", nargs="+", help="sesiones en las que NEO solo escucha")
+    se.add_argument("--reposo-desde-s", nargs="+", type=float,
+                    help="segundos descartados al principio de cada sesión de reposo, en el mismo orden "
+                         "(la que no empezó en reposo profundo)")
     se.add_argument("--conversacion", nargs="+", help="sesiones con N interacciones contadas a mano")
     se.add_argument("--interacciones", type=int, help="interacciones completas en las sesiones de conversación")
     se.add_argument("--offset-ma", type=float, default=0.0)

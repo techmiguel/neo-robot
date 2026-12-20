@@ -163,3 +163,16 @@ def test_sesiones_sin_log():
     assert abs(res["conversacion"]["extra_por_interaccion_j"] - 20) < 0.2
     assert res["autonomia_estimada"]["0_interacciones_h"]["horas"] == 10.0    # 1000 mAh / 100 mA
     assert res["autonomia_estimada"]["10_interacciones_h"]["horas"] < 10.0
+
+
+def test_sesion_desde_s_descarta_el_principio():
+    """120 s a 166 mA (aún con WiFi) y 60 s a 133 mA: desde 120 s solo cuenta el reposo profundo."""
+    lineas, t = [], 0.0
+    for dur, ma in ((120, 166), (60, 133)):
+        for _ in range(round(dur / 0.01)):
+            lineas.append(f"I,{round(t * 1e6)},10,{ma * 10},{ma * 10 + 20},3700")
+            t = round(t + 0.01, 6)
+    m = c.leer(lineas)[0]
+    assert c.resumen_sesion(m)["i_media_ma"] > 150
+    r = c.resumen_sesion(m, desde_s=120)
+    assert abs(r["i_media_ma"] - 133) < 0.5 and abs(r["tiempo_s"] - 60) < 0.1
