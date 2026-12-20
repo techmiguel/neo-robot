@@ -94,6 +94,18 @@ lb.NETCLASSES = {
 }
 WIDE = {"Power": 0.8, "Rail3V3": 0.6}   # anchura objetivo del ensanchado (route_pcb.py)
 HAND = {"J2", "J3", "J4"}     # soldados a mano: fuera de la BOM y del archivo de posiciones de JLCPCB
+# Modelos 3D de las piezas cuya huella no trae uno instalado (fase 5), solo para las vistas: ref ->
+# (archivo, giro en z). KIC = biblioteca de KiCad (cuerpo igual, otro fabricante); LOC = gen_models.py
+KIC, LOC = "${KICAD10_3DMODEL_DIR}", "${KIPRJMOD}/lib/NEO_Compact.3dshapes"
+MODELS = {
+    "U3": (f"{KIC}/Package_SON.3dshapes/WSON-10-1EP_2x3mm_P0.5mm_EP0.84x2.4mm.step", 0),
+    "U5": (f"{KIC}/Package_DFN_QFN.3dshapes/TQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm.step", 0),
+    "U7": (f"{KIC}/Package_DFN_QFN.3dshapes/DFN-8-1EP_2x2mm_P0.5mm_EP0.6x1.2mm.step", 90),
+    "L1": (f"{KIC}/Inductor_SMD.3dshapes/L_Sunlord_SWPA4012S.step", 0),
+    "J1": (f"{LOC}/USB_C_HRO_TYPE-C-31-M-12.wrl", 0),
+    "SW1": (f"{LOC}/SW_XKB_TS-1187A.wrl", 0),
+    "SW2": (f"{LOC}/SW_XKB_TS-1187A.wrl", 0),
+}
 
 
 def oled_drawing(board):
@@ -111,6 +123,25 @@ def oled_drawing(board):
     t.SetLayer(pcbnew.Dwgs_User)
     t.SetTextSize(pcbnew.VECTOR2I(lb.mm(0.8), lb.mm(0.8)))
     board.Add(t)
+
+
+def oled_model(board):
+    """Huella solo de placa (sin pads, fuera del esquemático, la BOM y las posiciones) con el modelo
+    3D del módulo OLED, centrada en él: así se ve en las vistas 3D."""
+    fp = pcbnew.FOOTPRINT(board)
+    fp.SetReference("OLED1")
+    fp.Reference().SetVisible(False)
+    fp.SetValue("OLED 0.96in 27x27")
+    fp.Value().SetVisible(False)
+    fp.SetBoardOnly(True)
+    fp.SetExcludedFromBOM(True)
+    fp.SetExcludedFromPosFiles(True)
+    m = pcbnew.FP_3DMODEL()
+    m.m_Filename = "${KIPRJMOD}/lib/NEO_Compact.3dshapes/OLED_0.96in_27x27mm.wrl"
+    fp.Models().push_back(m)
+    s = OLED["size"]
+    fp.SetPosition(lb.pt(OLED["x"] + s / 2, OLED["y"] + s / 2))
+    board.Add(fp)
 
 
 def inner_gnd(board):
@@ -196,6 +227,15 @@ def main():
         if ref.startswith(("TP", "H")) or ref in HAND:
             fp.SetExcludedFromBOM(True)
             fp.SetExcludedFromPosFiles(True)
+        if ref in MODELS:
+            m = pcbnew.FP_3DMODEL()
+            m.m_Filename, rz = MODELS[ref]
+            m.m_Rotation = pcbnew.VECTOR3D(0, 0, rz)
+            fp.Models().clear()
+            fp.Models().push_back(m)
+        # referencias fuera de la serigrafía (no caben entre pads en una placa tan densa): quedan en la
+        # capa de fabricación, que sí se ve en el editor
+        fp.Reference().SetLayer(pcbnew.F_Fab)       # Flip() la pasa a B.Fab en J2 y J3
         if ref == "U4":   # vías térmicas de 0,2 mm a 0,3/0,6 mm, sin suplemento de JLCPCB (como NEO Lite)
             for pad in fp.Pads():
                 if pad.GetAttribute() == pcbnew.PAD_ATTRIB_PTH and pad.GetDrillSize().x < lb.mm(0.3):
@@ -218,6 +258,7 @@ def main():
     if order != ["GND", "+3V3", "/I2C_SCL", "/I2C_SDA"]:
         raise SystemExit(f"J4 en orden {order}: no coincide con el módulo OLED")
 
+    oled_model(board)
     n_vias = thermal_vias(board)
     inner_gnd(board)
     pcbnew.SaveBoard(PCB, board)

@@ -271,6 +271,16 @@ def stage_widen():
         print(f"{name:10s} {tot:6.1f} mm, {100 * wide / tot if tot else 0:5.1f} % a {target[name]} mm")
 
 
+MOUNT_KEEP = 2.5     # radio libre de cobre añadido alrededor de H1/H2: arandela o cabeza de M2 (kicad-verify)
+
+
+def _off_mount(board, pos):
+    """True si una vía en pos queda fuera del círculo de apoyo de los tornillos."""
+    lim = lr.mm(MOUNT_KEEP + lr.VIA_D / 2)
+    return all((pos - fp.GetPosition()).EuclideanNorm() >= lim
+               for fp in board.GetFootprints() if fp.GetReference().startswith("H"))
+
+
 def stitch_fragments(board):
     """Como stitch_fragments de NEO Lite, con márgenes ajustados a las reglas en vez de 1 mm fijo: en
     esta placa los fragmentos junto al USB-C y al cargador miden 0,6–10 mm² y ahí no cabía la vía.
@@ -305,7 +315,7 @@ def stitch_fragments(board):
                     pts = [pcbnew.VECTOR2I(x + lr.mm(dx), y + lr.mm(dy)) for dx, dy in ring]
                     if all(o.PointInside(p) for p in pts) and \
                             any(oz.HitTestFilledArea(oz.GetLayer(), c) for oz in other) and \
-                            hole_ok(c, lr.mm(lr.VIA_DRILL), holes_of(board), hmin):
+                            _off_mount(board, c) and hole_ok(c, lr.mm(lr.VIA_DRILL), holes_of(board), hmin):
                         v = pcbnew.PCB_VIA(board)
                         v.SetPosition(c)
                         v.SetWidth(lr.mm(lr.VIA_D))
@@ -344,10 +354,11 @@ def stage_planes():
     # el cosido de NEO Lite solo mira F.Cu y B.Cu: se quitan las vías que pisan pistas de In2.Cu
     items = [t for t in board.GetTracks() if t.GetClass() == "PCB_TRACK"] + \
         [p for fp in board.GetFootprints() for p in fp.Pads()]
-    inner = [v for v in stitched if not _clear(v, items)]
+    # y las que caen bajo la arandela de los tornillos de montaje
+    inner = [v for v in stitched if not _clear(v, items) or not _off_mount(board, v.GetPosition())]
     for v in inner:
         board.Remove(v)
-    stitched = [v for v in stitched if _clear(v, items)]
+    stitched = [v for v in stitched if v not in inner]
     lr.fill(board)
     dropped = len(inner) + lr.unstitch_dangling(board, stitched)
     if dropped:
