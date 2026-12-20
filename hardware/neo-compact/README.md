@@ -5,17 +5,23 @@ placa, amplificador MAX98357A, cargador con power path, protección y medidor pa
 paralelo (que va fuera de la placa) y 3,3 V con buck-boost. A la placa solo se conectan el USB-C (carga, flasheo
 y consola), la batería por dos pines (BAT+ y BAT−) y el altavoz. Parte del diseño de [NEO Lite](../neo-lite/README.md), que se mantiene aparte.
 
+**Diseño demostrativo (decisión de Migue, 19-12-2026): por ahora no se fabrica.** La prueba se hace
+con el devkit (Freenove ESP32-S3) y una placa perforada con la batería, y el firmware se escribe para
+ese montaje. Por eso no hay archivos de fabricación para JLCPCB y el coste es una estimación. Cuando el
+PCB esté terminado se pasa por kicad-verify.
+
 ## Estado
 
 | Fase | Contenido | Estado |
 |---|---|---|
-| 1 | Selección de componentes, BOM y coste | Entregada: `docs/fase1-componentes.md` (134,58 USD por 5 placas tras la fase 3 con PCB de 2 capas, precios del 19-12-2026; el de 4 capas, pendiente de cotizar) |
+| 1 | Selección de componentes, BOM y coste | Entregada: `docs/fase1-componentes.md` (estimación de 134,58 USD por 5 placas con PCB de 2 capas, precios del 19-12-2026; con 4 capas sería algo más, sin cotizar porque no se fabrica) |
 | 2 | Esquemático y ERC | Entregada: `docs/fase2-esquematico.md` (ERC 0/0, verificación de netlist OK) |
 | 3 | Colocación (lo más compacta posible) | Entregada: `docs/fase3-colocacion.md` (30 × 51 mm, OLED apilada, DRC de colocación limpio) |
 | 4 | Ruteo y DRC | Entregada: `docs/fase4-ruteo.md` (4 capas, DRC sin errores de cobre y sin conexiones pendientes; medidas de la OLED supuestas) |
-| 5 | Fabricación (Gerber, BOM, CPL) | Pendiente |
-| 6 | Revisión y puerta `fab` de kicad-verify | Pendiente |
-| 7 | Firmware: entorno de la placa (medidor de batería y estado del cargador) | Pendiente |
+| 5 | Acabado: serigrafía y vistas 3D de todas las piezas | Pendiente |
+| 6 | Revisión y kicad-verify | Pendiente |
+| — | Fabricación (Gerber, BOM, CPL) | Fuera de alcance por ahora (diseño demostrativo) |
+| — | Firmware | Para el devkit con placa perforada y batería, no para esta placa |
 
 ## Herramientas
 

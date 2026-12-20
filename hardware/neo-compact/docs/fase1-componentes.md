@@ -68,8 +68,8 @@ Diferencias con el montaje de la protoboard (TP4056 → MT3608 a 5 V → regulad
 
 Cifras actualizadas en la fase 2: valores del divisor de 3,3 V y R19 (pull-up de INT); ver
 `fase2-esquematico.md`, § 4. La fase 3 lo baja a **134,58 USD** (L1 de 1,2 mm de alto y J2 soldado a mano);
-ver `fase3-colocacion.md`, § 2. La fase 4 pasa la placa a 4 capas: el PCB de 2 capas de esta
-tabla deja de valer, y el coste queda pendiente de la cotización de JLCPCB (fase 5).
+ver `fase3-colocacion.md`, § 2. La fase 4 pasa la placa a 4 capas, así que el PCB costaría algo
+más. El diseño es demostrativo y no se fabrica por ahora: la cifra queda como estimación.
 
 Las piezas más caras: ESP32-S3 (27,10 las 5), ICS-43434 (21,14), MAX17048 (9,51), MAX98357A (6,20),
 BQ25601 (5,38) y TPS63802 (4,77). Todas con stock de sobra (la más justa, el ICS-43434: 4893 uds.).
