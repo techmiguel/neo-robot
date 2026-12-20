@@ -259,6 +259,13 @@
   "cvpcb": {
     "equivalence_files": []
   },
+  "erc": {
+    "rule_severities": {
+      "footprint_link_issues": "ignore",
+      "lib_symbol_issues": "ignore",
+      "lib_symbol_mismatch": "ignore"
+    }
+  },
   "libraries": {
     "pinned_footprint_libs": [],
     "pinned_symbol_libs": []
@@ -301,7 +308,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": -1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.4,
+        "track_width": 0.3,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
@@ -309,7 +316,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -320,7 +327,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": -1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.8,
+        "track_width": 0.4,
         "tuning_profile": "",
         "via_diameter": 0.8,
         "via_drill": 0.4,
@@ -328,7 +335,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -339,7 +346,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": -1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.5,
+        "track_width": 0.4,
         "tuning_profile": "",
         "via_diameter": 0.7,
         "via_drill": 0.35,
@@ -471,7 +478,13 @@
     "bus_aliases": {},
     "legacy_lib_dir": "",
     "legacy_lib_list": [],
-    "top_level_sheets": []
+    "top_level_sheets": [
+      {
+        "filename": "NEO_Compact.kicad_sch",
+        "name": "NEO_Compact",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ]
   },
   "sheets": [],
   "text_variables": {},
@@ -480,12 +493,5 @@
       "version": 0
     },
     "tuning_profiles_impedance_geometric": []
-  },
-  "erc": {
-    "rule_severities": {
-      "lib_symbol_issues": "ignore",
-      "lib_symbol_mismatch": "ignore",
-      "footprint_link_issues": "ignore"
-    }
   }
 }

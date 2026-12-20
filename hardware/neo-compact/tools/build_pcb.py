@@ -53,11 +53,11 @@ PLACE = {
     "TP1": (103.0, 129.6, 0), "TP2": (106.0, 129.6, 0), "TP3": (109.0, 129.6, 0),
     # --- bajo la OLED, a la derecha: entrada USB y cargador (flujo de abajo arriba)
     "D1": (125.3, 124.6, 0), "R1": (121.2, 125.6, 0), "R2": (121.2, 124.4, 0),
-    "C1": (121.0, 122.4, 90),
-    "U1": (124.3, 117.8, 0), "C2": (128.6, 118.0, 90), "C6": (128.6, 113.6, 90), "C7": (121.0, 116.0, 90),
-    "R3": (121.0, 118.1, 90), "R4": (121.0, 120.2, 90), "R5": (119.0, 122.6, 90),
+    "C1": (120.4, 122.4, 90),
+    "U1": (124.3, 117.8, 0), "C2": (128.6, 118.0, 90), "C6": (128.6, 113.6, 90), "C7": (120.4, 116.0, 90),
+    "R3": (120.4, 118.1, 90), "R4": (120.4, 120.2, 90), "R5": (118.4, 122.6, 90),
     "L1": (125.5, 109.0, 0), "C3": (125.5, 113.0, 0), "C4": (121.0, 109.0, 90), "C5": (118.9, 112.0, 90),
-    "R6": (119.0, 115.0, 90), "D2": (119.0, 117.6, 90), "R19": (119.0, 120.4, 90),
+    "R6": (118.4, 115.0, 90), "D2": (118.4, 117.6, 90), "R19": (118.4, 120.4, 90),
     # --- bajo la OLED, en el centro: batería (J3 por debajo), protección y medidor
     "J3": (111.0, 107.3, 0),
     "U2": (112.0, 112.6, 0), "Q1": (112.0, 116.8, 0), "R7": (115.4, 111.6, 90), "C8": (115.4, 113.8, 90),
@@ -79,17 +79,20 @@ PLACE = {
 }
 
 # Clases de neta (mm). Corrientes: carga 2,04 A (SW, SYS, BAT y la protección), picos de NEO al
-# hablar y el inductor del buck-boost. En pines de 0,5 mm de paso la pista se estrecha (fase 4).
+# hablar y el inductor del buck-boost. Freerouting usa una sola anchura por neta y estas netas
+# llegan a pines de 0,5 mm de paso (U1, U3): se rutean a 0,4 mm, lo más ancho que entra en esos
+# pines con 0,15 mm de separación, y route_pcb.py las ensancha después a WIDE donde hay sitio.
 lb.NETCLASSES = {
     "Default": {"track": 0.2, "clearance": 0.15, "via_d": 0.6, "via_drill": 0.3},
-    "Power": {"track": 0.8, "clearance": 0.2, "via_d": 0.8, "via_drill": 0.4,
+    "Power": {"track": 0.4, "clearance": 0.15, "via_d": 0.8, "via_drill": 0.4,
               "nets": ["VBUS", "/SYS", "/BAT", "/BATN", "/FET_D", "/CHG_SW", "/BB_L1", "/BB_L2"]},
-    "Rail3V3": {"track": 0.5, "clearance": 0.2, "via_d": 0.7, "via_drill": 0.35, "nets": ["+3V3"]},
-    "GND": {"track": 0.4, "clearance": 0.15, "via_d": 0.6, "via_drill": 0.3, "nets": ["GND"]},
+    "Rail3V3": {"track": 0.4, "clearance": 0.15, "via_d": 0.7, "via_drill": 0.35, "nets": ["+3V3"]},
+    "GND": {"track": 0.3, "clearance": 0.15, "via_d": 0.6, "via_drill": 0.3, "nets": ["GND"]},
     "Speaker": {"track": 0.4, "clearance": 0.15, "via_d": 0.7, "via_drill": 0.35, "nets": ["/SPK_P", "/SPK_N"]},
     "USB": {"track": 0.2, "clearance": 0.15, "via_d": 0.6, "via_drill": 0.3,
             "nets": ["/USB_DP", "/USB_DN", "/ESP_DP", "/ESP_DN"]},
 }
+WIDE = {"Power": 0.8, "Rail3V3": 0.6}   # anchura objetivo del ensanchado (route_pcb.py)
 HAND = {"J2", "J3", "J4"}     # soldados a mano: fuera de la BOM y del archivo de posiciones de JLCPCB
 
 
@@ -110,6 +113,46 @@ def oled_drawing(board):
     board.Add(t)
 
 
+def inner_gnd(board):
+    """Plano de GND en In1.Cu sobre toda la placa (0,3 mm del borde), relleno antes de rutear:
+    Freerouting lo recibe como plano y lleva cada pad de GND a él con una vía."""
+    z = pcbnew.ZONE(board)
+    z.SetLayer(pcbnew.In1_Cu)
+    z.SetNet(board.FindNet("GND"))
+    o = z.Outline()
+    o.NewOutline()
+    x1, y1, x2, y2 = lb.X0, lb.Y0, lb.X0 + lb.W, lb.Y0 + lb.H
+    for x, y in ((x1, y1), (x2, y1), (x2, y2), (x1, y2)):
+        o.Append(lb.mm(x), lb.mm(y))
+    z.SetLocalClearance(lb.mm(0.2))
+    z.SetMinThickness(lb.mm(0.2))
+    z.SetPadConnection(pcbnew.ZONE_CONNECTION_FULL)
+    z.SetZoneName("GND_In1.Cu")
+    z.SetAssignedPriority(1)
+    board.Add(z)
+    pcbnew.ZONE_FILLER(board).Fill(board.Zones())
+
+
+def thermal_vias(board):
+    """Vías térmicas fijas en el pad expuesto de U1 (BQ25601), rejilla de 3 × 3 con paso de 0,9 mm,
+    0,3/0,6 mm (sin suplemento en JLCPCB). Bloqueadas: Freerouting las trata como fijas."""
+    u1 = board.FindFootprintByReference("U1")
+    ep = next(p for p in u1.Pads() if p.GetNumber() == "25")
+    c = ep.GetPosition()
+    n = 0
+    for dx in (-0.9, 0, 0.9):
+        for dy in (-0.9, 0, 0.9):
+            v = pcbnew.PCB_VIA(board)
+            v.SetPosition(pcbnew.VECTOR2I(c.x + lb.mm(dx), c.y + lb.mm(dy)))
+            v.SetWidth(lb.mm(0.6))
+            v.SetDrill(lb.mm(0.3))
+            v.SetNet(ep.GetNet())
+            v.SetLocked(True)
+            board.Add(v)
+            n += 1
+    return n
+
+
 def main():
     comps, pinnets = lb.read_netlist()
     missing, extra = set(comps) - set(PLACE), set(PLACE) - set(comps)
@@ -118,6 +161,12 @@ def main():
 
     board = pcbnew.CreateEmptyBoard()
     lb.rules(board)
+    # 4 capas: F.Cu y B.Cu de señal, In1.Cu plano de GND entero, In2.Cu de señal. Con 2 capas las
+    # pistas partían los dos planos de GND en islas y el GND de U3, U5, U6 y U7 quedaba suelto
+    board.GetDesignSettings().SetCopperLayerCount(4)
+    board.SetCopperLayerCount(4)
+    board.SetLayerType(pcbnew.In1_Cu, pcbnew.LT_POWER)
+    board.SetLayerType(pcbnew.In2_Cu, pcbnew.LT_SIGNAL)
     lb.outline(board)
     oled_drawing(board)
     netinfo = {}
@@ -140,6 +189,10 @@ def main():
             if v:
                 fp.SetField(k, v)
                 fp.GetField(k).SetVisible(False)   # KiCad 10: GetField; KiCad 9: GetFieldByName
+        for k in ("Description", "Datasheet"):              # paridad con el esquemático
+            if c["fields"].get(k) and c["fields"][k] != "~":
+                fp.SetField(k, c["fields"][k])
+                fp.GetField(k).SetVisible(False)
         if ref.startswith(("TP", "H")) or ref in HAND:
             fp.SetExcludedFromBOM(True)
             fp.SetExcludedFromPosFiles(True)
@@ -165,6 +218,8 @@ def main():
     if order != ["GND", "+3V3", "/I2C_SCL", "/I2C_SDA"]:
         raise SystemExit(f"J4 en orden {order}: no coincide con el módulo OLED")
 
+    n_vias = thermal_vias(board)
+    inner_gnd(board)
     pcbnew.SaveBoard(PCB, board)
     # SaveBoard reescribe el .kicad_pro: se reponen los ajustes de ERC de gen_schematic.py
     pro_path = os.path.join(KDIR, "NEO_Compact.kicad_pro")
@@ -176,7 +231,8 @@ def main():
         fh.write('(fp_lib_table\n\t(version 7)\n\t(lib (name "NEO_Compact") (type "KiCad") '
                  '(uri "${KIPRJMOD}/lib/NEO_Compact.pretty") (options "") '
                  '(descr "Huellas generadas de la placa compacta"))\n)\n')
-    print(f"{PCB}: {len(comps)} huellas, {len(netinfo)} netas, contorno {lb.W:.0f} × {lb.H:.0f} mm")
+    print(f"{PCB}: {len(comps)} huellas, {len(netinfo)} netas, contorno {lb.W:.0f} × {lb.H:.0f} mm, "
+          f"{n_vias} vías térmicas en U1")
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 # Placa compacta de NEO — Fase 3: colocación
 
-Placa de **30 × 51 mm**, 2 capas. La disposición es **apilada** (decisión de Migue): el módulo OLED
+Placa de **30 × 51 mm**, 2 capas (4 desde la fase 4, ver `fase4-ruteo.md`). La disposición es **apilada** (decisión de Migue): el módulo OLED
 de 27 × 27 mm va encima de la placa, soldado por su tira de pines, y debajo de él solo hay piezas
 bajas. Esta fase coloca las piezas y fija el contorno, las reglas y las clases de neta. El ruteo es
 la fase 4.
@@ -95,12 +95,9 @@ Faltan:
 2. Medir la posición de sus taladros (H1 y H2 se colocaron en las esquinas superiores, a 2,5 mm de los bordes).
 3. Medir el hueco bajo el módulo una vez soldado (§ 3).
 
-Para la fase 4 (ruteo):
-
-1. Vías térmicas propias en el pad de U1 (BQ25601) y planos de GND en las dos caras.
-2. Lazo SW–L1–C3/C4 del cargador y lazo VIN–L2–VOUT del buck-boost lo más cortos posible.
-3. +3V3 desde U3 (bajo la OLED) hasta el pin 2 del módulo por la franja derecha, con C12/C13 en el pin.
-4. Pistas anchas de BAT, BATN y P− (GND) entre J3, la protección y el cargador.
+La fase 4 (`fase4-ruteo.md`) hizo el ruteo: vías térmicas de U1, planos de GND, pistas anchas de
+potencia y +3V3. También movió dos columnas de pasivos junto a U1 0,6 mm a la izquierda. Los lazos
+del cargador y del buck-boost quedan para la revisión de la fase 6.
 
 Siguen abiertas de las fases anteriores: comparar las huellas locales de U3 y U7 con el dibujo de su
 datasheet (hoy coinciden con las de LCSC, que es la misma fuente de la que salen), el corte por
