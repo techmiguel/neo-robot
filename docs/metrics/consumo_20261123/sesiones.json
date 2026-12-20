@@ -1,0 +1,61 @@
+{
+  "reposo": {
+    "tiempo_s": 1080.0,
+    "i_media_ma": 140.0,
+    "p_media_mw": 518.0,
+    "v_media_v": 3.703,
+    "i_max_ma": 226.6,
+    "v_min_v": 3.645
+  },
+  "conversacion": null,
+  "autonomia_estimada": null,
+  "fecha": "2026-12-20 10:28",
+  "offset_ma": -0.27,
+  "punto_de_medida": "batería (TP4056 → INA219 → entrada del MT3608), con las pérdidas del elevador",
+  "capacidad_mah": null,
+  "sesiones": {
+    "reposo": [
+      {
+        "tiempo_s": 480.0,
+        "i_media_ma": 133.3,
+        "i_p95_ma": 133.9,
+        "i_max_ma": 147.2,
+        "p_media_mw": 496.0,
+        "v_media_v": 3.719,
+        "v_min_v": 3.711,
+        "energia_j": 237.91,
+        "carga_mah": 17.772,
+        "log": "20261123_061320_reposo_silencio.log",
+        "desde_s": 120.0
+      },
+      {
+        "tiempo_s": 600.0,
+        "i_media_ma": 145.4,
+        "i_p95_ma": 196.5,
+        "i_max_ma": 226.6,
+        "p_media_mw": 536.0,
+        "v_media_v": 3.691,
+        "v_min_v": 3.645,
+        "energia_j": 321.83,
+        "carga_mah": 24.23,
+        "log": "20261123_063239_reposo_ruido.log",
+        "desde_s": 0.0
+      }
+    ],
+    "conversacion": [
+      {
+        "tiempo_s": 183.59,
+        "i_media_ma": 199.0,
+        "i_p95_ma": 303.4,
+        "i_max_ma": 2742.0,
+        "p_media_mw": 746.0,
+        "v_media_v": 3.844,
+        "v_min_v": 2.712,
+        "energia_j": 136.98,
+        "carga_mah": 10.147,
+        "log": "20261123_064344_conversacion.log",
+        "desde_s": 0.0
+      }
+    ]
+  }
+}
