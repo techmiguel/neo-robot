@@ -1,0 +1,214 @@
+{
+ "Capacitor_SMD:C_0402_1005Metric|C52923": {
+  "giro": 0,
+  "dev": 0.06,
+  "titulo": "C0402",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Capacitor_SMD:C_0805_2012Metric|C15850": {
+  "giro": 0,
+  "dev": 0.05,
+  "titulo": "C0805",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Capacitor_SMD:C_0402_1005Metric|C272875": {
+  "giro": 0,
+  "dev": 0.06,
+  "titulo": "C0402",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Capacitor_SMD:C_0402_1005Metric|C23733": {
+  "giro": 0,
+  "dev": 0.06,
+  "titulo": "C0402",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Capacitor_SMD:C_0402_1005Metric|C1525": {
+  "giro": 0,
+  "dev": 0.06,
+  "titulo": "C0402",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Capacitor_SMD:C_0603_1608Metric|C59461": {
+  "giro": 0,
+  "dev": 0.075,
+  "titulo": "C0603",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Package_TO_SOT_SMD:SOT-23-6|C7519": {
+  "giro": 270,
+  "dev": 0.012,
+  "titulo": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "LED_SMD:LED_0603_1608Metric|C2286": {
+  "giro": 180,
+  "dev": 0.037,
+  "titulo": "LED-SMD_L1.6-W0.8-R-RD",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12|C165948": {
+  "giro": 0,
+  "dev": 0.0,
+  "titulo": "USB-C_SMD-TYPE-C-31-M-12_1",
+  "solo_kicad": [
+   "A1",
+   "A12",
+   "A4",
+   "A9",
+   "B1",
+   "B12",
+   "B4",
+   "B9",
+   "SH"
+  ],
+  "solo_lcsc": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "A1B12",
+   "A4B9",
+   "B1A12",
+   "B4A9"
+  ]
+ },
+ "Inductor_SMD:L_1008_2520Metric|C54431896": {
+  "giro": 0,
+  "dev": 0.245,
+  "titulo": "IND-SMD_L2.5-W2.0-VLS252012CX-150M",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Package_TO_SOT_SMD:SOT-23-6|C2830320": {
+  "giro": 180,
+  "dev": 0.213,
+  "titulo": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Resistor_SMD:R_0402_1005Metric|C25905": {
+  "giro": 0,
+  "dev": 0.077,
+  "titulo": "R0402",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Resistor_SMD:R_0402_1005Metric|C25744": {
+  "giro": 0,
+  "dev": 0.077,
+  "titulo": "R0402",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Resistor_SMD:R_0402_1005Metric|C25879": {
+  "giro": 0,
+  "dev": 0.077,
+  "titulo": "R0402",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Resistor_SMD:R_0402_1005Metric|C25076": {
+  "giro": 0,
+  "dev": 0.077,
+  "titulo": "R0402",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Resistor_SMD:R_0402_1005Metric|C11702": {
+  "giro": 0,
+  "dev": 0.077,
+  "titulo": "R0402",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Resistor_SMD:R_0402_1005Metric|C25796": {
+  "giro": 0,
+  "dev": 0.077,
+  "titulo": "R0402",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Resistor_SMD:R_0402_1005Metric|C25092": {
+  "giro": 0,
+  "dev": 0.077,
+  "titulo": "R0402",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Resistor_SMD:R_0402_1005Metric|C25790": {
+  "giro": 0,
+  "dev": 0.077,
+  "titulo": "R0402",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Resistor_SMD:R_0402_1005Metric|C17168": {
+  "giro": 0,
+  "dev": 0.077,
+  "titulo": "R0402",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Resistor_SMD:R_0402_1005Metric|C25900": {
+  "giro": 0,
+  "dev": 0.077,
+  "titulo": "R0402",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A|C318884": {
+  "giro": 270,
+  "dev": 1.125,
+  "titulo": "SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5",
+  "solo_kicad": [],
+  "solo_lcsc": [
+   "3",
+   "4"
+  ]
+ },
+ "Package_DFN_QFN:Texas_RTW_WQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm|C468236": {
+  "giro": 270,
+  "dev": 0.038,
+  "titulo": "VFQFPN-24_L4.0-W4.0-P0.50-BL-EP2.8",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "Package_TO_SOT_SMD:SOT-23-6|C351410": {
+  "giro": 270,
+  "dev": 0.012,
+  "titulo": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "RF_Module:ESP32-S3-WROOM-1|C2913202": {
+  "giro": 0,
+  "dev": 1.926,
+  "titulo": "WIRELM-SMD_ESP32-S3-WROOM-1",
+  "solo_kicad": [],
+  "solo_lcsc": []
+ },
+ "NEO_Compact:L_TDK_VLS4012HBX|C5159361": {
+  "error": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "NEO_Compact:Texas_DLA0010A_VSON-10_3x2mm_P0.5mm|C2845237": {
+  "error": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm|C910544": {
+  "error": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "Sensor_Audio:InvenSense_ICS-43434-6_3.5x2.65mm|C5656610": {
+  "error": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "NEO_Compact:Maxim_TDFN-8-1EP_2x2mm_P0.5mm_EP1.2x0.8mm|C2682616": {
+  "error": "Expecting value: line 1 column 1 (char 0)"
+ }
+}
