@@ -26,7 +26,7 @@ import pcbnew
 
 MM = pcbnew.FromMM
 
-# (neta, anchura, [puntos][, "B"]); un punto es (x, y) en mm o (ref, pad); por defecto, cara superior
+# (neta, anchura, [puntos][, "B" | "In2"]); un punto es (x, y) en mm o (ref, pad); por defecto, cara superior
 TRACKS = [
     # --- D- : puente bajo los pads del USB-C y recorrido principal
     ("/USB_DN", 0.2, [("J1", "B7"), (112.25, 136.75), (113.25, 136.75), ("J1", "A7")]),
@@ -158,7 +158,7 @@ def preroute(board):
             t.SetStart(a)
             t.SetEnd(b)
             t.SetWidth(MM(width))
-            t.SetLayer(pcbnew.B_Cu if side == ["B"] else pcbnew.F_Cu)
+            t.SetLayer({"B": pcbnew.B_Cu, "In2": pcbnew.In2_Cu}[side[0]] if side else pcbnew.F_Cu)
             t.SetNet(ni)
             t.SetLocked(True)
             board.Add(t)

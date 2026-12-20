@@ -21,6 +21,13 @@ MAX98357A amplifier, JLCPCB SMT assembly) is designed and ready to order in
 
 ![NEO Lite PCB, top render](../hardware/neo-lite/docs/img/fase6_render_top.png)
 
+A second, all-in-one design (**NEO Compact**, 30 × 51 mm, 4 layers) adds the battery charger, fuel
+gauge, protection and 3.3 V buck-boost, with the microphone on board and the OLED module soldered on
+top. Its fab package (Gerbers, BOM, CPL for JLCPCB) is ready, but it is **not ordered for now**: the
+battery build is tested on the devkit with a perfboard. See [`hardware/neo-compact/`](../hardware/neo-compact/).
+
+![NEO Compact PCB, isometric render](../hardware/neo-compact/docs/img/fase5_iso_top.png)
+
 ## Wiring
 
 ### INMP441 microphone → I2S_NUM_0

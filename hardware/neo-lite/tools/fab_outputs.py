@@ -38,9 +38,11 @@ KDIR = os.path.join(ROOT, "kicad")
 PCB = os.path.join(KDIR, "NEO_Lite.kicad_pcb")
 SCH = os.path.join(KDIR, "NEO_Lite.kicad_sch")
 OUT = os.path.join(ROOT, "production")
+NAME = "NEO_Lite"           # prefijo de los archivos; la placa compacta reutiliza este script con el suyo
 DATA = os.path.join(ROOT, "docs", "data")
 STD = (os.environ.get("KICAD10_FOOTPRINT_DIR") or os.environ.get("KICAD9_FOOTPRINT_DIR")
         or "/usr/share/kicad/footprints")  # Windows: C:/Program Files/KiCad/10.0/share/kicad/footprints
+LIBDIRS = {}                # bibliotecas locales: nombre -> carpeta que contiene <nombre>.pretty
 LAYERS = ["F.Cu", "B.Cu", "F.Paste", "B.Paste", "F.Silkscreen", "B.Silkscreen", "F.Mask", "B.Mask", "Edge.Cuts"]
 
 # Desviaciones de compare_fp.py que son de numeración, no de geometría (revisado pad a pad, fase 5)
@@ -85,7 +87,7 @@ def gerbers():
         "--excellon-units", "mm", "--excellon-zeros-format", "decimal", "--excellon-separate-th",
         "--drill-origin", "absolute", "--generate-map", "--map-format", "gerberx2", PCB)
     files = sorted(os.listdir(g))
-    with zipfile.ZipFile(os.path.join(OUT, "NEO_Lite_gerber.zip"), "w", zipfile.ZIP_DEFLATED) as zf:
+    with zipfile.ZipFile(os.path.join(OUT, f"{NAME}_gerber.zip"), "w", zipfile.ZIP_DEFLATED) as zf:
         for f in files:
             zf.write(os.path.join(g, f), f)
     return files
@@ -121,7 +123,7 @@ def bom(comps):
         refs = sorted(refs, key=natural)
         rows.append({"Comment": value, "Designator": ",".join(refs), "Footprint": fp.split(":")[-1],
                      "LCSC Part #": lcsc, "_fp": fp})
-    with open(os.path.join(OUT, "NEO_Lite_BOM_JLC.csv"), "w", newline="", encoding="utf-8") as fh:
+    with open(os.path.join(OUT, f"{NAME}_BOM_JLC.csv"), "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=["Comment", "Designator", "Footprint", "LCSC Part #"])
         w.writeheader()
         for r in rows:
@@ -154,7 +156,7 @@ def cpl(rows):
     if missing:
         raise SystemExit(f"referencias de la BOM sin posición: {sorted(missing)}")
     found.sort(key=lambda r: natural(r["Designator"]))
-    with open(os.path.join(OUT, "NEO_Lite_CPL_JLC.csv"), "w", newline="", encoding="utf-8") as fh:
+    with open(os.path.join(OUT, f"{NAME}_CPL_JLC.csv"), "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=list(found[0]))
         w.writeheader()
         w.writerows(found)
@@ -169,7 +171,7 @@ def rotations(rows, offline):
     out = []
     for row in rows:
         lib, name = row["_fp"].split(":")
-        path = os.path.join(STD, f"{lib}.pretty", f"{name}.kicad_mod")
+        path = os.path.join(LIBDIRS.get(lib, STD), f"{lib}.pretty", f"{name}.kicad_mod")
         key = f'{row["_fp"]}|{row["LCSC Part #"]}'
         if key not in cache and not offline:
             try:
@@ -204,7 +206,7 @@ def main(*flags):
     offline = "--offline" in flags
     os.makedirs(OUT, exist_ok=True)
     files = gerbers()
-    print(f"gerber: {len(files)} archivos -> production/NEO_Lite_gerber.zip")
+    print(f"gerber: {len(files)} archivos -> production/{NAME}_gerber.zip")
     for f in files:
         print(f"  {f}")
     rows = bom(components())
