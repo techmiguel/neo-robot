@@ -229,7 +229,7 @@ Pendiente para cerrar 1.4: las sesiones completas del protocolo (offset, 5 arran
 
 **23/11:** montaje en la batería hecho, offset −0,27 mA, NEO en reposo ~178 mA a 3,63 V desde la batería. Sin el log de NEO (ver el plan de cierre), **la tabla por estado se queda la del 24/10** y desde la batería se miden sesiones enteras: reposo en silencio, reposo con ruido y conversación con las interacciones contadas a mano (`consumo.py sesiones`).
 
-**Análisis del 23/11** (`docs/metrics/consumo_20261123/notas.md`): reposo profundo en silencio **133,3 mA** (496 mW), reposo con ruido **145,4 mA** (536 mW), media **140,0 mA a 3,70 V**. En los 10 min con ruido NEO no saludó ninguna vez. Faltan el número de interacciones de la conversación (3 min, 4 tramos con altavoz en la corriente) y la capacidad del pack para el coste por interacción y la autonomía estimada. Con el altavoz, la entrada del elevador cae a 2,71 V.
+**Análisis del 23/11** (`docs/metrics/consumo_20261123/notas.md`): reposo profundo en silencio **133,3 mA** (496 mW), reposo con ruido **145,4 mA** (536 mW), media **140,0 mA a 3,70 V**. En los 10 min con ruido NEO no saludó ninguna vez. Autonomía estimada en reposo: **38,6 h** con los 5400 mAh nominales del pack (3 × 1800 mAh, sin medir), pendiente de la descarga completa. La conversación (3 min, 4 tramos con altavoz) no tiene las interacciones contadas: se repite para el coste por interacción. Con el altavoz, la entrada del elevador cae a 2,71 V.
 
 ### 1.5 Documentación y vídeo
 **Descripción:** README en inglés, arquitectura, decisiones de diseño, personalidad del prompt, estado actual y limitaciones, y un vídeo corto.  

@@ -1,4 +1,4 @@
-# Consumo de NEO desde la batería, por sesiones — 2026-12-20 10:28
+# Consumo de NEO desde la batería, por sesiones — 2026-12-20 10:31
 
 Punto de medida: batería (TP4056 → INA219 → entrada del MT3608), con las pérdidas del elevador. Offset restado: -0.27 mA. Sin el log de NEO: cada sesión se mide entera (ver docs/experimento-consumo.md).
 
@@ -9,3 +9,9 @@ Punto de medida: batería (TP4056 → INA219 → entrada del MT3608), con las p�
 | 20261123_064344_conversacion.log | 183.59 | **199.0** | 303.4 | 2742.0 | 746 | 3.844 | 2.712 |
 
 **Reposo:** 140.0 mA, 518 mW a 3.703 V (1080.0 s en total).
+
+## Autonomía estimada (5400.0 mAh)
+
+| Uso | P media (mW) | Horas |
+|---|---|---|
+| reposo + 0 interacciones/h | 518 | **38.6** |

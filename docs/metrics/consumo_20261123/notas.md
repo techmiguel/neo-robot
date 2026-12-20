@@ -10,7 +10,7 @@ python tools/consumo.py sesiones \
   --reposo logs/consumo/20261123_061320_reposo_silencio.log logs/consumo/20261123_063239_reposo_ruido.log \
   --reposo-desde-s 120 0 \
   --conversacion logs/consumo/20261123_064344_conversacion.log \
-  --offset-ma -0.27 --salida ../docs/metrics/consumo_20261123
+  --offset-ma -0.27 --capacidad-mah 5400 --salida ../docs/metrics/consumo_20261123
 ```
 
 ## Resultados
@@ -24,14 +24,15 @@ python tools/consumo.py sesiones \
 
 ## Lo que falta para cerrar el paso
 
-- **Interacciones de la sesión de conversación.** No se contaron en el momento (o no están anotadas). En
+- **Interacciones de la sesión de conversación.** No se recuerdan ni están anotadas. En
   la corriente se ven 4 tramos con el altavoz activo (hacia los 10, 25–35, 75–85 y 125–130 s), pero
   un tramo no es por fuerza una interacción completa: sin el número contado no se publica el coste
   por interacción. Si fueron 4, cada una cuesta unos 10,5 J (0,75 mAh) sobre el reposo.
-  La sesión duró 3 min, no los ~15 del protocolo con 10 interacciones.
-- **Capacidad del pack.** No está anotada; sin ella no hay autonomía estimada. Con la nominal de
-  3 × 1800 mAh = 5400 mAh saldrían unas 38,6 h en reposo (cifra sin validar: la valida la descarga
-  completa, paso 4).
+  La sesión duró 3 min, no los ~15 del protocolo con 10 interacciones: **se repite** con las
+  interacciones contadas.
+- **Autonomía.** Pack de 3 celdas de 1800 mAh en paralelo: **5400 mAh nominales**, sin medir con el
+  Tester18650. Con el reposo medido salen **38,6 h** (reposo + 0 interacciones/h). Es una estimación
+  sobre la capacidad nominal; la valida la descarga completa (paso 4).
 
 ## Observaciones
 

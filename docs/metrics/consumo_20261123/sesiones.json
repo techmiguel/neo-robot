@@ -8,11 +8,16 @@
     "v_min_v": 3.645
   },
   "conversacion": null,
-  "autonomia_estimada": null,
-  "fecha": "2026-12-20 10:28",
+  "autonomia_estimada": {
+    "0_interacciones_h": {
+      "p_media_mw": 518.0,
+      "horas": 38.6
+    }
+  },
+  "fecha": "2026-12-20 10:31",
   "offset_ma": -0.27,
   "punto_de_medida": "batería (TP4056 → INA219 → entrada del MT3608), con las pérdidas del elevador",
-  "capacidad_mah": null,
+  "capacidad_mah": 5400.0,
   "sesiones": {
     "reposo": [
       {
