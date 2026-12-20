@@ -7,11 +7,11 @@ y hueco de 1,5 mm bajo el módulo), porque Migue aún no las ha medido.
 | Resultado | Valor |
 |---|---|
 | Capas | F.Cu y B.Cu de señal y GND, **In1.Cu plano de GND entero**, In2.Cu de señal |
-| DRC (`--schematic-parity`) | **0 conexiones sin rutear, 0 errores de separación, cortocircuitos o taladros, 0 diferencias con el esquemático.** Quedan avisos de serigrafía (`silk_over_copper` 58, `silk_overlap` 36, `silk_edge_clearance` 8; se limpian en la fase 5) y `lib_footprint_mismatch` en U4 (vías térmicas agrandadas a propósito, como en NEO Lite) |
-| Pistas | 558 tramos, 944 mm: 357 mm en F.Cu, 402 mm en In2.Cu y 185 mm en B.Cu |
-| Vías | 185: 164 de 0,6/0,3 mm, 6 de 0,7/0,35 mm y 15 de 0,8/0,4 mm. 100 son de GND: 66 de cosido y 9 térmicas en el pad de U1 |
+| DRC (`--schematic-parity`) | **0 conexiones sin rutear, 0 errores de separación, cortocircuitos o taladros, 0 diferencias con el esquemático.** Quedan avisos de serigrafía (`silk_over_copper` 58, `silk_overlap` 36, `silk_edge_clearance` 8; la fase 5 los deja en 4) y `lib_footprint_mismatch` en U4 (vías térmicas agrandadas a propósito, como en NEO Lite) |
+| Pistas | 578 tramos, 947 mm: 349 mm en F.Cu, 435 mm en In2.Cu y 162 mm en B.Cu (pasada de la fase 5) |
+| Vías | 195: 170 de 0,6/0,3 mm, 6 de 0,7/0,35 mm y 19 de 0,8/0,4 mm. 104 son de GND: 70 de cosido y 9 térmicas en el pad de U1 |
 | Esquemático | Regenerado con el nuevo mapa de GPIO (§ 2): ERC 0/0 y `verify_schematic.py` OK |
-| Imágenes | `docs/img/fase4_render_top.png` y `docs/img/fase4_render_bottom.png` |
+| Imágenes | `docs/img/fase4_render_top.png` y `docs/img/fase4_render_bottom.png` (ruteo de la fase 4; las del ruteo actual, en `fase5-acabado.md`) |
 
 ## Regeneración
 
@@ -28,7 +28,8 @@ kicad-cli pcb drc --schematic-parity --severity-all kicad/NEO_Compact.kicad_pcb
 
 Una pasada completa tarda unos 7 minutos. Con la misma colocación, Freerouting no da siempre el
 mismo resultado. Por eso `route` comprueba con el DRC de KiCad que ninguna señal quede sin rutear
-y se para si alguna queda.
+y se para si alguna queda. En ese caso se repiten `build_pcb.py` y `route`: en la fase 5, una de
+cada dos o tres pasadas dejó una señal sin rutear.
 
 ## 1. Método
 
@@ -85,11 +86,11 @@ cabe. Freerouting estrecha la pista unos tramos al entrar en los pines finos:
 
 | Neta | Tramos de menos de 0,4 mm | Longitud total | El más largo | Ancho mínimo |
 |---|---|---|---|---|
-| BB_L1 (U3 → L2) | 2 | 1,07 mm | 1,05 mm | 0,24 mm |
-| BAT | 3 | 0,54 mm | 0,50 mm | 0,28 mm |
-| SYS | 3 | 0,21 mm | 0,16 mm | 0,25 mm |
-| +3V3 | 2 | 0,28 mm | 0,15 mm | 0,24 mm |
-| BB_L2 | 1 | 0,21 mm | 0,21 mm | 0,30 mm |
+| BB_L1 (U3 → L2) | 1 | 1,08 mm | 1,08 mm | 0,24 mm |
+| BAT | 2 | 0,52 mm | 0,50 mm | 0,28 mm |
+| SYS | 3 | 0,40 mm | 0,25 mm | 0,25 mm |
+| BB_L2 | 1 | 0,32 mm | 0,32 mm | 0,30 mm |
+| +3V3 | 1 | 0,05 mm | 0,05 mm | 0,24 mm |
 | SPK_P | 1 | 0,05 mm | 0,05 mm | 0,25 mm |
 
 VBUS, BATN, CHG_SW, FET_D y SPK_N no tienen ningún tramo por debajo de 0,4 mm. El de BB_L1 (1 mm a

@@ -33,7 +33,11 @@ Todas las cifras están **medidas en la placa real**, con los datos en el reposi
 
 Hardware: ESP32-S3 Freenove WROOM CAM (N8R8), micrófono INMP441, módulo DAC
 PCM5100A + amplificador PAM8403, altavoz de 8 Ω y pantalla OLED SSD1306. Cableado en
-[docs/hardware.md](docs/hardware.md).
+[docs/hardware.md](docs/hardware.md). Hay dos diseños de PCB sin fabricar: NEO Lite
+([hardware/neo-lite](hardware/neo-lite/)) y la placa compacta con batería, cargador y medidor
+([hardware/neo-compact](hardware/neo-compact/)), que es demostrativa.
+
+<img src="hardware/neo-compact/docs/img/fase5_iso_top.png" alt="Placa compacta de NEO, vista isométrica" width="480">
 
 **Servidor** (Python 3.10 o superior):
 

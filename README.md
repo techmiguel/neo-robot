@@ -138,7 +138,11 @@ two voices; if it does not wake for yours, [train it on your voice](#train-the-w
 
 Wiring, pin tables and the mistakes to avoid are in **[docs/hardware.md](docs/hardware.md)**.
 A compact custom PCB (**NEO Lite**, 31 × 43 mm, USB-C, ready for JLCPCB assembly) is in
-[`hardware/neo-lite/`](hardware/neo-lite/), designed in KiCad 9 but not yet fabricated.
+[`hardware/neo-lite/`](hardware/neo-lite/), designed in KiCad 9 but not yet fabricated. An all-in-one
+demonstration design with battery charger and fuel gauge (**NEO Compact**, 30 × 51 mm, 4 layers) is in
+[`hardware/neo-compact/`](hardware/neo-compact/); it will not be fabricated for now.
+
+<img src="hardware/neo-compact/docs/img/fase5_iso_top.png" alt="NEO Compact PCB, isometric render" width="480">
 
 ## What you can ask
 
@@ -258,6 +262,7 @@ firmware/            ESP32-S3 firmware (C++, PlatformIO + Arduino)
   logs/              serial logs of the measured sessions
 servidor/            Python server: STT, intent, LLM, TTS, WebSocket, benchmark panel
 hardware/neo-lite/   custom PCB: KiCad project, generator scripts, Gerbers, BOM
+hardware/neo-compact/ all-in-one demonstration PCB (battery, charger, gauge): KiCad project, scripts
 docs/                design notes, experiments and measured metrics (in Spanish)
 ROADMAP.md           phases and status (in Spanish)
 ```
