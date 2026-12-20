@@ -1,0 +1,62 @@
+# Project requirements. Inherits kicad-verify's base requirements (`kicadverify requirements`).
+# gate: dev | fab | release | none   first gate at which it must be VERIFIED
+params:
+  net_voltages: {"VBUS": 5, "/BAT": 4.2, "/SYS": 4.6, "+3V3": 3.3}
+requirements:
+  - id: PRJ-BRD-LAYERS-001
+    text: "4 capas: In1.Cu es el plano de GND"
+    source: {kind: design_intent, ref: "hardware/neo-compact/docs/fase4-ruteo.md, § 2"}
+    check: {type: layer_count, equals: 4}
+    gate: dev
+  - id: PRJ-BRD-SIZE-001
+    text: "Placa de 30 × 51 mm"
+    source: {kind: design_intent, ref: "hardware/neo-compact/docs/fase3-colocacion.md"}
+    check: {type: board_size, max: [30.05, 51.05]}
+    gate: dev
+  # GPIO de U4 según el mapa de la fase 4 (fila superior del módulo)
+  - id: PRJ-GPIO-MIC-WS-001
+    text: "U4 pin 21 (GPIO13) lleva /MIC_WS"
+    source: {kind: design_intent, ref: "hardware/neo-compact/docs/fase4-ruteo.md, § 2: MIC_WS = GPIO13"}
+    check: {type: pin_net, ref: U4, pin: 21, net: "/MIC_WS"}
+    gate: dev
+  - id: PRJ-GPIO-MIC-SCK-001
+    text: "U4 pin 20 (GPIO12) lleva /MIC_SCK"
+    source: {kind: design_intent, ref: "hardware/neo-compact/docs/fase4-ruteo.md, § 2: MIC_SCK = GPIO12"}
+    check: {type: pin_net, ref: U4, pin: 20, net: "/MIC_SCK"}
+    gate: dev
+  - id: PRJ-GPIO-MIC-SD-001
+    text: "U4 pin 22 (GPIO14) lleva /MIC_SD"
+    source: {kind: design_intent, ref: "hardware/neo-compact/docs/fase4-ruteo.md, § 2: MIC_SD = GPIO14"}
+    check: {type: pin_net, ref: U4, pin: 22, net: "/MIC_SD"}
+    gate: dev
+  - id: PRJ-GPIO-SPK-BCLK-001
+    text: "U4 pin 23 (GPIO21) lleva /SPK_BCLK"
+    source: {kind: design_intent, ref: "hardware/neo-compact/docs/fase4-ruteo.md, § 2: SPK_BCLK = GPIO21"}
+    check: {type: pin_net, ref: U4, pin: 23, net: "/SPK_BCLK"}
+    gate: dev
+  - id: PRJ-GPIO-SPK-LRCK-001
+    text: "U4 pin 24 (GPIO47) lleva /SPK_LRCK"
+    source: {kind: design_intent, ref: "hardware/neo-compact/docs/fase4-ruteo.md, § 2: SPK_LRCK = GPIO47"}
+    check: {type: pin_net, ref: U4, pin: 24, net: "/SPK_LRCK"}
+    gate: dev
+  - id: PRJ-GPIO-SPK-DIN-001
+    text: "U4 pin 25 (GPIO48) lleva /SPK_DIN"
+    source: {kind: design_intent, ref: "hardware/neo-compact/docs/fase4-ruteo.md, § 2: SPK_DIN = GPIO48"}
+    check: {type: pin_net, ref: U4, pin: 25, net: "/SPK_DIN"}
+    gate: dev
+  - id: PRJ-GPIO-AMP-SD-001
+    text: "U4 pin 19 (GPIO11) lleva /AMP_SD"
+    source: {kind: design_intent, ref: "hardware/neo-compact/docs/fase4-ruteo.md, § 2: AMP_SD = GPIO11"}
+    check: {type: pin_net, ref: U4, pin: 19, net: "/AMP_SD"}
+    gate: dev
+  - id: PRJ-GPIO-I2C-SDA-001
+    text: "U4 pin 18 (GPIO10) lleva /I2C_SDA"
+    source: {kind: design_intent, ref: "hardware/neo-compact/docs/fase4-ruteo.md, § 2: I2C_SDA = GPIO10"}
+    check: {type: pin_net, ref: U4, pin: 18, net: "/I2C_SDA"}
+    gate: dev
+  - id: PRJ-GPIO-I2C-SCL-001
+    text: "U4 pin 17 (GPIO9) lleva /I2C_SCL"
+    source: {kind: design_intent, ref: "hardware/neo-compact/docs/fase4-ruteo.md, § 2: I2C_SCL = GPIO9"}
+    check: {type: pin_net, ref: U4, pin: 17, net: "/I2C_SCL"}
+    gate: dev
+disable: []
