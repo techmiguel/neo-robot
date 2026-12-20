@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "B:\\embedded_ai_systems\\_gh\\neo-robot\\hardware\\neo-compact\\kicad\\NEO_Compact.kicad_sch")
-		(date "2026-12-19T19:16:55")
+		(date "2026-12-19T19:53:25")
 		(tool "Eeschema 10.0.5")
 		(sheet
 			(number "1")
@@ -5477,8 +5477,8 @@
 			)
 			(node
 				(ref "U4")
-				(pin "33")
-				(pinfunction "IO40_33")
+				(pin "19")
+				(pinfunction "IO11_19")
 				(pintype "bidirectional")
 			)
 			(node
@@ -6003,8 +6003,8 @@
 			)
 			(node
 				(ref "U4")
-				(pin "35")
-				(pinfunction "IO42_35")
+				(pin "17")
+				(pinfunction "IO9_17")
 				(pintype "bidirectional")
 			)
 			(node
@@ -6037,8 +6037,8 @@
 			)
 			(node
 				(ref "U4")
-				(pin "38")
-				(pinfunction "IO2_38")
+				(pin "18")
+				(pinfunction "IO10_18")
 				(pintype "bidirectional")
 			)
 			(node
@@ -6070,8 +6070,8 @@
 			(class "Default")
 			(node
 				(ref "U4")
-				(pin "15")
-				(pinfunction "IO3_15")
+				(pin "20")
+				(pinfunction "IO12_20")
 				(pintype "bidirectional")
 			)
 			(node
@@ -6104,8 +6104,8 @@
 			(class "Default")
 			(node
 				(ref "U4")
-				(pin "39")
-				(pinfunction "IO1_39")
+				(pin "21")
+				(pinfunction "IO13_21")
 				(pintype "bidirectional")
 			)
 			(node
@@ -6175,8 +6175,8 @@
 			(class "Default")
 			(node
 				(ref "U4")
-				(pin "34")
-				(pinfunction "IO41_34")
+				(pin "25")
+				(pinfunction "IO48_25")
 				(pintype "bidirectional")
 			)
 			(node
@@ -6841,6 +6841,39 @@
 		)
 		(net
 			(code "53")
+			(name "unconnected-(U4-IO1-Pad39)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "39")
+				(pinfunction "IO1_39")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "54")
+			(name "unconnected-(U4-IO2-Pad38)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "38")
+				(pinfunction "IO2_38")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "55")
+			(name "unconnected-(U4-IO3-Pad15)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "15")
+				(pinfunction "IO3_15")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "56")
 			(name "unconnected-(U4-IO6-Pad6)")
 			(class "Default")
 			(node
@@ -6851,7 +6884,7 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "57")
 			(name "unconnected-(U4-IO7-Pad7)")
 			(class "Default")
 			(node
@@ -6862,7 +6895,7 @@
 			)
 		)
 		(net
-			(code "55")
+			(code "58")
 			(name "unconnected-(U4-IO8-Pad12)")
 			(class "Default")
 			(node
@@ -6873,62 +6906,7 @@
 			)
 		)
 		(net
-			(code "56")
-			(name "unconnected-(U4-IO9-Pad17)")
-			(class "Default")
-			(node
-				(ref "U4")
-				(pin "17")
-				(pinfunction "IO9_17")
-				(pintype "bidirectional+no_connect")
-			)
-		)
-		(net
-			(code "57")
-			(name "unconnected-(U4-IO10-Pad18)")
-			(class "Default")
-			(node
-				(ref "U4")
-				(pin "18")
-				(pinfunction "IO10_18")
-				(pintype "bidirectional+no_connect")
-			)
-		)
-		(net
-			(code "58")
-			(name "unconnected-(U4-IO11-Pad19)")
-			(class "Default")
-			(node
-				(ref "U4")
-				(pin "19")
-				(pinfunction "IO11_19")
-				(pintype "bidirectional+no_connect")
-			)
-		)
-		(net
 			(code "59")
-			(name "unconnected-(U4-IO12-Pad20)")
-			(class "Default")
-			(node
-				(ref "U4")
-				(pin "20")
-				(pinfunction "IO12_20")
-				(pintype "bidirectional+no_connect")
-			)
-		)
-		(net
-			(code "60")
-			(name "unconnected-(U4-IO13-Pad21)")
-			(class "Default")
-			(node
-				(ref "U4")
-				(pin "21")
-				(pinfunction "IO13_21")
-				(pintype "bidirectional+no_connect")
-			)
-		)
-		(net
-			(code "61")
 			(name "unconnected-(U4-IO15-Pad8)")
 			(class "Default")
 			(node
@@ -6939,7 +6917,7 @@
 			)
 		)
 		(net
-			(code "62")
+			(code "60")
 			(name "unconnected-(U4-IO16-Pad9)")
 			(class "Default")
 			(node
@@ -6950,7 +6928,7 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "61")
 			(name "unconnected-(U4-IO17-Pad10)")
 			(class "Default")
 			(node
@@ -6961,7 +6939,7 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "62")
 			(name "unconnected-(U4-IO18-Pad11)")
 			(class "Default")
 			(node
@@ -6972,7 +6950,7 @@
 			)
 		)
 		(net
-			(code "65")
+			(code "63")
 			(name "unconnected-(U4-IO35-Pad28)")
 			(class "Default")
 			(node
@@ -6983,7 +6961,7 @@
 			)
 		)
 		(net
-			(code "66")
+			(code "64")
 			(name "unconnected-(U4-IO36-Pad29)")
 			(class "Default")
 			(node
@@ -6994,7 +6972,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "65")
 			(name "unconnected-(U4-IO37-Pad30)")
 			(class "Default")
 			(node
@@ -7005,7 +6983,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "66")
 			(name "unconnected-(U4-IO38-Pad31)")
 			(class "Default")
 			(node
@@ -7016,7 +6994,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "67")
 			(name "unconnected-(U4-IO39-Pad32)")
 			(class "Default")
 			(node
@@ -7027,7 +7005,40 @@
 			)
 		)
 		(net
+			(code "68")
+			(name "unconnected-(U4-IO40-Pad33)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "33")
+				(pinfunction "IO40_33")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "69")
+			(name "unconnected-(U4-IO41-Pad34)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "34")
+				(pinfunction "IO41_34")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
 			(code "70")
+			(name "unconnected-(U4-IO42-Pad35)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "35")
+				(pinfunction "IO42_35")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "71")
 			(name "unconnected-(U4-IO45-Pad26)")
 			(class "Default")
 			(node
@@ -7038,24 +7049,13 @@
 			)
 		)
 		(net
-			(code "71")
+			(code "72")
 			(name "unconnected-(U4-IO46-Pad16)")
 			(class "Default")
 			(node
 				(ref "U4")
 				(pin "16")
 				(pinfunction "IO46_16")
-				(pintype "bidirectional+no_connect")
-			)
-		)
-		(net
-			(code "72")
-			(name "unconnected-(U4-IO48-Pad25)")
-			(class "Default")
-			(node
-				(ref "U4")
-				(pin "25")
-				(pinfunction "IO48_25")
 				(pintype "bidirectional+no_connect")
 			)
 		)

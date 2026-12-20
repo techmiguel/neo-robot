@@ -208,13 +208,15 @@ def build():
     # ===== ESP32-S3 (x 320-450, y 30-200) =====
     g.text(320, 22, "ESP32-S3-WROOM-1-N16R8 (ANTENA PCB FUERA DEL BORDE)", 2.0)
     esp = {"1": "GND", "40": "GND", "41": "GND", "2": "+3V3", "3": "EN", "27": "BOOT",
-           "39": "MIC_WS", "15": "MIC_SCK", "22": "MIC_SD",
-           "23": "SPK_BCLK", "24": "SPK_LRCK", "34": "SPK_DIN", "33": "AMP_SD",
-           "38": "I2C_SDA", "35": "I2C_SCL", "13": "ESP_DN", "14": "ESP_DP",
+           # audio e I2C en la fila superior del módulo (GPIO9–14, 21, 47, 48), la que mira a
+           # los componentes: la columna izquierda queda contra el borde y no se puede rutear
+           "21": "MIC_WS", "20": "MIC_SCK", "22": "MIC_SD",
+           "23": "SPK_BCLK", "24": "SPK_LRCK", "25": "SPK_DIN", "19": "AMP_SD",
+           "18": "I2C_SDA", "17": "I2C_SCL", "13": "ESP_DN", "14": "ESP_DP",
            "4": "CHG_INT", "5": "GAUGE_ALRT",
            "28": "NC", "29": "NC", "30": "NC", "26": "NC", "16": "NC"}
-    for pin in ("6", "7", "8", "9", "10", "11", "12", "17", "18", "19", "20", "21", "25", "31",
-                "32", "36", "37"):
+    for pin in ("6", "7", "8", "9", "10", "11", "12", "15", "31", "32", "33", "34", "35", "36",
+                "37", "38", "39"):
         esp[pin] = "NC"
     g.part("RF_Module:ESP32-S3-WROOM-1", "U4", "ESP32-S3-WROOM-1-N16R8", 370.84, 99.06, esp,
            lcsc="C2913202", mpn="ESP32-S3-WROOM-1-N16R8",

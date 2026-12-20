@@ -138,8 +138,9 @@ así que da 3,3 V estables durante toda la descarga.
 ### 3.5 ESP32-S3, audio, micrófono y OLED
 
 - **ESP32-S3-WROOM-1-N16R8**: igual que NEO Lite (EN con RC de 10 kΩ / 1 µF, pulsadores RESET y
-  BOOT, C12/C13 junto a 3V3). El I2S de audio usa los mismos GPIO que NEO hoy. Nuevos: GPIO4 (INT
-  del cargador) y GPIO5 (ALRT del medidor).
+  BOOT, C12/C13 junto a 3V3). Nuevos: GPIO4 (INT del cargador) y GPIO5 (ALRT del medidor). La fase 4
+  movió el audio y el I2C a la fila superior del módulo (GPIO9–14, 21, 47, 48) para poder rutearlos;
+  ver `fase4-ruteo.md`, § 2.
 - **MAX98357A** alimentado desde **SYS** (admite 2,5–5,5 V), con la configuración de NEO Lite:
   SD_MODE por 470 k a 3V3 (mezcla L+R) y GAIN_SLOT a VDD (6 dB). Al no haber raíl de 5 V, la
   potencia será menor que en la protoboard: el cálculo queda para la fase 6 (riesgo 4).
@@ -154,12 +155,12 @@ así que da 3,3 V estables durante toda la descarga.
   con pull-up de 10 kΩ. Mide entre BAT y GND, así que incluye la caída de los MOSFET de
   protección (unos pocos mΩ por la corriente de NEO).
 
-| GPIO | Señal | Igual que |
+| GPIO | Señal | Origen |
 |---|---|---|
-| 1, 3, 14 | MIC_WS, MIC_SCK, MIC_SD | NEO (protoboard) |
-| 21, 47, 41 | SPK_BCLK, SPK_LRCK, SPK_DIN | NEO (protoboard) |
-| 40 | AMP_SD | NEO Lite |
-| 2, 42 | I2C_SDA, I2C_SCL | NEO Lite (la protoboard usa 46 en SDA, que es pin de arranque) |
+| 13, 12, 14 | MIC_WS, MIC_SCK, MIC_SD | Fase 4 (antes 1, 3, 14, como la protoboard) |
+| 21, 47, 48 | SPK_BCLK, SPK_LRCK, SPK_DIN | Fase 4 (antes 21, 47, 41, como la protoboard) |
+| 11 | AMP_SD | Fase 4 (antes 40, como NEO Lite) |
+| 10, 9 | I2C_SDA, I2C_SCL | Fase 4 (antes 2 y 42, como NEO Lite) |
 | 4, 5 | CHG_INT, GAUGE_ALRT | Nuevo |
 | 0 | BOOT (pulsador) | NEO |
 | 19, 20 | USB D−, D+ | NEO |

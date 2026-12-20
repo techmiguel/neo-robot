@@ -82,9 +82,9 @@ def main():
             errs.append(f"{who} ({why}): {net(who)}, se esperaba {want}")
 
     esp = {  # pin del módulo WROOM-1 -> neta (GPIO entre paréntesis)
-        "39": "MIC_WS", "15": "MIC_SCK", "22": "MIC_SD",           # GPIO1, GPIO3, GPIO14 (como NEO)
-        "23": "SPK_BCLK", "24": "SPK_LRCK", "34": "SPK_DIN",       # GPIO21, GPIO47, GPIO41 (como NEO)
-        "33": "AMP_SD", "38": "I2C_SDA", "35": "I2C_SCL",          # GPIO40, GPIO2, GPIO42 (NEO Lite)
+        "21": "MIC_WS", "20": "MIC_SCK", "22": "MIC_SD",           # GPIO13, GPIO12, GPIO14
+        "23": "SPK_BCLK", "24": "SPK_LRCK", "25": "SPK_DIN",       # GPIO21, GPIO47, GPIO48
+        "19": "AMP_SD", "18": "I2C_SDA", "17": "I2C_SCL",          # GPIO11, GPIO10, GPIO9
         "4": "CHG_INT", "5": "GAUGE_ALRT",                         # GPIO4, GPIO5
         "27": "BOOT", "13": "ESP_DN", "14": "ESP_DP", "3": "EN", "2": "+3V3", "1": "GND", "40": "GND", "41": "GND"}
     for pin, want in esp.items():
