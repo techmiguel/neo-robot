@@ -3,240 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cuaderno de sesiones NEO</title>
-<!--
-  Cuaderno para apuntar las sesiones de medida (consumo, descarga, falsos positivos, flujo
-  completo, latencia). Se abre con doble clic, sin servidor. Lo apuntado se guarda en el
-  localStorage del navegador (el mismo archivo en el mismo navegador lo recupera) y se exporta
-  con «Descargar .md» o «Copiar Markdown». Protocolos: docs/cierre-etapa1.md.
--->
+<title>Notas de sesión NEO</title>
+<!-- Escribe y pulsa Enter: la línea se añade con la hora. Se guarda sola en este navegador. -->
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0b0b);--ink:light-dark(#0b0b0b,#f2f2f2);--mint:#b8f5d0;--mute:light-dark(#555,#a8a8a8);--line:light-dark(#d9d9d9,#2c2c2c);--card:light-dark(#f6f6f6,#161616);--bad:light-dark(#b3261e,#ff8a80)}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2{line-height:1.05;margin:0}
-h1{font-size:clamp(28px,6vw,44px)}h2{font-size:22px;margin-bottom:10px}
-header{background:var(--mint);color:#0b0b0b;padding:20px 16px}
-header p{margin:6px 0 0;max-width:60ch}
-main{max-width:1000px;margin:0 auto;padding:16px}
-section{margin:18px 0}
-label{display:block;font-size:14px;color:var(--mute);margin-bottom:4px}
-input,select,button{font:inherit;font-size:16px}
-input,select{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px}
-button{min-height:44px;padding:10px 14px;border-radius:10px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
-button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #2e9e63;outline-offset:2px}
-button.main{background:var(--ink);color:var(--bg)}
-.row{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
-.row>div{flex:1 1 200px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
-.big{min-height:84px;font-weight:600;font-size:17px;text-align:left;background:var(--card);border:2px solid var(--ink);display:flex;justify-content:space-between;align-items:center;gap:8px}
-.big b{font-size:28px}
-.big.ok{background:var(--mint);color:#0b0b0b;border-color:#0b0b0b}
-.big.bad{border-color:var(--bad)}
-.clock{font-size:clamp(40px,10vw,72px);line-height:1;font-weight:700;font-variant-numeric:tabular-nums}
-.status{font-size:14px;color:var(--mute)}
-.card{background:var(--card);border-radius:12px;padding:14px}
-ol{list-style:none;padding:0;margin:0}
-li.ev{display:grid;grid-template-columns:auto 1fr auto;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);align-items:center}
-li.ev time{font-variant-numeric:tabular-nums;font-weight:600}
-li.ev small{display:block;color:var(--mute)}
-li.ev button{min-height:40px;padding:6px 10px;font-size:14px}
-pre{overflow-x:auto;background:var(--card);padding:12px;border-radius:8px;font-size:13px;white-space:pre-wrap}
-.hide{display:none}
-.warn{border-left:4px solid var(--bad);padding:8px 12px;background:var(--card)}
+body{margin:0 auto;max-width:900px;padding:16px;font:18px/1.5 system-ui,sans-serif}
+input,textarea,button{font:inherit;width:100%;box-sizing:border-box;padding:10px}
+textarea{height:65vh;margin-top:10px}
+button{width:auto;margin:10px 8px 0 0}
 </style>
 </head>
 <body>
-<header>
-<h1>Cuaderno de sesiones NEO</h1>
-<p>Crea una sesión, rellena el montaje y pulsa un botón en cada suceso: se guarda con la hora. Al terminar, «Descargar .md» y pásame el archivo (o «Copiar Markdown» y pégalo en el chat).</p>
-</header>
-<main>
-<div id="aviso" class="warn hide">Este navegador no deja guardar (localStorage bloqueado): si cierras la pestaña se pierde. Descarga el .md antes de cerrar.</div>
-
-<section class="card">
-<div class="row">
-<div><label for="selSesion">Sesión</label><select id="selSesion"></select></div>
-<div><label for="nuevoTipo">Nueva sesión de tipo</label><select id="nuevoTipo"></select></div>
-<div style="flex:0 0 auto"><button id="btnNueva" class="main">Empezar sesión</button></div>
-</div>
-</section>
-
-<div id="vacio" class="status">Aún no hay sesiones. Elige un tipo y pulsa «Empezar sesión».</div>
-
-<div id="panel" class="hide">
-<section>
-<div class="row" style="align-items:center">
-<div><h2 id="titulo"></h2><div class="status" id="horas"></div></div>
-<div style="flex:0 0 auto;text-align:right"><div class="clock" id="reloj">0:00:00</div><div class="status">desde el inicio</div></div>
-</div>
-</section>
-
-<section>
-<label for="nota">Nota para el próximo botón (opcional: la frase dicha, qué falló, la tensión…)</label>
-<div class="row"><div><input id="nota" autocomplete="off" placeholder="p. ej. «¿Qué tiempo hace en Madrid?» o 3,62 V"></div><div style="flex:0 0 auto"><button id="btnNota">Guardar solo la nota</button></div></div>
-</section>
-
-<section><div class="grid" id="botones"></div></section>
-
-<section>
-<h2>Sucesos</h2>
-<ol id="eventos"></ol>
-<p class="status" id="sinEventos">Nada apuntado todavía.</p>
-</section>
-
-<section>
-<h2>Montaje y datos</h2>
-<div class="grid" id="campos"></div>
-<div class="row" style="margin-top:12px">
-<div style="flex:0 0 auto"><button id="btnFin">Terminar sesión</button></div>
-<div style="flex:0 0 auto"><button id="btnBorrar">Borrar sesión</button></div>
-</div>
-</section>
-
-<section>
-<h2>Exportar</h2>
-<div class="row">
-<div style="flex:0 0 auto"><button id="btnDescargar" class="main">Descargar .md</button></div>
-<div style="flex:0 0 auto"><button id="btnDescargarTodo">Descargar todas (.md)</button></div>
-<div style="flex:0 0 auto"><button id="btnCopiar">Copiar Markdown</button></div>
-<div class="status" id="copiado"></div>
-</div>
-<details style="margin-top:10px"><summary>Ver el texto</summary><pre id="md"></pre></details>
-</section>
-</div>
-</main>
-
+<input id="nota" placeholder="Escribe y pulsa Enter" autofocus>
+<textarea id="log"></textarea>
+<button id="copiar">Copiar</button>
+<button id="descargar">Descargar</button>
+<button id="vaciar">Vaciar</button>
 <script>
-{
-const COMUNES = [["commit","Commit del firmware en NEO"],["perfil","Perfil del servidor (local / nube)"],["log","Nombre del log grabado"]];
-const TIPOS = {
-  conversacion:{nombre:"Conversación (consumo, paso 3)",
-    campos:[...COMUNES,["v_inicio","Tensión del pack al empezar (V)"],["volumen","Volumen del altavoz"],["posicion","Posición de NEO y distancia"],["cables","Cables batería → elevador (largo, sección)"]],
-    botones:[["ok","Interacción completa","ok"],["mal","Interacción que no terminó bien","bad"],["wake","«Hola NEO» no detectado (reintento)","bad"],["reinicio","NEO se reinició","bad"]]},
-  descarga:{nombre:"Descarga completa (paso 4)",
-    campos:[...COMUNES,["v_cargado","Tensión con el pack cargado (V)"],["hora_carga","Hora a la que terminó la carga"],["v_final","Tensión después del corte (V)"]],
-    botones:[["fp","NEO saludó solo (falso positivo)","bad"],["dicho","Alguien dijo «Hola NEO»",""],["amb_tv","Ambiente: TV o radio",""],["amb_charla","Ambiente: charla",""],["amb_noche","Ambiente: noche, silencio",""],["corte","NEO se apagó (corte)","bad"]]},
-  fp:{nombre:"Falsos positivos por USB (paso 5)",
-    campos:[...COMUNES,["condicion","Condición (tv / charla / ruido)"],["volumen","Volumen del fondo"],["distancia","Distancia de la fuente a NEO"],["contenido","Qué se veía o escuchaba"]],
-    botones:[["fp","NEO saludó solo (falso positivo)","bad"],["dicho","Alguien dijo «Hola», «NEO» o parecido (descontar)",""]]},
-  flujo:{nombre:"Flujo completo, 31 frases (paso 5)",
-    campos:[...COMUNES,["ollama","Modelo LLM / Whisper del panel"]],
-    botones:[["ok","Frase respondida bien","ok"],["mal","Frase fallida o sin respuesta","bad"],["wake","«Hola NEO» no detectado","bad"]]},
-  latencia:{nombre:"Latencia del wake word (paso 5)",
-    campos:[...COMUNES,["hablante","Hablante (h1 / h2)"],["distancia","Distancia (50 / 100 cm)"],["posicion","Posición (frente / lado)"]],
-    botones:[["ok","Intento detectado","ok"],["mal","Intento no detectado","bad"]]},
-  otra:{nombre:"Otra",campos:[...COMUNES,["objetivo","Qué se mide"]],botones:[["ok","Suceso",""]]}
+const nota = document.getElementById("nota"), log = document.getElementById("log");
+const guardar = () => { try { localStorage.setItem("neo-notas", log.value); } catch (e) {} };
+try { log.value = localStorage.getItem("neo-notas") || ""; } catch (e) {}
+nota.addEventListener("keydown", e => {
+  if (e.key !== "Enter" || !nota.value.trim()) return;
+  log.value += new Date().toLocaleTimeString("es-ES") + "  " + nota.value.trim() + "\n";
+  nota.value = ""; log.scrollTop = log.scrollHeight; guardar();
+});
+log.addEventListener("input", guardar);
+document.getElementById("copiar").onclick = () => { log.select(); document.execCommand("copy"); };
+document.getElementById("descargar").onclick = () => {
+  const a = document.createElement("a"), d = new Date(), p = n => String(n).padStart(2, "0");
+  a.href = URL.createObjectURL(new Blob([log.value], {type: "text/plain;charset=utf-8"}));
+  a.download = `notas_${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}_${p(d.getHours())}${p(d.getMinutes())}.txt`;
+  a.click();
 };
-const $ = id => document.getElementById(id);
-const esc = s => String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const nid = () => Date.now().toString(36) + Math.random().toString(36).slice(2,7);
-const hora = t => new Date(t).toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit",second:"2-digit"});
-const fecha = t => new Date(t).toLocaleString("es-ES",{dateStyle:"short",timeStyle:"medium"});
-const dur = ms => {const s=Math.max(0,Math.floor(ms/1000));return `${Math.floor(s/3600)}:${String(Math.floor(s/60)%60).padStart(2,"0")}:${String(s%60).padStart(2,"0")}`};
-const stamp = t => {const d=new Date(t),p=n=>String(n).padStart(2,"0");return `${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}_${p(d.getHours())}${p(d.getMinutes())}`};
-
-// Estado: sesiones y sucesos por id; se guarda entero en localStorage en cada cambio
-const LS = "neo-cuaderno-v1";
-const S = {sesiones:{}, eventos:{}, cur:null};
-try{ const d=JSON.parse(localStorage.getItem(LS)||"null"); if(d) Object.assign(S, d); }catch(e){ $("aviso").classList.remove("hide"); }
-function guardar(){ try{ localStorage.setItem(LS, JSON.stringify(S)); }catch(e){ $("aviso").classList.remove("hide"); } }
-function escribir(col, id, obj){ if(obj===null) delete S[col][id]; else S[col][id]=obj; guardar(); render(); }
-
-const sesionesOrden = () => Object.entries(S.sesiones).sort((a,b)=>b[1].inicio-a[1].inicio);
-const eventosDe = id => Object.entries(S.eventos).filter(([,e])=>e.sesion===id).sort((a,b)=>a[1].t-b[1].t);
-
-$("nuevoTipo").innerHTML = Object.entries(TIPOS).map(([k,t])=>`<option value="${k}">${esc(t.nombre)}</option>`).join("");
-
-function render(){
-  const lista = sesionesOrden();
-  if(S.cur && !S.sesiones[S.cur]) S.cur = null;
-  if(!S.cur && lista.length) S.cur = lista[0][0];
-  const cur = S.cur;
-  $("selSesion").innerHTML = lista.length ? lista.map(([id,s])=>`<option value="${esc(id)}"${id===cur?" selected":""}>${esc(fecha(s.inicio))} · ${esc(TIPOS[s.tipo]?.nombre||s.tipo)}${s.fin?"":" (en curso)"}</option>`).join("") : `<option value="">—</option>`;
-  $("vacio").classList.toggle("hide", !!lista.length);
-  $("panel").classList.toggle("hide", !cur);
-  if(!cur) return;
-  const s = S.sesiones[cur], T = TIPOS[s.tipo] || TIPOS.otra, evs = eventosDe(cur);
-  $("titulo").textContent = T.nombre;
-  $("horas").textContent = `Inicio ${fecha(s.inicio)}` + (s.fin ? ` · fin ${fecha(s.fin)} · duró ${dur(s.fin-s.inicio)}` : " · en curso");
-  $("btnFin").textContent = s.fin ? "Reabrir sesión" : "Terminar sesión";
-  const cuenta = k => evs.filter(([,e])=>e.tipo===k).length;
-  $("botones").innerHTML = T.botones.map(([k,txt,cl])=>`<button class="big ${cl}" data-k="${k}"><span>${esc(txt)}</span><b>${cuenta(k)}</b></button>`).join("");
-  $("eventos").innerHTML = evs.slice().reverse().map(([id,e])=>{
-    const b = T.botones.find(x=>x[0]===e.tipo);
-    return `<li class="ev"><time>${esc(hora(e.t))}</time><span>${esc(b?b[1]:(e.tipo==="nota"?"Nota":e.tipo))}<small>+${esc(dur(e.t-s.inicio))}${e.texto?" · "+esc(e.texto):""}</small></span><button data-del="${esc(id)}">Borrar</button></li>`;
-  }).join("");
-  $("sinEventos").classList.toggle("hide", evs.length>0);
-  const act = document.activeElement?.id;
-  $("campos").innerHTML = T.campos.map(([k,txt])=>`<div><label for="c_${k}">${esc(txt)}</label><input id="c_${k}" data-c="${k}" autocomplete="off"></div>`).join("");
-  T.campos.forEach(([k])=>{ $("c_"+k).value = s.campos?.[k] ?? ""; });
-  if(act && $(act) && act.startsWith("c_")) $(act).focus();
-  $("md").textContent = md(cur);
-  tic();
-}
-
-function md(id){
-  const s = S.sesiones[id]; if(!s) return "";
-  const T = TIPOS[s.tipo] || TIPOS.otra, evs = eventosDe(id);
-  const L = [`## ${T.nombre}`, "", `- Inicio: ${fecha(s.inicio)}`, `- Fin: ${s.fin?fecha(s.fin):"(sin terminar)"}${s.fin?` · duración ${dur(s.fin-s.inicio)}`:""}`];
-  T.campos.forEach(([k,txt])=>L.push(`- ${txt}: ${s.campos?.[k]||"—"}`));
-  L.push("", "Recuento:");
-  T.botones.forEach(([k,txt])=>L.push(`- ${txt}: ${evs.filter(([,e])=>e.tipo===k).length}`));
-  L.push("", "| Hora | Desde el inicio | Suceso | Nota |", "|---|---|---|---|");
-  evs.forEach(([,e])=>{ const b=T.botones.find(x=>x[0]===e.tipo); L.push(`| ${hora(e.t)} | +${dur(e.t-s.inicio)} | ${b?b[1]:(e.tipo==="nota"?"Nota":e.tipo)} | ${(e.texto||"").replace(/\|/g,"/")} |`); });
-  return L.join("\n");
-}
-
-function tic(){ const s=S.cur&&S.sesiones[S.cur]; if(s) $("reloj").textContent = dur((s.fin||Date.now())-s.inicio); }
-setInterval(tic, 1000);
-
-function apuntar(tipo){
-  if(!S.cur) return;
-  const texto = $("nota").value.trim();
-  if(tipo==="nota" && !texto){ $("nota").focus(); return; }
-  $("nota").value = "";
-  escribir("eventos", nid(), {sesion:S.cur, t:Date.now(), tipo, texto});
-}
-
-function descargar(nombre, texto){
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([texto], {type:"text/markdown;charset=utf-8"}));
-  a.download = nombre; document.body.appendChild(a); a.click(); a.remove();
-  setTimeout(()=>URL.revokeObjectURL(a.href), 1000);
-}
-
-$("btnNueva").addEventListener("click", ()=>{
-  const id = nid(); S.cur = id;
-  escribir("sesiones", id, {tipo:$("nuevoTipo").value, inicio:Date.now(), fin:null, campos:{}});
-});
-$("selSesion").addEventListener("change", e=>{ S.cur = e.target.value || null; guardar(); render(); });
-$("botones").addEventListener("click", e=>{ const b=e.target.closest("[data-k]"); if(b) apuntar(b.dataset.k); });
-$("btnNota").addEventListener("click", ()=>apuntar("nota"));
-$("nota").addEventListener("keydown", e=>{ if(e.key==="Enter"){ e.preventDefault(); apuntar("nota"); } });
-$("eventos").addEventListener("click", e=>{
-  const b=e.target.closest("[data-del]"); if(!b) return;
-  if(b.dataset.ok){ escribir("eventos", b.dataset.del, null); }
-  else { b.dataset.ok="1"; b.textContent="¿Seguro?"; setTimeout(()=>{ if(b.isConnected){ delete b.dataset.ok; b.textContent="Borrar"; } }, 3000); }
-});
-$("campos").addEventListener("change", e=>{
-  const k=e.target.dataset.c; if(!k||!S.cur) return;
-  const s=S.sesiones[S.cur]; escribir("sesiones", S.cur, {...s, campos:{...(s.campos||{}), [k]:e.target.value}});
-});
-$("btnFin").addEventListener("click", ()=>{ const s=S.sesiones[S.cur]; escribir("sesiones", S.cur, {...s, fin: s.fin?null:Date.now()}); });
-$("btnBorrar").addEventListener("click", e=>{
-  const b=e.currentTarget;
-  if(!b.dataset.ok){ b.dataset.ok="1"; b.textContent="Pulsa otra vez para borrar la sesión y sus sucesos"; setTimeout(()=>{ delete b.dataset.ok; b.textContent="Borrar sesión"; },4000); return; }
-  const id=S.cur; eventosDe(id).forEach(([eid])=>delete S.eventos[eid]); S.cur=null; escribir("sesiones", id, null);
-});
-$("btnDescargar").addEventListener("click", ()=>{ const s=S.sesiones[S.cur]; descargar(`sesion_${stamp(s.inicio)}_${s.tipo}.md`, md(S.cur)+"\n"); });
-$("btnDescargarTodo").addEventListener("click", ()=>descargar(`sesiones_neo_${stamp(Date.now())}.md`, sesionesOrden().reverse().map(([id])=>md(id)).join("\n\n")+"\n"));
-$("btnCopiar").addEventListener("click", async ()=>{
-  try{ await navigator.clipboard.writeText(md(S.cur)); $("copiado").textContent="Copiado. Pégalo en el chat."; }
-  catch(e){ $("copiado").textContent="No se pudo copiar: abre «Ver el texto» y cópialo a mano."; }
-});
-render();
-}
+document.getElementById("vaciar").onclick = () => {
+  if (log.value && !confirm("¿Borrar todas las notas?")) return;
+  log.value = ""; guardar();
+};
 </script>
 </body>
 </html>
