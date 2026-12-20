@@ -76,3 +76,18 @@ La de `docs/fase5-fabricacion.md` sigue vigente. Con esta fase se añade:
 2. Decidir la sujeción (nailon o mover pistas) para PCB-KEEPOUT-001.
 3. Aprobar las 16 huellas (PCB-FOOT-001).
 4. Volver a pasar `kicadverify verify kicad --gate fab` cuando kicad-verify lea los Gerber de KiCad.
+
+## 5. Repetición con kicad-verify corregido (20-12-2026)
+
+kicad-verify 0.8.0, con las dos correcciones de la tarea NE-KV: lee los Gerber sin X2 y compara los
+taladros ovalados lado con lado (`../neo-compact/docs/fase6-fabricacion.md`, § 3). La placa y
+`production/` no cambian.
+
+| Resultado | Valor |
+|---|---|
+| Puerta `fab` | **BLOQUEADA por 6** (antes 8): 2 FAILED y 4 NOT_VERIFIABLE. 37 de 53 VERIFIED, 10 NOT_RUN |
+| Resueltos | FAB-GERBER-001, FAB-STALE-001 y FAB-CPL-001 pasan a VERIFIED (los Gerber se leen; la comprobación del CPL de 0.8.0 ya no marca J1 ni U2) |
+| Siguen | PCB-KEEPOUT-001 (las mismas 5 pistas y vía junto a H1/H2), PCB-FOOT-001 (2 huellas fuera de la biblioteca de KiCad), CIR-POL-001 (D1), ISO-SEP-001, PCB-HOLE-001 |
+| Nuevo | **PCB-SILK-001 FAILED**: la comprobación nueva de 0.8.0 encuentra serigrafía sobre pads en D1 (pines 1, 3, 4 y 6) y de U4 sobre R7.2. Los Gerber se exportan con la serigrafía recortada por la máscara, así que la tinta no llega a los pads del archivo enviado; en el PCB sí se solapan. Acción propuesta: recortar esas líneas en `silk_cleanup.py`, regenerar `production/` y repetir |
+
+El punto 4 de la lista previa al pedido queda hecho, y el paso 1 ya no necesita J1 ni U2.

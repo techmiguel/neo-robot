@@ -140,7 +140,7 @@ Wiring, pin tables and the mistakes to avoid are in **[docs/hardware.md](docs/ha
 A compact custom PCB (**NEO Lite**, 31 × 43 mm, USB-C, ready for JLCPCB assembly) is in
 [`hardware/neo-lite/`](hardware/neo-lite/), designed in KiCad 9 but not yet fabricated. An all-in-one
 demonstration design with battery charger and fuel gauge (**NEO Compact**, 30 × 51 mm, 4 layers) is in
-[`hardware/neo-compact/`](hardware/neo-compact/); it will not be fabricated for now.
+[`hardware/neo-compact/`](hardware/neo-compact/), with its fab package ready but not ordered.
 
 <img src="hardware/neo-compact/docs/img/fase5_iso_top.png" alt="NEO Compact PCB, isometric render" width="480">
 

@@ -7,22 +7,21 @@ y consola), la batería por dos pines (BAT+ y BAT−) y el altavoz. Parte del di
 
 ![Placa compacta de NEO, vista isométrica](docs/img/fase5_iso_top.png)
 
-**Diseño demostrativo (decisión de Migue, 19-12-2026): por ahora no se fabrica.** La prueba se hace
-con el devkit (Freenove ESP32-S3) y una placa perforada con la batería, y el firmware se escribe para
-ese montaje. Por eso no hay archivos de fabricación para JLCPCB y el coste es una estimación. Cuando el
-PCB esté terminado se pasa por kicad-verify.
+**Por ahora no se pide.** La prueba se hace con el devkit (Freenove ESP32-S3) en una placa perforada
+con la batería, y el firmware se escribe para ese montaje. La placa se diseña como si fuera a
+fabricarse: archivos para JLCPCB listos en `production/`, coste estimado y puerta `fab` de
+kicad-verify (fase 6).
 
 ## Estado
 
 | Fase | Contenido | Estado |
 |---|---|---|
-| 1 | Selección de componentes, BOM y coste | Entregada: `docs/fase1-componentes.md` (estimación de 134,58 USD por 5 placas con PCB de 2 capas, precios del 19-12-2026; con 4 capas sería algo más, sin cotizar porque no se fabrica) |
+| 1 | Selección de componentes, BOM y coste | Entregada: `docs/fase1-componentes.md` (estimación: 130,58 USD por 5 placas sin el PCB, más el PCB de 4 capas sin cotizar; ver la fase 6) |
 | 2 | Esquemático y ERC | Entregada: `docs/fase2-esquematico.md` (ERC 0/0, verificación de netlist OK) |
 | 3 | Colocación (lo más compacta posible) | Entregada: `docs/fase3-colocacion.md` (30 × 51 mm, OLED apilada, DRC de colocación limpio) |
 | 4 | Ruteo y DRC | Entregada: `docs/fase4-ruteo.md` (4 capas, DRC sin errores de cobre y sin conexiones pendientes; medidas de la OLED supuestas) |
 | 5 | Acabado: serigrafía, vistas 3D de todas las piezas y kicad-verify | Entregada: `docs/fase5-acabado.md` (puerta `dev`) |
-| 6 | Revisión de los avisos de kicad-verify y de los riesgos abiertos | Pendiente |
-| — | Fabricación (Gerber, BOM, CPL) | Fuera de alcance por ahora (diseño demostrativo) |
+| 6 | Paquete de fabricación (Gerber, BOM, CPL), coste y puerta `fab` | Entregada: `docs/fase6-fabricacion.md` (puerta BLOQUEADA por 7 requisitos, 1 de ellos FAILED: el par USB) |
 | — | Firmware | Para el devkit con placa perforada y batería, no para esta placa |
 
 ## Herramientas

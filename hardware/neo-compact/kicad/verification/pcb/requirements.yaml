@@ -1,7 +1,30 @@
 # Project requirements. Inherits kicad-verify's base requirements (`kicadverify requirements`).
 # gate: dev | fab | release | none   first gate at which it must be VERIFIED
 params:
+  fab:
+    # JLCPCB no tiene perfil de 4 capas en kicad-verify: el de 1-2 capas con los mínimos de multicapa
+    profile:
+      base: jlcpcb-1-2-layer-standard
+      name: jlcpcb-4-layer-standard (proyecto)
+      source:
+        kind: fab_capability
+        ref: JLCPCB PCB capabilities, multilayer (consultado el 20-12-2026)
+        url: https://jlcpcb.com/capabilities/pcb-capabilities
+        confirmed: false
+        note: >-
+          Pista y separación 0,09/0,09 mm, vía 0,15/0,25 mm y taladro mínimo 0,15 mm en multicapa;
+          el resto, del perfil de 1-2 capas. El montaje económico admite 2, 4 y 6 capas (página de
+          capacidades de PCBA). Lo confirma una persona antes de pedir.
+      layers_max: 4
+      min_track_mm: 0.09
+      min_spacing_mm: 0.09
+      min_via_drill_mm: 0.15
+      min_via_diameter_mm: 0.25
+      min_pth_drill_mm: 0.15
+    dir: ../production
   net_voltages: {"VBUS": 5, "/BAT": 4.2, "/SYS": 4.6, "+3V3": 3.3}
+  # pico del ESP32-S3 en transmisión WiFi (~0,35 A, design_intent.md) con margen; GND va por planos
+  net_currents: {"+3V3": 0.5}
 requirements:
   - id: PRJ-BRD-LAYERS-001
     text: "4 capas: In1.Cu es el plano de GND"

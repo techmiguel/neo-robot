@@ -60,8 +60,8 @@ cada dos o tres pasadas dejó una señal sin rutear.
 | Clases Power y Rail3V3 a 0,4 mm; GND a 0,3 mm | Freerouting usa una sola anchura por neta y esas netas llegan a pines de 0,5 mm de paso. Se ensanchan después (§ 3) |
 | Freerouting 2.6.0 (Java 25) en vez de la 2.1.0 de NEO Lite | Con la 2.1.0 quedaban 13 conexiones sin rutear con la misma colocación |
 
-Mapa de GPIO nuevo. Si algún día se fabrica, su firmware usará estos pines. El firmware actual es
-para el devkit con placa perforada, con sus propios pines.
+Mapa de GPIO nuevo. Si se pide, su firmware usará estos pines. El firmware actual es para el
+devkit, con sus propios pines.
 
 | Señal | Pin del módulo | GPIO | Antes (fase 2) |
 |---|---|---|---|
@@ -104,9 +104,7 @@ módulo). Si cambian, se regeneran la colocación y el ruteo con los mismos coma
 
 Para las fases siguientes:
 
-1. **Coste.** El diseño es demostrativo y no se fabrica por ahora (decisión de Migue del 19-12-2026),
-   así que el coste de la fase 1 (134,58 USD, PCB de 2 capas) queda como estimación. Con 4 capas
-   sería algo más; no se ha cotizado.
+1. **Coste.** Estimado en la fase 6: 130,58 USD sin el PCB, más el PCB de 4 capas sin cotizar.
 2. Serigrafía y vistas 3D con todas las piezas (fase 5).
 3. Revisión (fase 6): el tramo estrecho de BB_L1, los lazos del cargador y del buck-boost, y el par
    USB. D+ pasa por 3 vías y D− por 2 (por In2.Cu), cuando NEO Lite lo llevaba sin vías. A 12 Mbit/s

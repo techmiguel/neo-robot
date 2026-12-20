@@ -1,8 +1,7 @@
 # Placa compacta de NEO — Fase 5: vistas 3D, serigrafía y kicad-verify
 
-El diseño es demostrativo y no se fabrica por ahora (decisión de Migue, 19-12-2026). Esta fase no
-genera Gerber, BOM ni archivo de posiciones. Deja la placa presentable en 3D, limpia la serigrafía y
-la pasa por kicad-verify.
+Esta fase deja la placa presentable en 3D, limpia la serigrafía y la pasa por la puerta `dev` de
+kicad-verify. El paquete de fabricación y la puerta `fab` están en `fase6-fabricacion.md`.
 
 ![Vista isométrica, cara superior](img/fase5_iso_top.png)
 
@@ -66,8 +65,5 @@ Quedan avisos para la revisión de la fase 6 (no bloquean `dev`):
 | KH-PP-001 | U3 VIN y U5 VDD en SYS «sin camino DC a una fuente» | Heurística: SYS sale del cargador (U1), no de un regulador que reconozca |
 | KH-PU-001 | Sin pull-up en STAT de U1, OD del DW01A y PG de U3 | STAT lleva LED; OD y PG, a revisar contra la ficha |
 | KH-UC-002 | Sin TVS en VBUS | Igual que NEO Lite; a decidir en la fase 6 |
-| KH-PM-002 | Piezas a menos de 1 mm del borde | Placa de 30 mm de ancho; solo importa si se fabrica (panelizado) |
-| KH-FD-001, KH-SS-001, KH-TE-001, PCB-FOOT-001 | Fiduciales, MPN, puntos de prueba, huellas aprobadas | De fabricación; fuera de alcance mientras no se fabrique |
-
-Las puertas `fab` y `release` no se pasan: piden revisión independiente, firmas y archivos de
-fabricación, y la placa no se va a fabricar.
+| KH-PM-002 | Piezas a menos de 1 mm del borde | Placa de 30 mm de ancho; importa al panelizar |
+| KH-FD-001, KH-SS-001, KH-TE-001, PCB-FOOT-001 | Fiduciales, MPN, puntos de prueba, huellas aprobadas | Ver la puerta `fab` en `fase6-fabricacion.md` |
