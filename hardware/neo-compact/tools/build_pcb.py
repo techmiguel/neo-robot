@@ -22,6 +22,8 @@ import pcbnew
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "..", "neo-lite", "tools"))
 import build_pcb as lb  # noqa: E402
+sys.path.insert(0, HERE)
+import preroute_usb  # noqa: E402
 
 KDIR = os.path.join(HERE, "..", "kicad")
 LOCAL = os.path.join(KDIR, "lib")
@@ -259,6 +261,7 @@ def main():
         raise SystemExit(f"J4 en orden {order}: no coincide con el módulo OLED")
 
     oled_model(board)
+    n_usb, dp, dn = preroute_usb.usb(board)          # par USB a mano, bloqueado (Freerouting lo respeta)
     n_vias = thermal_vias(board)
     inner_gnd(board)
     pcbnew.SaveBoard(PCB, board)
@@ -273,7 +276,7 @@ def main():
                  '(uri "${KIPRJMOD}/lib/NEO_Compact.pretty") (options "") '
                  '(descr "Huellas generadas de la placa compacta"))\n)\n')
     print(f"{PCB}: {len(comps)} huellas, {len(netinfo)} netas, contorno {lb.W:.0f} × {lb.H:.0f} mm, "
-          f"{n_vias} vías térmicas en U1")
+          f"{n_vias} vías térmicas en U1; par USB a mano ({n_usb} elementos, D+ {dp:.2f} mm, D- {dn:.2f} mm)")
 
 
 if __name__ == "__main__":

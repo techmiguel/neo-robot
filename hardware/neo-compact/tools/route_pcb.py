@@ -200,7 +200,7 @@ def safe_cleanup():
 
 def stage_route(passes):
     board = pcbnew.LoadBoard(PCB)
-    if any(t.GetClass() == "PCB_TRACK" for t in board.GetTracks()):
+    if any(t.GetClass() == "PCB_TRACK" and not t.IsLocked() for t in board.GetTracks()):
         raise SystemExit("el PCB ya tiene pistas: regenerar antes con build_pcb.py")
     left = freeroute(board, passes)
     print(f"Freerouting deja {left} conexiones sin rutear (las de GND las cierran los planos)")
